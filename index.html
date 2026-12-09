@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="A small time travel experiment with rotating chambers, gravity, and a pair of clocks.">
+<title>A small time machine experiment</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --background: #0a1321;
+    --panel: #101e2f;
+    --line: #30455d;
+    --ink: #f0f5ff;
+    --muted: #bac9dc;
+    --accent: #99d9fa;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 1.3rem; }
+  body {
+    margin: 0;
+    background: radial-gradient(ellipse 65rem 35rem at 30% -17rem, #284767, var(--background));
+    color: var(--ink);
+    font: 1rem/1.68 system-ui, sans-serif;
+  }
+  main {
+    width: min(71.5rem, 100% - 2 * clamp(1.05rem, 5vw, 3.75rem));
+    margin-inline: auto;
+  }
+  .masthead {
+    padding: clamp(2.1rem, 5vw, 4.4rem) 0 1.65rem;
+    border-bottom: 1px solid var(--line);
+  }
+  h1, h2 { margin: 0; letter-spacing: -.035em; }
+  h1 {
+    font-size: clamp(2.4rem, 6.2vw, 4.6rem);
+    line-height: 1.04;
+  }
+  .masthead p {
+    margin: .65rem 0 1.15rem;
+    font-size: clamp(1rem, 2vw, 1.14rem);
+    color: var(--muted);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .55rem 1.1rem;
+    font-size: .94rem;
+  }
+  button {
+    font: 650 .94rem/1.35 system-ui, sans-serif;
+    border-radius: .52rem;
+    border: 1px solid #658cac;
+    background: #1e3a54;
+    color: var(--ink);
+    padding: .58rem .95rem;
+    cursor: pointer;
+  }
+  button:hover { background: #2a4b68; }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  a:hover { color: #d9f3ff; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  #copy-status { font-size: .9rem; color: var(--muted); }
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(10rem, 14rem) minmax(0, 51.25rem);
+    column-gap: clamp(1.2rem, 4vw, 3.25rem);
+    align-items: start;
+    padding: clamp(1.6rem, 4vw, 2.7rem) 0 .15rem;
+  }
+  .contents {
+    position: sticky;
+    top: 1.25rem;
+    max-height: calc(100vh - 2.5rem);
+    overflow-y: auto;
+    border-left: 1px solid var(--line);
+    padding-left: 1rem;
+  }
+  .contents summary { font-weight: 680; line-height: 1.4; cursor: pointer; }
+  .contents ol {
+    margin: .53rem 0 0;
+    padding-left: 0;
+    list-style: none;
+    color: var(--muted);
+    font-size: .91rem;
+  }
+  .contents li { margin: .25rem 0; }
+  .contents a { color: inherit; text-decoration: none; }
+  .contents a:hover, .contents a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .step {
+    margin: 0;
+    padding: 0 0 clamp(1.3rem, 3vw, 2.3rem);
+  }
+  .step + .step {
+    border-top: 1px solid var(--line);
+    padding-top: clamp(1.3rem, 3vw, 2.3rem);
+  }
+  .step h2 {
+    font-size: clamp(1.47rem, 3.5vw, 2.18rem);
+    line-height: 1.18;
+  }
+  .step p { max-width: 73ch; margin: .8rem 0 0; color: #e0e9f7; }
+  figure {
+    margin: 1.25rem 0 0;
+    border: 1px solid var(--line);
+    border-radius: .78rem;
+    overflow: hidden;
+    background: var(--panel);
+  }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption {
+    border-top: 1px solid var(--line);
+    padding: .5rem .9rem;
+    text-align: right;
+    font-size: .9rem;
+  }
+  footer {
+    margin: 1rem 0 3rem;
+    border-top: 1px solid var(--line);
+    padding-top: 1.15rem;
+    font-size: .93rem;
+    color: var(--muted);
+  }
+  footer p { margin: 0 0 .45rem; }
+  footer nav { display: flex; flex-wrap: wrap; gap: .2rem 1.05rem; }
+  @media (max-width: 48rem) {
+    .layout { display: block; }
+    .contents {
+      position: static;
+      max-height: none;
+      margin-bottom: 1.5rem;
+      padding: 0 0 .85rem;
+      border-left: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .contents ol { columns: 2; column-gap: 1.7rem; margin-bottom: .45rem; }
+    .contents li { break-inside: avoid; }
+  }
+  @media (max-width: 24rem) {
+    .contents ol { columns: 1; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <h1>A small time machine experiment</h1>
+    <p>From a single rotating chamber to an orbiting clock, with a black-hole comparison for scale.</p>
+    <div class="actions">
+      <button type="button" id="copy">Copy text</button>
+      <a id="download-text" href="assets/text.txt" download>Download text</a>
+      <a href="time_machine.html">Open simulation</a>
+      <span id="copy-status" role="status"></span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="contents" aria-label="Parts of the experiment">
+      <details id="step-navigation" open>
+        <summary>Jump to a section</summary>
+        <ol>
+        <li><a href="#step-1">Central magnet</a></li>
+        <li><a href="#step-2">Orbiting electromagnets</a></li>
+        <li><a href="#step-3">Outer masses</a></li>
+        <li><a href="#step-4">Chamber network</a></li>
+        <li><a href="#step-5">Planet-sized lattice</a></li>
+        <li><a href="#step-6">Mutual orbit</a></li>
+        <li><a href="#step-7">Black-hole orbit</a></li>
+        <li><a href="#step-8">Moving temporal wells</a></li>
+        <li><a href="#step-9">Clock-rate oscillation</a></li>
+        <li><a href="#step-10">Gravitational waves</a></li>
+        <li><a href="#step-11">Your watch</a></li>
+        <li><a href="#step-12">Results so far</a></li>
+        </ol>
+      </details>
+    </nav>
+
+    <article id="messages" aria-label="Time machine walkthrough">
+      <section id="step-1" class="step" aria-labelledby="step-1-title">
+        <h2 id="step-1-title">One magnet, two axes</h2>
+        <p>I start with one magnet at the center of a chamber. It spins around its long axis, and that axis can turn around a second one. The controls let me switch those motions on separately, so I can see what each of them changes.</p>
+        <p>The idea behind the time machine is to give two clocks different paths. The experiment is to calculate how much time each clock would record when I compare them.</p>
+        <figure>
+          <img src="assets/central-magnet.gif" width="820" height="516" decoding="async" alt="A stripe spins around the magnet’s tilted long axis. The long axis itself turns about the chamber’s axis.">
+          <figcaption><a href="assets/central-magnet.gif" download aria-label="Download central magnet GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-2" class="step" aria-labelledby="step-2-title">
+        <h2 id="step-2-title">Add three orbiting electromagnets</h2>
+        <p>I put three smaller electromagnets around the central magnet, each starting in a different orbital plane. A magnet can spin as it goes around, and the whole plane of its orbit can turn as well. I can rotate the magnet without turning the orbit, or tilt the orbit while the magnet keeps moving along it.</p>
+        <figure>
+          <img src="assets/outer-electromagnets.gif" width="820" height="516" loading="lazy" decoding="async" alt="Three small magnets travel on separate paths around the middle. Their bodies spin and their orbit planes turn.">
+          <figcaption><a href="assets/outer-electromagnets.gif" download aria-label="Download orbiting electromagnets GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-3" class="step" aria-labelledby="step-3-title">
+        <h2 id="step-3-title">Put most of the mass farther out</h2>
+        <p>Six heavy spheres sit farther out in three opposite pairs. Both the spheres and their orbit planes can rotate on two axes. They provide most of the chamber's mass. As they move, they change the gravitational potential at the test clock.</p>
+        <p>To estimate time dilation, I compare a test clock with a reference clock at rest far from the system. The gravitational potential at the test clock and the clock's own speed affect how much time it accumulates. I call the amount it falls behind its lag.</p>
+        <figure>
+          <img src="assets/01-chamber.gif" width="820" height="516" loading="lazy" decoding="async" alt="One central magnet, three orbiting magnets, and six heavy spheres travel on the nested paths of one chamber.">
+          <figcaption><a href="assets/01-chamber.gif" download aria-label="Download outer masses GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-4" class="step" aria-labelledby="step-4-title">
+        <h2 id="step-4-title">Build a network of chambers</h2>
+        <p>Put a chamber at each of a cube's eight corners, then arrange six of those cubes around a shared center. That makes 48 chambers. I can use either a single chamber or the full network as a module, meaning one piece I can repeat in a larger structure. This is about where the zoom slider starts earning its keep.</p>
+        <figure>
+          <img src="assets/chamber-network.gif" width="820" height="516" loading="lazy" decoding="async" alt="A cube has a chamber on each of its eight corners. A network uses six of these cubes, for 48 chambers.">
+          <figcaption><a href="assets/chamber-network.gif" download aria-label="Download chamber network GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-5" class="step" aria-labelledby="step-5-title">
+        <h2 id="step-5-title">Arrange the modules in a lattice</h2>
+        <p>Picture a cube with a spot for a module at each corner and at the center of each face. Repeat the pattern in three dimensions and you have a face-centered cubic lattice, an arrangement of sites like those in a crystal.</p>
+        <p>I fill the sites in two layers around a hollow center. The modules in one layer can be heavier than those in the other. That's how the model builds a planet-sized body out of smaller pieces.</p>
+        <figure>
+          <img src="assets/02-layered-lattice.gif" width="820" height="516" loading="lazy" decoding="async" alt="Corners and face centers form a repeating lattice. A cutaway shows two layers of modules around an empty center.">
+          <figcaption><a href="assets/02-layered-lattice.gif" download aria-label="Download planet-sized lattice GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-6" class="step" aria-labelledby="step-6-title">
+        <h2 id="step-6-title">Put two lattice bodies into orbit</h2>
+        <p>In Level 5, I average each body's mass into spherical layers and use Newtonian gravity to calculate the sideways speed for a circular orbit. The bodies circle their shared center of mass, called the barycenter. The pair is the binary.</p>
+        <p>I launch a small test clock outside both bodies and let their combined gravity determine its path. That gives me a moving clock whose elapsed time I can compare with the distant reference.</p>
+      </section>
+
+      <section id="step-7" class="step" aria-labelledby="step-7-title">
+        <h2 id="step-7-title">Where a black hole comes in</h2>
+        <p>I use a separate calculation to see what much stronger gravity could do. It starts with one test clock on a circular orbit around an ideal nonspinning black hole. The event horizon is the boundary from inside which light can't escape. I use the radius of that boundary as the unit for the orbital radius.</p>
+        <p>At the inner limit of stable circular orbits, the clock would record about 0.707 seconds per distant second. A whole array around a hole would require its own stability calculation. The lattices would attract one another and feel tides, which come from gravity pulling harder on one side of a body than the other.</p>
+        <figure>
+          <img src="assets/03-orbital-balance.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two lattices circle their center of mass. In a separate model, a test clock orbits a nonspinning black hole.">
+          <figcaption><a href="assets/03-orbital-balance.gif" download aria-label="Download black-hole orbit GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-8" class="step" aria-labelledby="step-8-title">
+        <h2 id="step-8-title">Map the temporal wells</h2>
+        <p>Back in the binary model, I can map how clocks would tick at different locations by holding them in place and comparing each rate with the distant reference. I plot stronger lag lower on the surface. I call a dip in that map a temporal well.</p>
+        <p>The dips go around with the masses. The clock at the barycenter stays the same distance from both bodies, so its lag stays steady even while the map rotates around it.</p>
+        <figure>
+          <img src="assets/temporal-well.gif" width="820" height="516" loading="lazy" decoding="async" alt="The dips in the clock-rate map rotate with the two bodies. The clock held in the middle has a steady lag.">
+          <figcaption><a href="assets/temporal-well.gif" download aria-label="Download moving temporal wells GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-9" class="step" aria-labelledby="step-9-title">
+        <h2 id="step-9-title">Watch the rate change in one place</h2>
+        <p>Hold a clock at a fixed point outside the pair. Each of the two equal masses takes a turn passing close to it, so the rate of lag peaks twice per orbit. The graph shows that reading rising and falling at one location. That's the pattern I mean by a temporal wave here.</p>
+        <figure>
+          <img src="assets/temporal-rate-wave.gif" width="820" height="516" loading="lazy" decoding="async" alt="The fixed outer clock’s lag peaks twice as the two equal masses make one circuit.">
+          <figcaption><a href="assets/temporal-rate-wave.gif" download aria-label="Download clock-rate oscillation GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-10" class="step" aria-labelledby="step-10-title">
+        <h2 id="step-10-title">What a gravitational wave does</h2>
+        <p>A gravitational wave is a disturbance in spacetime that travels outward and carries energy. Picture a ring of freely floating markers. As a wave passes, the ring can stretch along one axis and squeeze along the other, then reverse. The dashed pulses in the simulator are illustrations of wave motion.</p>
+        <figure>
+          <img src="assets/04-wells-and-waves.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two gravity wells rotate with the masses. In a separate view, a passing wave stretches a ring of markers and squeezes it across the other axis.">
+          <figcaption><a href="assets/04-wells-and-waves.gif" download aria-label="Download gravitational waves GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-11" class="step" aria-labelledby="step-11-title">
+        <h2 id="step-11-title">What would it feel like?</h2>
+        <p>Your own watch ticks normally. On a circular orbit at four horizon radii from the nonspinning black hole, you'd record about 7.91 seconds in the same interval that the distant clock records 10. You'd see the difference when you compare the readings. If the tides were strong, the stretching is something you could feel.</p>
+        <figure>
+          <img src="assets/05-clock-perspectives.gif" width="820" height="516" loading="lazy" decoding="async" alt="The distant clock records ten seconds while a clock orbiting four horizon radii from a nonspinning black hole records 7.91 seconds.">
+          <figcaption><a href="assets/05-clock-perspectives.gif" download aria-label="Download the traveler’s clock GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-12" class="step" aria-labelledby="step-12-title">
+        <h2 id="step-12-title">How much time travel so far?</h2>
+        <p>At launch, the model's free-falling outer clock lags at a rate of about 346 nanoseconds per distant hour. That's the rate at one instant. To find out how much younger the traveler would end up, I'd add up the lag along the whole trip.</p>
+      </section>
+    </article>
+  </div>
+
+  <footer>
+    <p>Sources for the clock and wave comparisons</p>
+    <nav aria-label="Sources">
+      <a href="https://bohr.physics.berkeley.edu/classes/139/s14/solutions/PS8sol.pdf">Circular-orbit clock rates</a>
+      <a href="https://w0.ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll7.html">Schwarzschild orbit stability</a>
+      <a href="https://www.einstein-online.info/en/spotlight/how-time-is-made/">Gravitational time dilation</a>
+      <a href="https://www.ligo.caltech.edu/LA/page/what-are-gw">Gravitational waves</a>
+    </nav>
+  </footer>
+</main>
+<script>
+const stepNavigation = document.querySelector('#step-navigation');
+if (window.matchMedia('(max-width: 48rem)').matches) stepNavigation.open = false;
+const messages = document.querySelector('#messages');
+const status = document.querySelector('#copy-status');
+const walkthroughText = Array.from(messages.querySelectorAll('.step'), step => {
+  const heading = step.querySelector('h2').textContent;
+  const paragraphs = Array.from(step.querySelectorAll('p'), paragraph => paragraph.textContent);
+  const image = step.querySelector('img');
+  if (image) {
+    const filename = image.getAttribute('src').split('/').pop();
+    paragraphs.push('[Attach ' + filename + ']');
+  }
+  return ['**' + heading + '**', ...paragraphs].join('\n\n');
+}).join('\n\n');
+
+document.querySelector('#copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(walkthroughText);
+    status.textContent = 'Text copied.';
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(messages);
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent = 'Messages selected. You can also use Download text.';
+  }
+});
+</script>
+</body>
+</html>
