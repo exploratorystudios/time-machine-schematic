@@ -73,28 +73,72 @@ main:not([data-study="gravity"]) [data-gravity-controls]{display:none}
 #outerStudy .study-actions select{display:block;margin-top:4px;padding:8px 4px;background:#0b1625;color:var(--ink);border:1px solid var(--line);border-radius:8px}
 #outerStudy .study-actions button{width:auto;margin-bottom:10px;white-space:nowrap}
 @media (min-width:1101px) and (min-height:800px){.schematic-panel{position:sticky;top:12px;align-self:start}}
-</style></head><body><main>
+
+.orbit-transport{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.orbit-transport button,.orbit-transport select{width:auto}
+#orbitTimeline{width:100%;min-width:0}
+#orbitTime{display:block;color:var(--muted);font-variant-numeric:tabular-nums}
+#orbitHierarchy .facts{margin:14px 0}
+#orbitHierarchy .fact strong{overflow-wrap:anywhere}
+#orbitHierarchy summary{cursor:pointer}
+#orbitHierarchy[hidden], #orbitMotion[hidden]{display:none}
+.clock-compare{margin-top:12px;padding:12px 14px;border:1px solid #4d3f6d;border-radius:12px;background:#121a2c}
+.clock-compare .clock-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.clock-compare h3{margin:0;color:#d2b9ff;font-size:16px}
+.clock-compare label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.clock-compare select{width:auto;max-width:100%}
+.clock-compare label[hidden]{display:none}
+#clockCanvas{display:block;width:100%;height:210px;margin-top:6px}
+.clock-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:8px}
+.clock-facts div{padding:7px 9px;border:1px solid var(--line);border-radius:9px;background:#0f1a2a}
+.clock-facts small{display:block;color:var(--muted);font-size:11.5px}
+.clock-facts strong{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#clockProbeNote{margin:8px 0 0}
+main[data-study="orbital-hierarchy"] :is([data-chamber-tools],[data-local-readouts],#motionControls,#fitChambers,#gainControl){display:none}
+main[data-orbit-detail="true"] :is(#overlayControl,#orbitMotion){display:none}
+</style>
+<script src="assets/sim/lattice-data.js"></script>
+<script src="assets/sim/inspection-data.js"></script>
+<script src="assets/sim/inspection.js"></script>
+<script src="assets/sim/clock-compare.js"></script>
+<script src="assets/sim/orbital-levels.js"></script>
+</head><body><main>
 <div class="kicker">A small time machine experiment</div><h1>Chamber and orbital clock simulator</h1>
-<p class="intro">Start with one rotating chamber, then build up through a cube, a six-cube network, and a layered lattice. Level 4 compares clocks in the lattice, the outer gap, and an ideal shell. Level 5 follows a test clock around a pair of orbiting lattices.</p>
+<p class="intro">Start with one rotating chamber, then build up through a cube, a six-cube network, and a layered lattice. Level 4 compares clocks in the lattice, the outer gap, and an ideal shell. Level 5 follows a test clock around a pair of orbiting lattices. The clock comparison under the view runs at every level.</p>
 <div class="panel"><div class="controls">
-<label><span>Level</span><select id="level"><option value="1" selected>1 — one full chamber</option><option value="2">2 — 8-chamber cube</option><option value="3">3 — full 3-level network</option><option value="4">4 — layered lattice / clock studies</option><option value="5">5 — mutual gravitational orbits</option></select></label>
-<label><span>Field overlay</span><select id="overlay"><option value="none" selected>None</option><option value="grav">Gravitational contours</option><option value="temp">Clock-rate contours</option><option value="both">Both</option></select></label>
-<label><span>Time</span><input id="time" type="range" min="0" max="20" value="0" step="0.01"><small id="timeText">0.000 s</small></label>
-<label><span>Playback speed</span><input id="speed" type="range" min="0.01" max="2" value="0.05" step="0.01"><small id="speedText">0.05×</small></label>
-<label><span>Internal radial pattern</span><select id="pattern"><option value="fixed">Fixed radius</option><option value="sync">Synchronized</option><option value="alternating">Alternating 180°</option><option value="traveling" selected>Traveling 120°</option></select></label>
+<label><span>Level</span><select id="level"><option value="1" selected>1 — one full chamber</option><option value="2">2 — 8-chamber cube</option><option value="3">3 — full 3-level network</option><option value="4">4 — layered lattice / clock studies</option><option value="5">5 — mutual gravitational orbits</option><option value="6">6 — seven-planet ring</option><option value="7">7 — twelve-ring formation</option></select></label>
+<label id="overlayControl"><span>Field overlay</span><select id="overlay"><option value="none" selected>None</option><option value="grav">Gravitational contours</option><option value="temp">Clock-rate contours</option><option value="both">Both</option></select></label>
+<label data-chamber-tools><span>Time</span><input id="time" type="range" min="0" max="20" value="0" step="0.01"><small id="timeText">0.000 s</small></label>
+<label data-chamber-tools><span>Playback speed</span><input id="speed" type="range" min="0.01" max="2" value="0.05" step="0.01"><small id="speedText">0.05×</small></label>
+<label data-chamber-tools><span>Internal radial pattern</span><select id="pattern"><option value="fixed">Fixed radius</option><option value="sync">Synchronized</option><option value="alternating">Alternating 180°</option><option value="traveling" selected>Traveling 120°</option></select></label>
 <label><span>View zoom · relative to fit</span><input id="zoom" type="range" min="-4" max="5" value="0" step="0.025"><small id="zoomText">1.00×</small></label>
-<div class="group"><span>Playback</span><div class="row"><button id="play">Play</button><button id="reset">Reset time &amp; poses</button></div></div>
+<div class="group" data-chamber-tools><span>Playback</span><div class="row"><button id="play">Play</button><button id="reset">Reset time &amp; poses</button></div></div>
 <div class="group"><span>Fit camera</span><div class="row"><button id="fitAll">Fit all</button><button id="fitChambers">Fit chambers</button></div><small>Changing levels resets the fit.</small></div><div class="group"><span>View presets</span><div class="row"><button id="iso">Iso</button><button id="front">Front</button><button id="top">Top</button><button id="side">Side</button></div></div>
 <label><span>Options</span><input id="labels" type="checkbox" checked> labels<br><input id="trails" type="checkbox" checked> trails<br><input id="shell" type="checkbox" checked> chamber shells</label>
 <label><span>More options</span><input id="axes" type="checkbox" checked> axes<br><input id="waves" type="checkbox" checked> wave contours<br><input id="guide" type="checkbox" checked> hierarchy guides</label>
-<label><span>Pulse size on screen</span><input id="gain" type="range" min="0.4" max="2.2" value="1.0" step="0.01"><small id="gainText">1.00×</small></label>
+<label id="gainControl"><span>Pulse size on screen</span><input id="gain" type="range" min="0.4" max="2.2" value="1.0" step="0.01"><small id="gainText">1.00×</small></label>
 
 </div></div>
 <div class="layout">
 <section class="panel schematic-panel"><div class="view-heading"><h2 id="viewTitle">Interactive 3D-style view</h2><button id="navigateView" type="button" aria-pressed="false" aria-controls="navigationTools">Navigate</button></div>
 <div id="navigationTools" class="navigator" hidden><select id="focusTarget" aria-label="Focus on a component"></select><button type="button" id="backToOverview">Overview</button><nav id="focusTrail" class="focus-trail" aria-label="Nested component path" hidden></nav><small id="navigationHint">Click a component to focus. Drag to rotate around it.</small></div>
 <div id="studyFieldLegend" hidden><span id="potentialLegend" class="gold">Gold · gravitational potential</span><span id="clockRateLegend" class="purple">Purple · clock-rate delay</span><span id="illustrativeWaveLegend">Dashed rings · illustrative pulses</span></div>
-<div class="canvaswrap"><canvas id="view"></canvas><div class="hud"><div class="bubble" id="summaryBox"></div><div class="bubble" id="helpBox">Drag to rotate and scroll to zoom. Fit all brings the parts back into view. The expanding rings are illustrations.</div></div><div class="hud right"><div class="bubble" id="metricsBox"></div></div></div><p class="note" data-local-readouts style="margin-top:10px">The numbers below come from the geometry on screen. The gold and purple overlays help visualize changes in gravity and clock rate. The expanding rings illustrate pulses.</p></section>
+<div class="canvaswrap"><canvas id="view" aria-label="Rotatable chamber and orbital models"></canvas><div class="hud"><div class="bubble" id="summaryBox"></div><div class="bubble" id="helpBox">Drag to rotate and scroll to zoom. Fit all brings the parts back into view. The expanding rings are illustrations.</div></div><div class="hud right"><div class="bubble" id="metricsBox"></div></div></div>
+<section id="clockComparison" class="clock-compare" aria-labelledby="clockTitle">
+  <div class="clock-head">
+    <h3 id="clockTitle">Clock comparison</h3>
+    <label id="clockProbeControl" hidden>Probe clock <select id="clockProbe"></select></label>
+  </div>
+  <canvas id="clockCanvas" role="img" aria-label="A distant observer's clock, the probe clock, and a dial showing how far the probe has fallen behind"></canvas>
+  <div class="clock-facts" aria-live="off">
+    <div><small>Probe falls behind at</small><strong id="clockRate"></strong></div>
+    <div><small>Behind so far</small><strong id="clockBehind"></strong></div>
+    <div><small>Distant clock</small><strong id="clockDistant"></strong></div>
+    <div><small>Probe seconds per distant second</small><strong id="clockRatio"></strong></div>
+    <div><small>Lost over one distant year</small><strong id="clockYear"></strong></div>
+  </div>
+  <p id="clockProbeNote" class="note"></p>
+</section><p class="note" data-local-readouts style="margin-top:10px">The numbers below come from the geometry on screen. The gold and purple overlays help visualize changes in gravity and clock rate. The expanding rings illustrate pulses.</p></section>
 <aside class="panel">
 <section class="motion-controls" id="motionControls" aria-labelledby="motionTitle">
   <div class="motion-heading">
@@ -178,6 +222,31 @@ main:not([data-study="gravity"]) [data-gravity-controls]{display:none}
     <label><input type="checkbox" data-motion="wavePulse"> Contour pulses</label>
   </div></fieldset>
 </section>
+  <section id="orbitHierarchy" class="science-panel" aria-labelledby="orbitHierarchyTitle" hidden>
+    <h2 id="orbitHierarchyTitle"></h2>
+    <p id="orbitHierarchyText"></p>
+    <div id="orbitMotion">
+      <div class="orbit-transport">
+        <button type="button" id="orbitHierarchyPlay">Play orbit</button>
+        <button type="button" id="orbitHierarchyReset">Reset orbit</button>
+        <select id="orbitReferenceFrame" aria-label="Orbital reference frame">
+          <option value="inertial" selected>Inertial view</option>
+          <option value="rotating">Co-rotating view (stasis)</option>
+        </select>
+      </div>
+      <label for="orbitTimeline">Position in current orbit</label>
+      <input id="orbitTimeline" type="range" min="0" max="999" value="0" aria-describedby="orbitTime">
+      <output id="orbitTime" for="orbitTimeline"></output>
+    </div>
+    <div class="facts" id="orbitHierarchyFacts"></div>
+    <details>
+      <summary>How these orbits are calculated</summary>
+      <p>Each ring is a Newtonian circular solution that includes the pull of the central mass and every neighboring body. The Level 7 calculation treats each Level 6 ring as one mass for its outer orbit. The planets inside each ring follow the inner solution on the same clock. This approximation leaves out tidal coupling between the tiers. Ring symbols and small bodies are enlarged for selection.</p>
+      <p>Clock readouts compare with a stationary clock far away. Gold contours show gravitational potential. Purple contours combine gravity and the speed a clock would have if held in the rotating frame. The fields shown here are weak-field estimates.</p>
+      <p id="orbitHierarchyModel"></p>
+      <p><a href="https://arxiv.org/abs/astro-ph/0606510">Circular ring equilibria and stability</a></p>
+    </details>
+  </section>
   <section id="gravityStudy" class="science-panel" aria-labelledby="gravityTitle" hidden>
     <h2 id="gravityTitle">Level 5 · Mutual gravitational orbits</h2>
     <p class="note">A takes its mass and radius from the lattice settings. B and C use the same density and scale to their chosen masses. Newtonian gravity sets their orbital speeds.</p>
@@ -353,7 +422,7 @@ main:not([data-study="gravity"]) [data-gravity-controls]{display:none}
 <label>Modeled mass per chamber (kg)<input id="chamberMass" type="number" min="0" max="505000000" step="1000" value="5050000"></label>
 <table><tbody><tr><td>Orbital radius (horizontal)</td><td id="liveRadius">—</td></tr><tr><td>Instantaneous speed</td><td id="liveSpeed">—</td></tr><tr><td>Gravitational delay / h</td><td id="liveGravity">—</td></tr><tr><td>Velocity-induced delay / h</td><td id="liveMotion">—</td></tr><tr><td>Combined delay / h</td><td id="liveTotal">—</td></tr><tr><td>Difference from stationary center / h</td><td id="liveDifference">—</td></tr><tr><td>Mean kinematic delay / h <small id="liveMeanWindow"></small></td><td id="liveMeanMotion">—</td></tr><tr><td>One-hour elapsed proper time</td><td id="liveProper">—</td></tr></tbody></table>
 <p id="liveClearance" class="orbit-status"></p><p class="calc-note">The gravity term is 3600 × Σ GM/(c²r). The speed term is 3600 × [1 − √(1 − v²/c²)]. I add them at leading order and express that instant’s rate per hour. For the average motion delay I use one vertical wobble cycle, or the next 10 simulation seconds if the orbit plane is turning.</p><p class="calc-note">*The earlier dual-axis binary study reached 2.420 ns/h. This button matches that number with the base orbital speed alone. Gravity, wobble, and plane rotations can all change the live result.</p><p class="calc-note">I treat the drawn coordinates as meters and use the original 40:0.4 mass proportions. This preview uses its own geometry and models the magnets as uniform spheres for their short-range potentials. It omits the archive’s seven shells, support structures, electromagnetic fields, and nonlinear gravity. The center magnet occupies the Level 1 center, so the reading there is a potential estimate.</p></section><div class="facts" style="margin-top:14px"><div class="fact"><small>Center slowdown</small><strong id="centerRead">—</strong><small>gravity-only estimate</small></div><div class="fact"><small>Orbit slowdown</small><strong id="orbitRead">—</strong><small>gravity + motion estimate</small></div><div class="fact"><small>Displayed chambers</small><strong id="chamberCount">—</strong><small>full copies of the original chamber</small></div><div class="fact"><small>Displayed solids</small><strong id="partCount">—</strong><small>6 masses + 4 magnets per chamber</small></div></div>
-<h3>What each level adds</h3><table><tbody><tr><th>Level 1</th><td>Start with all ten parts in one chamber.</td></tr><tr><th>Level 2</th><td>Put eight chambers at the corners of a cube.</td></tr><tr><th>Level 3</th><td>Arrange six cubes around the center. That makes 48 chambers.</td></tr><tr><th>Level 4</th><td>Compare the lattice, a clock in an outer gap, and an ideal shell.</td></tr><tr><th>Level 5</th><td>Let the massive lattices orbit each other.</td></tr></tbody></table>
+<h3>What each level adds</h3><table><tbody><tr><th>Level 1</th><td>Start with all ten parts in one chamber.</td></tr><tr><th>Level 2</th><td>Put eight chambers at the corners of a cube.</td></tr><tr><th>Level 3</th><td>Arrange six cubes around the center. That makes 48 chambers.</td></tr><tr><th>Level 4</th><td>Compare the lattice, a clock in an outer gap, and an ideal shell.</td></tr><tr><th>Level 5</th><td>Let the massive lattices orbit each other.</td></tr><tr><th>Level 6</th><td>Put seven planet-sized lattices in a ring around a central mass.</td></tr><tr><th>Level 7</th><td>Send twelve of those rings around a much heavier central body.</td></tr></tbody></table>
 <h3>Legend</h3><div class="legend"><div><span class="dot" style="background:#f6bd6b"></span>Gravity spheres</div><div><span class="dot" style="background:#62c6f3"></span>Orbiting magnets</div><div><span class="dot" style="background:#f18b91"></span>Central magnet</div><div><span class="dot" style="background:#7ed8b4"></span>Reference axes</div><div><span class="dot" style="background:#ffd166"></span>Gravity contours (conceptual)</div><div><span class="dot" style="background:#c19bff"></span>Clock-rate contours (conceptual)</div></div></section></aside>
 </div></main>
 <script>
@@ -635,7 +704,8 @@ function liveCalc(level,phases,O,solids){
   }
   return {O,mass,speed,grav,motion,total,central,mean,meanWindow,clear:pot.clear,centerClear:center.clear};
 }
-function renderCalc(A){const set=(id,v)=>$(id).textContent=v;set('centerRead',delayFormat(A.central));set('orbitRead',delayFormat(A.total));set('orbitLive',delayFormat(A.total));set('liveRadius',A.O.R.toFixed(2)+' m');set('liveSpeed',A.speed.toFixed(4)+' m/s');set('liveGravity',delayFormat(A.grav));set('liveMotion',delayFormat(A.motion));set('liveTotal',delayFormat(A.total));set('liveDifference',delayFormat(A.total-A.central));set('liveMeanMotion',delayFormat(A.mean));set('liveMeanWindow',A.meanWindow?'(next '+A.meanWindow+' simulation seconds)':A.O.verticalPeak?'(full wobble cycle)':'');set('liveProper','3600 s − '+A.total.toExponential(5)+' s');set('liveClearance',A.clear>0?'Current clearance from conservative solid envelopes: '+A.clear.toFixed(3)+' m. Not a full-trajectory safety check.':'Warning: probe intersects a modeled solid envelope; this is not a free clock location.');}
+function renderCalc(A){clockCompare.update({key:'L'+$('level').value+'-orbit',label:'Orbiting test clock',lagPerHour:A.total,distant:t,
+  note:'The test clock rides the orbit through the chamber field. The distant observer is at rest far outside every chamber. Time runs at the playback speed.'});const set=(id,v)=>$(id).textContent=v;set('centerRead',delayFormat(A.central));set('orbitRead',delayFormat(A.total));set('orbitLive',delayFormat(A.total));set('liveRadius',A.O.R.toFixed(2)+' m');set('liveSpeed',A.speed.toFixed(4)+' m/s');set('liveGravity',delayFormat(A.grav));set('liveMotion',delayFormat(A.motion));set('liveTotal',delayFormat(A.total));set('liveDifference',delayFormat(A.total-A.central));set('liveMeanMotion',delayFormat(A.mean));set('liveMeanWindow',A.meanWindow?'(next '+A.meanWindow+' simulation seconds)':A.O.verticalPeak?'(full wobble cycle)':'');set('liveProper','3600 s − '+A.total.toExponential(5)+' s');set('liveClearance',A.clear>0?'Current clearance from conservative solid envelopes: '+A.clear.toFixed(3)+' m. Not a full-trajectory safety check.':'Warning: probe intersects a modeled solid envelope; this is not a free clock location.');}
 window.clockCalculation=()=>lastClockCalc;
 let lastClockCalc=null;
 const colors={gravity:'#f6bd6b',central:'#f18b91',outer:'#62c6f3'};
@@ -910,7 +980,7 @@ function drawContours(values,size,color,dash,quantiles){
   }
   ctx.setLineDash([]);
 }
-function drawStudyFields(potential,speed,waveCenter,formationView=false){
+function drawStudyFields(potential,speed,waveCenter,formationView=false,drawPulses=true){
   const mode=$('overlay').value;
   if(mode==='none')return;
   const gold=mode==='grav'||mode==='both',purple=mode==='temp'||mode==='both';
@@ -928,6 +998,7 @@ function drawStudyFields(potential,speed,waveCenter,formationView=false){
   ctx.save();ctx.globalAlpha=formationView ? .65 : 1;
   if(gold)drawContours(gravity,size,'#ffd166a8',[],[.27,.43,.58,.72,.85,.94]);
   if(purple)drawContours(clock,size,'#c19bffba',[],[.22,.37,.52,.66,.81,.91,.97]);
+  if(!drawPulses){ctx.restore();return;}
   const span=Math.min(W,H)*.32/cameraScale,phase=(motionTime(motions.wavePulse,t)/4)%1;
   ctx.globalAlpha=formationView ? .32 : .6;
   if(gold)waveRings(waveCenter,span*.2,'#ffd166',3,phase,span);
@@ -1205,6 +1276,8 @@ function renderLatticeReadouts(state){
   set('latticeStatus',status);
   set('latticeGeometry','Bands meet at '+prettyNumber(boundary/1000)+' km. Module diameter: '+prettyNumber(2*module.radius)+' m. Envelope gap between neighbors: '+prettyNumber(pitch-2*module.radius)+' m.');
   set('latticeCenterDelay',centerDelay===null?'—':planetaryDelay(centerDelay));
+  if($('level').value==='4')clockCompare.update({key:'L4-center',label:'Lattice center clock',lagPerHour:centerDelay??NaN,distant:t,
+    note:centerDelay===null?'The center clock is outside the weak-field estimate for this layout.':'A clock held still in the hollow center of the planet-sized lattice, compared with a distant observer at rest.'});
   set('latticePeak',prettyNumber(maxC));
   set('latticePeakRadius','at '+prettyNumber(peakRadius/1000)+' km');
   set('latticeCount',prettyNumber(count));
@@ -1307,6 +1380,8 @@ function drawLatticeStudy(state){
   renderLatticeReadouts(state);
 }
 function renderGravityOrbit(state,probe){
+  clockCompare.update({key:'L5-probe',label:'Free-falling probe clock',lagPerHour:probe?probe.total:NaN,distant:t,
+    note:probe?(probe.stopped?'The probe reached a body, so its clock is held at the last free-fall reading.':'The probe falls freely past the binary. Its lag combines the gravity it sits in and its own speed.'):'There is no valid orbit for this layout, so the probe clock is not running.'});
   const {triangle,bodies,valid,weakField,clearance,massLength,totalMass,centerDelay,centerOccupied,routh}=state;
   const set=(id,value)=>{if($(id).textContent!==value)$(id).textContent=value;};
   const status=state.packingOverlap?'The Level 4 modules overlap. Give their sites more room.':
@@ -1681,6 +1756,13 @@ function draw(){
    levelFiveOverlay=$('overlay').value;
    $('overlay').value=previousOverlay;
  }
+ if(+nextLevel>=6){
+   orbitalLevels.draw(+nextLevel);
+   return;
+ }
+ $('orbitHierarchy').hidden=true;
+ $('clockProbeControl').hidden=true;
+ delete main.dataset.orbitDetail;
  const study=levelFourStudy;
  const {level,overlay,pattern,focus}=opts(),planetary=level===4,gravity=level===5;
  const chapter=gravity?'gravity':planetary?study:'chambers';
@@ -1936,6 +2018,7 @@ $('focusTrail').onclick=e=>{
 canvas.addEventListener('wheel',e=>{e.preventDefault(); zoom=Math.max(2**-4,Math.min(2**5,zoom*Math.exp(-e.deltaY*.0015))); $('zoom').value=Math.log2(zoom); $('zoomText').textContent=zoom.toFixed(2)+'×'; draw();},{passive:false}); new ResizeObserver(resize).observe(canvas);
 $('level').onchange=()=>{
   if(+$('level').value>=4)setPlaying(false);
+  orbitalLevels.switchLevel(+$('level').value);
   if($('level').value!=='4')endStudyReplay();
   fit('all');
 };
@@ -2072,8 +2155,8 @@ function tick(now){
     const timeInput=$('time');
     if(t>+timeInput.max)timeInput.max=Math.ceil(t/20)*20;
     timeInput.value=t;
-    if(motionEntries.some(([,motion])=>motion.rate>0))draw();
-    else $('timeText').textContent=t.toFixed(3)+' s';
+    // Redraw even with every motion off, so the clock comparison keeps ticking.
+    draw();
   }
   last=now;
   requestAnimationFrame(tick);
@@ -2081,15 +2164,17 @@ function tick(now){
 window.cameraCheck=()=>{
   const level=+$('level').value;
   let centers;
-  if(level===5)centers=gravityOrbitPositions(gravityOrbitState());
+  if(level>=6)centers=viewTargets.filter(target=>target.hit>0).map(target=>target.p);
+  else if(level===5)centers=gravityOrbitPositions(gravityOrbitState());
   else if(level===4){
     const key=$('outerCase').value;
     if(levelFourStudy==='orbit')centers=gapPreview(gapConfigurations[key],gapComparison()[key]).chambers.map(ch=>ch.c);
     else if(levelFourStudy==='lattice')centers=latticeGeometry(latticeState()).sites.map(site=>site.p);
     else centers=arrayVertices.map(p=>mul(p,planetRadius()));
   }else centers=chamberInstances(level,motionTimes(t)).map(ch=>ch.c);
-  return {level,zoom,fitMode,focusedId,scale:cameraScale,width:W,height:H,centers:centers.map(p=>project(sub(p,cameraFrameOrigin))),radius:fitRadius()};
+  return {level,zoom,fitMode,focusedId,scale:cameraScale,width:W,height:H,centers:centers.map(p=>project(sub(p,cameraFrameOrigin))),radius:level>=6?Math.min(W,H)*.40*zoom/cameraScale:fitRadius()};
 };
+orbitalLevels.bind();
 syncPairedCheckboxes();
 resize();
 requestAnimationFrame(tick);

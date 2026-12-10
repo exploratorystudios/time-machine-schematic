@@ -1,79 +1,183 @@
-**One magnet, two axes**
+**Start with one magnet**
 
-I start with one magnet at the center of a chamber. It spins around its long axis, and that axis can turn around a second one. The controls let me switch those motions on separately, so I can see what each of them changes.
-
-The idea behind the time machine is to give two clocks different paths. The experiment is to calculate how much time each clock would record when I compare them.
+So, to boil it down, start with a magnet in the middle of a chamber. It spins around its long axis, and that axis can turn around a second one. That’s what I mean by dual-axial rotation here. In the simulator I start from rest and switch on one motion at a time.
 
 [Attach central-magnet.gif]
 
-**Add three orbiting electromagnets**
+**Give it three neighbors**
 
-I put three smaller electromagnets around the central magnet, each starting in a different orbital plane. A magnet can spin as it goes around, and the whole plane of its orbit can turn as well. I can rotate the magnet without turning the orbit, or tilt the orbit while the magnet keeps moving along it.
+Now put three smaller electromagnets around it, each starting in a different orbital plane. Each one can spin on two axes as it goes around. The orbit itself can turn on two axes too. I can spin the magnet, send it around its orbit, or turn the whole orbit separately.
 
 [Attach outer-electromagnets.gif]
 
-**Put most of the mass farther out**
+**Put the heavy stuff farther out**
 
-Six heavy spheres sit farther out in three opposite pairs. Both the spheres and their orbit planes can rotate on two axes. They provide most of the chamber's mass. As they move, they change the gravitational potential at the test clock.
+Farther out, I put six heavy spheres in three opposite pairs. The spheres spin on two axes and their orbit planes can turn on two axes. That makes ten bodies in one chamber, with most of the mass in those six spheres.
 
-To estimate time dilation, I compare a test clock with a reference clock at rest far from the system. The gravitational potential at the test clock and the clock's own speed affect how much time it accumulates. I call the amount it falls behind its lag.
+Here’s the time-machine part. I give one clock a path through the system and leave another clock at rest far away. As the spheres move, the gravitational potential along the first clock’s path changes. That potential and the clock’s own speed affect how much time it records. The difference when I compare the two is the lag.
 
 [Attach 01-chamber.gif]
 
-**Build a network of chambers**
+**Make 48 of those**
 
-Put a chamber at each of a cube's eight corners, then arrange six of those cubes around a shared center. That makes 48 chambers. I can use either a single chamber or the full network as a module, meaning one piece I can repeat in a larger structure. This is about where the zoom slider starts earning its keep.
+Put a chamber at each corner of a cube, then arrange six of those cubes around a shared center. That’s 48 chambers and 480 moving parts. This is about where the zoom slider starts earning its keep. For the next step, I can repeat either individual chambers or the whole 48-chamber network.
 
 [Attach chamber-network.gif]
 
-**Arrange the modules in a lattice**
+**Borrow a pattern from crystals**
 
-Picture a cube with a spot for a module at each corner and at the center of each face. Repeat the pattern in three dimensions and you have a face-centered cubic lattice, an arrangement of sites like those in a crystal.
+Picture a cube with a place for a chamber or network at each corner and at the center of each face. Repeat that pattern in three dimensions and you get a face-centered cubic lattice. Each place you can put a piece is a site.
 
-I fill the sites in two layers around a hollow center. The modules in one layer can be heavier than those in the other. That's how the model builds a planet-sized body out of smaller pieces.
+I fill sites in two layers around a hollow center, with different masses in the inner and outer layers. Keep repeating the pattern out to about the radius of Earth and you have a planet-sized lattice.
 
 [Attach 02-layered-lattice.gif]
 
-**Put two lattice bodies into orbit**
+**Put two of the planets in orbit**
 
-In Level 5, I average each body's mass into spherical layers and use Newtonian gravity to calculate the sideways speed for a circular orbit. The bodies circle their shared center of mass, called the barycenter. The pair is the binary.
+At Level 5, I average the mass in each lattice into spherical layers and work out how fast the two bodies have to move sideways for gravity to keep them in a circular orbit. Both circle their shared center of mass, the barycenter.
 
-I launch a small test clock outside both bodies and let their combined gravity determine its path. That gives me a moving clock whose elapsed time I can compare with the distant reference.
+Then I launch a small clock beyond the pair and let it fall freely under the gravity of both bodies. Now I have a path I can follow to see how much time the clock records along the way.
 
-**Where a black hole comes in**
+**Try one clock around a black hole**
 
-I use a separate calculation to see what much stronger gravity could do. It starts with one test clock on a circular orbit around an ideal nonspinning black hole. The event horizon is the boundary from inside which light can't escape. I use the radius of that boundary as the unit for the orbital radius.
+How much more could a clock lag in really strong gravity? For that comparison I use one small clock on a circular orbit around a nonspinning black hole. Its event horizon is the boundary light can’t escape from once it’s inside.
 
-At the inner limit of stable circular orbits, the clock would record about 0.707 seconds per distant second. A whole array around a hole would require its own stability calculation. The lattices would attract one another and feel tides, which come from gravity pulling harder on one side of a body than the other.
+At the inner limit of stable circular orbits, three horizon radii out, the orbiting clock records about 0.707 seconds per distant second. To put a whole formation there, I’d also have to work out whether its members could hold their orbits and survive the difference in gravity between their near and far sides. Those differences are tides.
 
 [Attach 03-orbital-balance.gif]
 
-**Map the temporal wells**
+**The wells go around with the masses**
 
-Back in the binary model, I can map how clocks would tick at different locations by holding them in place and comparing each rate with the distant reference. I plot stronger lag lower on the surface. I call a dip in that map a temporal well.
+Back at the two planets, imagine holding a clock at each point on a map. I draw the surface lower wherever the clock loses more time per distant hour. Those dips are what I’m calling temporal wells. They follow the two planets around their orbits.
 
-The dips go around with the masses. The clock at the barycenter stays the same distance from both bodies, so its lag stays steady even while the map rotates around it.
+A clock held at the barycenter stays the same distance from both planets. Its lag stays steady while the wells go around it.
 
 [Attach temporal-well.gif]
 
-**Watch the rate change in one place**
+**What a clock sees as a well passes**
 
-Hold a clock at a fixed point outside the pair. Each of the two equal masses takes a turn passing close to it, so the rate of lag peaks twice per orbit. The graph shows that reading rising and falling at one location. That's the pattern I mean by a temporal wave here.
+Leave a clock in one spot outside the pair. Each planet gets a turn passing close to it, and the lag peaks twice per orbit for equal masses. Plot that rate over time and you get a wave-shaped line. That’s the “temporal wave” here. A clock traveling through the well can see its rate change too, depending on its path and speed.
 
 [Attach temporal-rate-wave.gif]
 
 **What a gravitational wave does**
 
-A gravitational wave is a disturbance in spacetime that travels outward and carries energy. Picture a ring of freely floating markers. As a wave passes, the ring can stretch along one axis and squeeze along the other, then reverse. The dashed pulses in the simulator are illustrations of wave motion.
+A gravitational wave travels out through spacetime and carries energy. Picture a ring of freely floating markers. A wave passing through can stretch their separation in one direction, squeeze it in the other, then reverse. The expanding dashed rings in the simulator illustrate that outward travel. The clock-rate plot above tracks the changing field near the orbiting masses.
 
 [Attach 04-wells-and-waves.gif]
 
-**What would it feel like?**
+**Does it feel like slow motion?**
 
-Your own watch ticks normally. On a circular orbit at four horizon radii from the nonspinning black hole, you'd record about 7.91 seconds in the same interval that the distant clock records 10. You'd see the difference when you compare the readings. If the tides were strong, the stretching is something you could feel.
+Your own watch ticks normally. So does everything else riding along with you. Take the black-hole comparison and give yourself a circular orbit at four horizon radii. Your watch records about 7.91 seconds while the distant one records 10. You find out when you compare the clocks. If the tides are strong enough, the stretching is something you could feel.
 
 [Attach 05-clock-perspectives.gif]
 
-**How much time travel so far?**
+**The first clock reading**
 
-At launch, the model's free-falling outer clock lags at a rate of about 346 nanoseconds per distant hour. That's the rate at one instant. To find out how much younger the traveler would end up, I'd add up the lag along the whole trip.
+At launch, the Level 5 clock is falling behind at about 346 nanoseconds per distant hour. That’s the rate at launch. To find the difference at the end of a trip, I’d add up the lag along the whole path.
+
+Anyway, 346 nanoseconds seemed like a perfectly reasonable excuse to add more planets.
+
+**Seven planets on one orbit**
+
+I put seven identical planet-sized lattices on a circle around a heavier body, 300,000 km from the center. Neighbors start about 260,000 km apart, and all seven go around in 34.21 hours. In a view that turns with the orbit, you can watch the gaps directly.
+
+This is a Maxwell ring, named for James Clerk Maxwell’s work on Saturn’s rings. If the central mass is heavy enough, the spacing can hold up to small disturbances. My first center weighed as much as 136 of the planets. Give one planet a nudge and the gaps start to grow and shrink.
+
+**Can magnets fix the gaps?**
+
+I nudged one planet outward. With gravity alone, a 300 km nudge ended in contact after 7.30 orbits. With a 30 km nudge, the planets made it 14.17 orbits. So I tried putting a magnetic push between neighbors.
+
+At long range, dipole force drops with the fourth power of distance and gravity drops with the square. Put the planets ten times farther apart and the magnetic force drops by a factor of 10,000, while gravity drops by a factor of 100.
+
+- Jupiter-scale dipoles supplied about five billionths of the gravitational pull between neighbors. The 300 km run ended in contact at about the same time.
+
+- In the idealized feedback test, each pair got dipoles almost 3,000 times Jupiter’s magnetic moment. The 30 km case stayed within 1.85% of the target spacing for 18 orbits. With the 300 km nudge, two planets touched at 8.62 orbits.
+
+A clock following a prescribed path in the gap lagged by about 14.44 microseconds per distant hour. I wanted to see how much of that was still there farther out.
+
+[Attach magnetic-feedback.gif]
+
+**Move the clock outside the ring**
+
+I held a clock still at twice the ring’s radius, 600,000 km out. It lost about 4.87 microseconds per distant hour. The planets went past and gave that rate a little wobble, only 2.09 nanoseconds per hour from peak to peak over 18 orbits. Most of the lag came from the heavy body in the middle.
+
+[Attach exterior-clocks.gif]
+
+**A heavier center for Level 6**
+
+The fix I ended up using was a heavier center. Level 6 puts the seven planets around a body 200 times as massive as one of them. That’s about 0.8 Jupiter masses in a sphere 60,000 km in radius. The ring goes around in 28.3 hours, under gravity alone.
+
+In a 36-orbit planar test, moving one planet 30 km outward without changing its orbital velocity changed the spacing by up to 0.34%. A 300 km nudge gave a wobble of about 3.4%. The wobble stayed bounded over the run.
+
+Compare three clocks here, all in microseconds of lag per distant hour. One held 10,000 km above the outward side of a planet loses 14.4. A clock riding on that planet’s surface loses 24.0, including the effect of its speed. A clock at rest on the surface of the central mass loses 68.3.
+
+[Attach level-6-ring.gif]
+
+**The first ring of rings was a 3D lattice**
+
+Next I made twelve copies of the lighter, 136-planet-mass version and spaced their centers 1 AU apart on a hollow 3D lattice. One astronomical unit is about 150 million km, roughly the distance from Earth to the Sun.
+
+I checked three clocks before releasing the rings. The empty center lost about 234 nanoseconds per distant hour. At 2 AU out, it was 115 nanoseconds. A clock 500,000 km outward from one ring’s center lost 6.02 microseconds. In this layout the biggest lag I measured was out by a ring, where the clock was much closer to a heavy body.
+
+**Let go and see what falls**
+
+I took away the support and let the twelve rings start from rest. They fell toward the center together. After 3.71 years the spacing was down from 1 AU to 0.041 AU, which is where I stopped the test.
+
+To keep the original shape you’d need about 1.45 × 10²² newtons outward on every ring. The optimistic magnetic estimate gives you 6.4 × 10⁻¹⁷ of that. We are well into “maybe try a different shape” territory.
+
+The whole formation’s mass has a Schwarzschild radius of about 19 meters. At the cutoff the ring centers are still millions of kilometers apart.
+
+[Attach lattice-release.gif]
+
+**Why spinning the lattice doesn’t fix it**
+
+Spinning the lattice can give the four rings in the middle layer the right sideways speed for circular motion. The ones above and below also feel gravity pulling them toward that middle layer, along the spin axis. Turning faster changes the balance across the axis. It can’t cancel the pull along it.
+
+[Attach spin-wont-help.gif]
+
+**So I flattened it**
+
+Put all twelve rings on one circle, still 1 AU apart from their neighbors, and give them a central mass 1,000 times as heavy as one ring. With the lighter rings I tried first, an orbit took 3.62 years. I nudged one ring 300 km outward and 300 km out of plane. Over 18 orbits the neighbor spacing stayed within 0.006% of their starting size.
+
+Level 7 uses the heavier Level 6 rings. They take 3.01 years to go around the big center, while the planets inside each ring go around their own center every 28.3 hours. I calculate the large orbit with one mass per ring and run the little orbits on the same clock. That lets me follow both scales. To test how they disturb each other I’d have to include tides between the tiers.
+
+In the inertial view the whole formation goes around. Switch to the co-rotating view and the ring centers hold their places on screen because the camera goes around with them. The clocks keep ticking either way.
+
+[Attach level-7-formation.gif]
+
+**Put the clocks next to each other**
+
+Under the simulator, the left clock stays far away and the middle one goes wherever I put the probe. The purple dial magnifies the difference so you can see it even when the hands look matched. At Level 7, these are the four places I can put a clock. All rates are per distant hour.
+
+- Held 500,000 km outside a ring’s envelope, it loses 19.9 microseconds.
+
+- Riding on a planet in a ring, it loses about 46.0 microseconds, including the motion on both orbits.
+
+- Resting on that ring’s own central body, it loses 90.4 microseconds.
+
+- Resting on the big central body in the middle of all twelve rings, it loses about 12.0 milliseconds. After a distant year, it’s about 1 minute and 46 seconds behind.
+
+[Attach level-7-clocks.gif]
+
+**Click all the way back to the magnet**
+
+Open a ring, then a planet. The planet view shows 390 sampled sites in the two-layer lattice. Pick a site to open one chamber, then pick any of its ten parts. With playback running, the chamber uses the same motion code as the original view. The planets in the ring are drawn with one face pointed toward their ring’s center, like the Moon always showing us the same side.
+
+After all that, you can still get right back to the one magnet in the middle.
+
+[Attach nested-zoom.gif]
+
+**Does the big center become a black hole?**
+
+The big center weighs as much as 207,000 of the modeled planets, or about 0.79 Suns. Its Schwarzschild radius is 2.3 km. I gave the body a radius of 350,000 km, about 150,000 times larger. That’s a very long way from the black-hole scale.
+
+The animation puts an Earth-sized white dwarf on the same ruler to give you a sense of the sizes. The calculation holds the central body’s radius fixed. To predict what it might collapse into, I’d need to model what it’s made of and how that matter responds as it gets squeezed.
+
+[Attach black-hole-check.gif]
+
+**So, how much time travel?**
+
+Keep a clock on that big central body for ten years and it’ll come back about 17.6 minutes behind one that stayed far away. A clock at the inner edge of stable orbits around a nonspinning black hole can fall behind by that much in about an hour.
+
+So that’s one magnet, 84 planet-sized lattices and a star’s worth of paperwork to save a little under 18 minutes on a ten-year trip.
