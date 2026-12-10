@@ -46,17 +46,19 @@ At the inner limit of stable circular orbits, three horizon radii out, the orbit
 
 [Attach 03-orbital-balance.gif]
 
-**The wells go around with the masses**
+**What I mean by a temporal field**
 
-Back at the two planets, imagine holding a clock at each point on a map. I draw the surface lower wherever the clock loses more time per distant hour. Those dips are what I’m calling temporal wells. They follow the two planets around their orbits.
+Back at the two planets, imagine holding a clock at every point around them. How much time would each one lose in an hour on the distant clock? Put those numbers on a map and that’s what I’m calling the temporal field. Think weather map, except the forecast is how much your watch falls behind.
 
-A clock held at the barycenter stays the same distance from both planets. Its lag stays steady while the wells go around it.
+To make the map, I add up the gravitational potential from the masses at each point. A nearby mass makes a bigger contribution than the same mass farther away. If the clock is moving, I also account for how fast it’s going. The map for clocks held still can look different from the one for clocks going around with the planets.
+
+I draw the surface lower wherever the clocks lose more time. Those dips are the temporal wells, and they go around with the planets. A clock held at the barycenter stays the same distance from both planets, so its lag stays steady while the wells go around it.
 
 [Attach temporal-well.gif]
 
 **What a clock sees as a well passes**
 
-Leave a clock in one spot outside the pair. Each planet gets a turn passing close to it, and the lag peaks twice per orbit for equal masses. Plot that rate over time and you get a wave-shaped line. That’s the “temporal wave” here. A clock traveling through the well can see its rate change too, depending on its path and speed.
+Leave a clock in one spot outside the pair. Each planet gets a turn passing close to it, and the rate of lag peaks twice per orbit for equal masses. Plot that rate over time and you get the wave-shaped line I’m calling a “temporal wave.” It’s the rate that rises and falls as the wells sweep past. The time the clock has already lost keeps adding up.
 
 [Attach temporal-rate-wave.gif]
 
@@ -118,7 +120,7 @@ Back in the lighter 136:1 ring, a clock following a path through a gap lagged by
 
 The first 3D formation used twelve copies of the lighter ring. I spaced their centers 1 AU apart on a hollow 3D lattice. One astronomical unit is about 150 million km, roughly the distance from Earth to the Sun.
 
-I checked three clocks before releasing the rings. The empty center lost about 234 nanoseconds per distant hour. At 2 AU out, it was 115 nanoseconds. A clock 500,000 km outward from one ring’s center lost 6.02 microseconds. In this layout the biggest lag I measured was out by a ring, where the clock was much closer to a heavy body.
+I checked three points in the temporal field before releasing the rings. The pulls cancel at the empty center, but the gravitational potentials add, so a clock there still lost about 234 nanoseconds per distant hour. At 2 AU out it was 115 nanoseconds. A clock 500,000 km outward from one ring’s center lost 6.02 microseconds. In this layout the deepest part I sampled was out by a ring, where the clock was much closer to a heavy body.
 
 **Let go and see what falls**
 
@@ -149,6 +151,8 @@ In the inertial view the whole formation goes around. Switch to the co-rotating 
 [Attach level-7-formation.gif]
 
 **Put the clocks next to each other**
+
+On the Level 7 overview, set Field overlay to Both. The gold lines join places with the same gravitational potential. The purple lines join places with the same clock lag for clocks going around with the formation. The big central mass contributes a broad, steady well, and each ring brings a smaller well along as it orbits. Open one ring and you can see the local field around its seven planets.
 
 Under the simulator, the left clock stays far away and the middle one goes wherever I put the probe. The purple dial magnifies the difference so you can see it even when the hands look matched. At Level 7, these are the four places I can put a clock. All rates are per distant hour.
 
