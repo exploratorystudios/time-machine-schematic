@@ -104,11 +104,13 @@ I held a clock still at twice the ring’s radius, 600,000 km out. It lost about
 
 [Attach exterior-clocks.gif]
 
-**A heavier center for Level 6**
+**How I made the seven-planet ring stable**
 
-The fix I ended up using was a heavier center. Level 6 puts the seven planets around a body 200 times as massive as one of them. That’s about 0.8 Jupiter masses in a sphere 60,000 km in radius. The ring goes around in 28.3 hours, under gravity alone.
+The first ring could keep its spacing if I started every planet in exactly the right place at exactly the right speed. To find that speed, I added up the gravity from the central mass and the other six planets. With the planets evenly spaced, the pulls along the orbit cancel in pairs and the inward pulls add up. I set the sideways speed so that the total inward acceleration equals v²/R, what you need for a circle of radius R.
 
-In a 36-orbit planar test, moving one planet 30 km outward without changing its orbital velocity changed the spacing by up to 0.34%. A 300 km nudge gave a wobble of about 3.4%. The wobble stayed bounded over the run.
+Then move one planet a little. The gaps become uneven, the planets pull on each other unevenly, and that can make the next gap bigger still. In the Maxwell-ring calculation for seven equal planets, the center has to weigh about 140 times one planet before small disturbances stop growing in the orbital plane. My first center weighed 136. For Level 6 I raised it to 200 so the center’s pull dominates more strongly, then recalculated the sideways speed. At the same 300,000 km radius, the planets now go about 18.5 km/s and get around in 28.3 hours. The center is about 0.8 Jupiter masses in a sphere 60,000 km in radius.
+
+I tested the new ring under gravity alone. I moved one planet 30 km outward and left its velocity alone. Over 36 orbits, the spacing wobbled by at most 0.34%. Starting 300 km out gave it a bigger wobble, about 3.4%, and that stayed bounded over the run. That’s the difference I was after. I can bump the ring a little and it keeps orbiting with roughly the same gaps.
 
 Compare three clocks here, all in microseconds of lag per distant hour. One held 10,000 km above the outward side of a planet loses 14.4. A clock riding on that planet’s surface loses 24.0, including the effect of its speed. A clock at rest on the surface of the central mass loses 68.3.
 
@@ -138,7 +140,9 @@ Spinning the lattice can give the four rings in the middle layer the right sidew
 
 **So I flattened it**
 
-Put all twelve rings on one circle, still 1 AU apart from their neighbors, and give them a central mass 1,000 times as heavy as one ring. With the lighter rings I tried first, an orbit took 3.62 years. I nudged one ring 300 km outward and 300 km out of plane. Over 18 orbits the neighbor spacing stayed within 0.006% of their starting size.
+I put all twelve rings on one circle, still 1 AU apart from their neighbors, and used the same trick as Level 6. Add up the inward pull on each ring and use it to set the sideways speed. For twelve equal masses the planar stability calculation puts the threshold at about 734 ring masses. I made the new center 1,000 times as heavy as one ring.
+
+With the lighter rings I tried first, an orbit took 3.62 years. I nudged one ring 300 km outward and 300 km out of plane. Over 18 orbits the spacing between neighbors stayed within 0.006% of its starting value.
 
 Level 7 uses the heavier Level 6 rings. They take 3.01 years to go around the big center, while the planets inside each ring go around their own center every 28.3 hours. I calculate the large orbit with one mass per ring and run the little orbits on the same clock. That lets me follow both scales. To test how they disturb each other I’d have to include tides between the tiers.
 
