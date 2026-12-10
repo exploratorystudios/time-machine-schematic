@@ -84,6 +84,18 @@ I put seven identical planet-sized lattices on a circle around a heavier body, 3
 
 This is a Maxwell ring, named for James Clerk Maxwell’s work on Saturn’s rings. If the central mass is heavy enough, the spacing can hold up to small disturbances. My first center weighed as much as 136 of the planets. Give one planet a nudge and the gaps start to grow and shrink.
 
+**The unstable ring and the magnet test**
+
+I gave one planet in the 136:1 ring a nudge. With gravity alone, a 300 km nudge brought two planets into contact after 7.30 orbits. A 30 km nudge lasted 14.17 orbits. So I tried pushing neighboring planets apart with magnets.
+
+At long range, dipole force drops with the fourth power of distance and gravity drops with the square. Put the planets ten times farther apart and the magnetic force drops by a factor of 10,000, while gravity drops by a factor of 100.
+
+- Jupiter-scale dipoles supplied about five billionths of the gravitational pull between neighbors. The 300 km run ended in contact at about the same time.
+
+- In the idealized feedback test, each pair got dipoles almost 3,000 times Jupiter’s magnetic moment. The 30 km case stayed within 1.85% of the target spacing for 18 orbits. With the 300 km nudge, two planets touched at 8.62 orbits.
+
+[Attach magnetic-feedback.gif]
+
 **How I made the seven-planet ring stable**
 
 The first ring could keep its spacing if I started every planet in exactly the right place at exactly the right speed. To find that speed, I added up the gravity from the central mass and the other six planets. With the planets evenly spaced, the pulls along the orbit cancel in pairs and the inward pulls add up. I set the sideways speed so that the total inward acceleration equals v²/R, what you need for a circle of radius R.
@@ -96,23 +108,9 @@ Compare three clocks here, all in microseconds of lag per distant hour. One held
 
 [Attach level-6-ring.gif]
 
-**The earlier magnetic test**
-
-Before settling on the heavier center, I tried pushing neighboring planets apart with magnets in the lighter 136:1 ring. In that version’s gravity-only baseline, a 300 km nudge ended in contact after 7.30 orbits. A 30 km nudge lasted 14.17 orbits.
-
-At long range, dipole force drops with the fourth power of distance and gravity drops with the square. Put the planets ten times farther apart and the magnetic force drops by a factor of 10,000, while gravity drops by a factor of 100.
-
-- Jupiter-scale dipoles supplied about five billionths of the gravitational pull between neighbors. The 300 km run ended in contact at about the same time.
-
-- In the idealized feedback test, each pair got dipoles almost 3,000 times Jupiter’s magnetic moment. The 30 km case stayed within 1.85% of the target spacing for 18 orbits. With the 300 km nudge, two planets touched at 8.62 orbits.
-
-A clock following a prescribed path in the gap lagged by about 14.44 microseconds per distant hour. I wanted to see how much of that was still there farther out.
-
-[Attach magnetic-feedback.gif]
-
 **A clock outside the lighter ring**
 
-For the exterior check on that same 136:1 ring, I held a clock still at twice the ring’s radius, 600,000 km out. It lost about 4.87 microseconds per distant hour. The planets went past and gave that rate a little wobble, only 2.09 nanoseconds per hour from peak to peak over 18 orbits. Most of the lag came from the heavy body in the middle.
+Back in the lighter 136:1 ring, a clock following a path through a gap lagged by about 14.44 microseconds per distant hour. To see what was left farther out, I held a clock still at twice that ring’s radius, 600,000 km from the center. It lost about 4.87 microseconds per distant hour. The planets went past and gave that rate a little wobble, only 2.09 nanoseconds per hour from peak to peak over 18 orbits. Most of the lag came from the heavy body in the middle.
 
 [Attach exterior-clocks.gif]
 
