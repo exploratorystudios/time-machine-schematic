@@ -176,9 +176,9 @@
         <li><a href="#step-11">Your watch</a></li>
         <li><a href="#step-12">First clock reading</a></li>
         <li><a href="#step-13">First seven-planet ring</a></li>
-        <li><a href="#step-14">Magnetic feedback</a></li>
-        <li><a href="#step-15">Clocks outside the ring</a></li>
         <li><a href="#step-16">Stabilizing Level 6</a></li>
+        <li><a href="#step-14">Earlier magnetic test</a></li>
+        <li><a href="#step-15">Outside the lighter ring</a></li>
         <li><a href="#step-17">The 3D formation</a></li>
         <li><a href="#step-18">Release from rest</a></li>
         <li><a href="#step-19">Why spin leaves a pull</a></li>
@@ -304,9 +304,21 @@
         <p>This is a Maxwell ring, named for James Clerk Maxwell’s work on Saturn’s rings. If the central mass is heavy enough, the spacing can hold up to small disturbances. My first center weighed as much as 136 of the planets. Give one planet a nudge and the gaps start to grow and shrink.</p>
       </section>
 
+      <section id="step-16" class="step" aria-labelledby="step-16-title">
+        <h2 id="step-16-title">How I made the seven-planet ring stable</h2>
+        <p>The first ring could keep its spacing if I started every planet in exactly the right place at exactly the right speed. To find that speed, I added up the gravity from the central mass and the other six planets. With the planets evenly spaced, the pulls along the orbit cancel in pairs and the inward pulls add up. I set the sideways speed so that the total inward acceleration equals <var>v</var>²/<var>R</var>, what you need for a circle of radius <var>R</var>.</p>
+        <p>Then move one planet a little. The gaps become uneven, the planets pull on each other unevenly, and that can make the next gap bigger still. In the Maxwell-ring calculation for seven equal planets, the center has to weigh about 140 times one planet before small disturbances stop growing in the orbital plane. My first center weighed 136. For Level 6 I raised it to 200 so the center’s pull dominates more strongly, then recalculated the sideways speed. At the same 300,000 km radius, the planets now go about 18.5 km/s and get around in 28.3 hours. The center is about 0.8 Jupiter masses in a sphere 60,000 km in radius.</p>
+        <p>I tested the new ring under gravity alone. I moved one planet 30 km outward and left its velocity alone. Over 36 orbits, the spacing wobbled by at most 0.34%. Starting 300 km out gave it a bigger wobble, about 3.4%, and that stayed bounded over the run. That’s the difference I was after. I can bump the ring a little and it keeps orbiting with roughly the same gaps.</p>
+        <p>Compare three clocks here, all in microseconds of lag per distant hour. One held 10,000 km above the outward side of a planet loses 14.4. A clock riding on that planet’s surface loses 24.0, including the effect of its speed. A clock at rest on the surface of the central mass loses 68.3.</p>
+        <figure>
+          <img src="assets/level-6-ring.gif" width="820" height="516" loading="lazy" decoding="async" alt="Seven planets orbit a large central mass. Three clock positions light up in turn: held outside a planet, standing on a planet, and resting on the central mass.">
+          <figcaption><a href="assets/level-6-ring.gif" download aria-label="Download Level 6 ring GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
       <section id="step-14" class="step" aria-labelledby="step-14-title">
-        <h2 id="step-14-title">Can magnets fix the gaps?</h2>
-        <p>I nudged one planet outward. With gravity alone, a 300 km nudge ended in contact after 7.30 orbits. With a 30 km nudge, the planets made it 14.17 orbits. So I tried putting a magnetic push between neighbors.</p>
+        <h2 id="step-14-title">The earlier magnetic test</h2>
+        <p>Before settling on the heavier center, I tried pushing neighboring planets apart with magnets in the lighter 136:1 ring. In that version’s gravity-only baseline, a 300 km nudge ended in contact after 7.30 orbits. A 30 km nudge lasted 14.17 orbits.</p>
         <p>At long range, dipole force drops with the fourth power of distance and gravity drops with the square. Put the planets ten times farther apart and the magnetic force drops by a factor of 10,000, while gravity drops by a factor of 100.</p>
         <ul>
           <li>Jupiter-scale dipoles supplied about five billionths of the gravitational pull between neighbors. The 300 km run ended in contact at about the same time.</li>
@@ -320,29 +332,17 @@
       </section>
 
       <section id="step-15" class="step" aria-labelledby="step-15-title">
-        <h2 id="step-15-title">Move the clock outside the ring</h2>
-        <p>I held a clock still at twice the ring’s radius, 600,000 km out. It lost about 4.87 microseconds per distant hour. The planets went past and gave that rate a little wobble, only 2.09 nanoseconds per hour from peak to peak over 18 orbits. Most of the lag came from the heavy body in the middle.</p>
+        <h2 id="step-15-title">A clock outside the lighter ring</h2>
+        <p>For the exterior check on that same 136:1 ring, I held a clock still at twice the ring’s radius, 600,000 km out. It lost about 4.87 microseconds per distant hour. The planets went past and gave that rate a little wobble, only 2.09 nanoseconds per hour from peak to peak over 18 orbits. Most of the lag came from the heavy body in the middle.</p>
         <figure>
           <img src="assets/exterior-clocks.gif" width="820" height="516" loading="lazy" decoding="async" alt="The ring of seven planets turns past a clock held still at twice its radius. Its lag stays near 4.87 microseconds per distant hour, wobbling by about 2 nanoseconds as each planet passes.">
           <figcaption><a href="assets/exterior-clocks.gif" download aria-label="Download exterior clocks GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
-      <section id="step-16" class="step" aria-labelledby="step-16-title">
-        <h2 id="step-16-title">How I made the seven-planet ring stable</h2>
-        <p>The first ring could keep its spacing if I started every planet in exactly the right place at exactly the right speed. To find that speed, I added up the gravity from the central mass and the other six planets. With the planets evenly spaced, the pulls along the orbit cancel in pairs and the inward pulls add up. I set the sideways speed so that the total inward acceleration equals <var>v</var>²/<var>R</var>, what you need for a circle of radius <var>R</var>.</p>
-        <p>Then move one planet a little. The gaps become uneven, the planets pull on each other unevenly, and that can make the next gap bigger still. In the Maxwell-ring calculation for seven equal planets, the center has to weigh about 140 times one planet before small disturbances stop growing in the orbital plane. My first center weighed 136. For Level 6 I raised it to 200 so the center’s pull dominates more strongly, then recalculated the sideways speed. At the same 300,000 km radius, the planets now go about 18.5 km/s and get around in 28.3 hours. The center is about 0.8 Jupiter masses in a sphere 60,000 km in radius.</p>
-        <p>I tested the new ring under gravity alone. I moved one planet 30 km outward and left its velocity alone. Over 36 orbits, the spacing wobbled by at most 0.34%. Starting 300 km out gave it a bigger wobble, about 3.4%, and that stayed bounded over the run. That’s the difference I was after. I can bump the ring a little and it keeps orbiting with roughly the same gaps.</p>
-        <p>Compare three clocks here, all in microseconds of lag per distant hour. One held 10,000 km above the outward side of a planet loses 14.4. A clock riding on that planet’s surface loses 24.0, including the effect of its speed. A clock at rest on the surface of the central mass loses 68.3.</p>
-        <figure>
-          <img src="assets/level-6-ring.gif" width="820" height="516" loading="lazy" decoding="async" alt="Seven planets orbit a large central mass. Three clock positions light up in turn: held outside a planet, standing on a planet, and resting on the central mass.">
-          <figcaption><a href="assets/level-6-ring.gif" download aria-label="Download Level 6 ring GIF">Download GIF</a></figcaption>
-        </figure>
-      </section>
-
       <section id="step-17" class="step" aria-labelledby="step-17-title">
         <h2 id="step-17-title">The first ring of rings was a 3D lattice</h2>
-        <p>Next I made twelve copies of the lighter, 136-planet-mass version and spaced their centers 1 AU apart on a hollow 3D lattice. One astronomical unit is about 150 million km, roughly the distance from Earth to the Sun.</p>
+        <p>The first 3D formation used twelve copies of the lighter ring. I spaced their centers 1 AU apart on a hollow 3D lattice. One astronomical unit is about 150 million km, roughly the distance from Earth to the Sun.</p>
         <p>I checked three clocks before releasing the rings. The empty center lost about 234 nanoseconds per distant hour. At 2 AU out, it was 115 nanoseconds. A clock 500,000 km outward from one ring’s center lost 6.02 microseconds. In this layout the biggest lag I measured was out by a ring, where the clock was much closer to a heavy body.</p>
       </section>
 
