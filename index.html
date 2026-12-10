@@ -127,6 +127,24 @@
   }
   footer p { margin: 0 0 .45rem; }
   footer nav { display: flex; flex-wrap: wrap; gap: .2rem 1.05rem; }
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .awaiting-reveal:not(:focus-within) { opacity: 0; }
+    .step.reveal-in-view {
+      animation: section-reveal 540ms cubic-bezier(.2, .68, .3, 1) backwards;
+    }
+    .step figure.reveal-in-view {
+      animation: figure-reveal 700ms cubic-bezier(.2, .72, .28, 1) 100ms backwards;
+    }
+    .step.reveal-in-view:focus-within, .step figure.reveal-in-view:focus-within { animation: none; }
+    @keyframes section-reveal {
+      from { opacity: 0; transform: translateY(.85rem); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes figure-reveal {
+      from { opacity: 0; transform: translateY(1rem) scale(.985); }
+      to { opacity: 1; transform: none; }
+    }
+  }
   @media (max-width: 48rem) {
     .layout { display: block; }
     .contents {
@@ -455,6 +473,20 @@ const walkthroughText = Array.from(messages.querySelectorAll('.step'), step => {
   }
   return ['**' + heading + '**', ...paragraphs].join('\n\n');
 }).join('\n\n');
+
+if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const reveal = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.replace('awaiting-reveal', 'reveal-in-view');
+      observer.unobserve(entry.target);
+    }
+  }, { rootMargin: '0px 0px -24px 0px' });
+  for (const item of messages.querySelectorAll('.step, figure')) {
+    item.classList.add('awaiting-reveal');
+    reveal.observe(item);
+  }
+}
 
 document.querySelector('#copy').addEventListener('click', async () => {
   try {
