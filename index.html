@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="A time travel experiment with rotating chambers, gravity, and a pair of clocks, taken much further than it should go.">
+<meta name="description" content="How to send someone forward in time while they stand perfectly still. From one magnet to a new base Time Chamber, Hyper Time Cubes, Temporal Lasers, a Temporal Crystal, Temporal Reflectors, and a calm-room Time Stasis Chamber.">
 <title>A small time machine experiment</title>
 <style>
   :root {
@@ -128,7 +128,6 @@
   footer p { margin: 0 0 .45rem; }
   footer nav { display: flex; flex-wrap: wrap; gap: .2rem 1.05rem; }
   @media screen and (prefers-reduced-motion: no-preference) {
-    .awaiting-reveal:not(:focus-within) { opacity: 0; }
     .step.reveal-in-view {
       animation: section-reveal 540ms cubic-bezier(.2, .68, .3, 1) backwards;
     }
@@ -137,11 +136,11 @@
     }
     .step.reveal-in-view:focus-within, .step figure.reveal-in-view:focus-within { animation: none; }
     @keyframes section-reveal {
-      from { opacity: 0; transform: translateY(.85rem); }
+      from { opacity: .65; transform: translateY(.85rem); }
       to { opacity: 1; transform: none; }
     }
     @keyframes figure-reveal {
-      from { opacity: 0; transform: translateY(1rem) scale(.985); }
+      from { opacity: .55; transform: translateY(1rem) scale(.985); }
       to { opacity: 1; transform: none; }
     }
   }
@@ -167,11 +166,11 @@
 <main>
   <header class="masthead">
     <h1>A small time machine experiment</h1>
-    <p>I wanted to see how much I could get two clocks to disagree. So I started with one magnet. Things got a little out of hand.</p>
+    <p>How do you send someone forward in time while they stand perfectly still? Start with one magnet and a faraway clock to keep me honest. End with a calm little room in the middle of 80,000 Earths of held time, where an hour outside is 31 seconds inside. It got out of hand.</p>
     <div class="actions">
       <button type="button" id="copy">Copy text</button>
       <a id="download-text" href="assets/text.txt" download>Download text</a>
-      <a href="time_machine.html">Open simulation</a>
+      <a href="time_machine.html">Open the Time Machine Toolkit</a>
       <span id="copy-status" role="status"></span>
     </div>
   </header>
@@ -181,38 +180,81 @@
       <details id="step-navigation" open>
         <summary>Jump to a section</summary>
         <ol>
-        <li><a href="#step-1">Central magnet</a></li>
-        <li><a href="#step-2">Orbiting electromagnets</a></li>
-        <li><a href="#step-3">Outer masses</a></li>
-        <li><a href="#step-4">Chamber network</a></li>
-        <li><a href="#step-5">Planet-sized lattice</a></li>
-        <li><a href="#step-6">Mutual orbit</a></li>
-        <li><a href="#step-7">Black-hole comparison</a></li>
+        <li><a href="#names">Two clocks</a></li>
+        <li><a href="#step-1">Core Magnet</a></li>
+        <li><a href="#step-2">Orbit Magnets</a></li>
+        <li><a href="#step-3">The Time Chamber</a></li>
+        <li><a href="#step-4">Time Cubes and the Time Network</a></li>
+        <li><a href="#step-5">The Time Planet</a></li>
+        <li><a href="#step-6">Two planets in orbit</a></li>
+        <li><a href="#step-12">The falling clock</a></li>
         <li><a href="#step-8">Temporal fields and wells</a></li>
-        <li><a href="#step-9">Clock-rate oscillation</a></li>
-        <li><a href="#step-10">Gravitational waves</a></li>
+        <li><a href="#step-9">Temporal waves</a></li>
+        <li><a href="#step-10">Not a gravitational wave</a></li>
+        <li><a href="#step-7">Black-hole comparison</a></li>
         <li><a href="#step-11">Your watch</a></li>
-        <li><a href="#step-12">First clock reading</a></li>
-        <li><a href="#step-13">First seven-planet ring</a></li>
-        <li><a href="#step-14">Unstable ring and magnets</a></li>
-        <li><a href="#step-16">Stabilizing Level 6</a></li>
-        <li><a href="#step-15">Outside the lighter ring</a></li>
-        <li><a href="#step-17">The 3D formation</a></li>
-        <li><a href="#step-18">Release from rest</a></li>
-        <li><a href="#step-19">Why spin leaves a pull</a></li>
-        <li><a href="#step-20">Level 7</a></li>
+        <li><a href="#step-13">The first Time Ring</a></li>
+        <li><a href="#step-14">Wobbly ring, big magnets</a></li>
+        <li><a href="#step-16">Fixing the Time Ring</a></li>
+        <li><a href="#step-15">Outside the ring</a></li>
+        <li><a href="#step-17">Planetary Time Lattice</a></li>
+        <li><a href="#step-18">Letting go</a></li>
+        <li><a href="#step-19">Why spinning doesn’t help</a></li>
+        <li><a href="#step-20">The Time Ring Array</a></li>
         <li><a href="#step-21">Clock comparison</a></li>
-        <li><a href="#step-22">Nested navigation</a></li>
+        <li><a href="#step-22">Click back to the magnet</a></li>
         <li><a href="#step-23">Black-hole check</a></li>
-        <li><a href="#step-24">How much time travel?</a></li>
+        <li><a href="#step-24">Why planets are the wrong tool</a></li>
+        <li><a href="#rules">The rules of temporal mechanics</a></li>
+        <li><a href="#rule-2">Rule 2: the swing</a></li>
+        <li><a href="#rule-3">Rule 3: exchange rates</a></li>
+        <li><a href="#rule-5">Rule 5: black holes</a></li>
+        <li><a href="#new-base-chamber">A new base Time Chamber</a></li>
+        <li><a href="#base-chamber-hurdles">The hurdles</a></li>
+        <li><a href="#hyper-time-cube">Hyper Time Cube</a></li>
+        <li><a href="#traveling-ripple">Rule 4: time is stiff</a></li>
+        <li><a href="#one-emitter">The Temporal Emitter</a></li>
+        <li><a href="#temporal-laser">Temporal Laser</a></li>
+        <li><a href="#laser-timing">Laser timing</a></li>
+        <li><a href="#mirror-laser">Mirror Laser</a></li>
+        <li><a href="#temporal-beam">Temporal Beam</a></li>
+        <li><a href="#temporal-crystal">Temporal Crystal</a></li>
+        <li><a href="#crystal-resonance">Resonance</a></li>
+        <li><a href="#tune-crystal">Tuning</a></li>
+        <li><a href="#one-reflector">One Temporal Reflector</a></li>
+        <li><a href="#sculpt">Sculpting</a></li>
+        <li><a href="#temporal-mantle">Temporal Mantle</a></li>
+        <li><a href="#temporal-reflectors">Temporal Reflectors</a></li>
+        <li><a href="#passenger">Where the passenger stands</a></li>
+        <li><a href="#rule-6">Rule 6: the calm room</a></li>
+        <li><a href="#temporal-balance">Temporal Balance</a></li>
+        <li><a href="#three-sevenths">Three-Sevenths Ceiling</a></li>
+        <li><a href="#load-bearing-crystal">The load-bearing crystal</a></li>
+        <li><a href="#stasis-core">The Stasis Core</a></li>
+        <li><a href="#room-wall">The room wall</a></li>
+        <li><a href="#real-walls">Paying for the walls</a></li>
+        <li><a href="#stored-waves">The stored waves</a></li>
+        <li><a href="#outer-wall">The outer wall</a></li>
+        <li><a href="#fill">Fill it</a></li>
+        <li><a href="#steering">Holding it steady</a></li>
+        <li><a href="#calm-chamber">The Time Stasis Chamber</a></li>
+        <li><a href="#time-stasis">Time stasis</a></li>
+        <li><a href="#size-and-bill">Size and power bill</a></li>
+        <li><a href="#made-up">Real vs made up</a></li>
         </ol>
       </details>
     </nav>
 
     <article id="messages" aria-label="Time machine walkthrough">
+      <section id="names" class="step" aria-labelledby="names-title">
+        <h2 id="names-title">We need two clocks. And a few names.</h2>
+        <p>Every test here uses two clocks. One stays far away and minds its own business. The other goes in the machine, rides on one of its parts, or sits next to it. An hour on the faraway clock is my yardstick. If the test clock only records half an hour in that time, it’s running at half speed. That difference is <b>time dilation</b>, and it’s real: GPS satellites have to correct for it every day.</p>
+        <p>The amount the test clock falls behind, I call the <b>temporal drag</b>. The goal: a <b>Time Stasis Chamber</b>, a room that carries a passenger forward in time while they sit perfectly still. Everything here is a computer simulation. It starts with a little assembly of magnets and heavy balls, which I call the <b>Time Chamber</b>, because “the thing with the magnets” was only going to last about two paragraphs.</p>
+      </section>
+
       <section id="step-1" class="step" aria-labelledby="step-1-title">
-        <h2 id="step-1-title">Start with one magnet</h2>
-        <p>So, to boil it down, start with a magnet in the middle of a chamber. It spins around its long axis, and that axis can turn around a second one. That’s what I mean by dual-axial rotation here. In the simulator I start from rest and switch on one motion at a time.</p>
+        <h2 id="step-1-title">Start with the Core Magnet</h2>
+        <p>Put the <b>Core Magnet</b> in the middle of the Time Chamber. It spins around its long axis, and that axis swings around a second axis, like a spinning top that’s also wobbling. In the simulator I start everything at rest and switch on one motion at a time.</p>
         <figure>
           <img src="assets/central-magnet.gif" width="820" height="516" decoding="async" alt="A stripe spins around the magnet’s tilted long axis. The long axis itself turns about the chamber’s axis.">
           <figcaption><a href="assets/central-magnet.gif" download aria-label="Download central magnet GIF">Download GIF</a></figcaption>
@@ -220,8 +262,8 @@
       </section>
 
       <section id="step-2" class="step" aria-labelledby="step-2-title">
-        <h2 id="step-2-title">Give it three neighbors</h2>
-        <p>Now put three smaller electromagnets around it, each starting in a different orbital plane. Each one can spin on two axes as it goes around. The orbit itself can turn on two axes too. I can spin the magnet, send it around its orbit, or turn the whole orbit separately.</p>
+        <h2 id="step-2-title">Give it three Orbit Magnets</h2>
+        <p>Around it go three smaller electromagnets, each on its own tilted orbit. These are the <b>Orbit Magnets</b>. Each one spins on two axes while it orbits, and each orbit can tilt and turn too. It’s a lot of spinning. It’s going to get worse.</p>
         <figure>
           <img src="assets/outer-electromagnets.gif" width="820" height="516" loading="lazy" decoding="async" alt="Three small magnets travel on separate paths around the middle. Their bodies spin and their orbit planes turn.">
           <figcaption><a href="assets/outer-electromagnets.gif" download aria-label="Download orbiting electromagnets GIF">Download GIF</a></figcaption>
@@ -229,9 +271,9 @@
       </section>
 
       <section id="step-3" class="step" aria-labelledby="step-3-title">
-        <h2 id="step-3-title">Put the heavy stuff farther out</h2>
-        <p>Farther out, I put six heavy spheres in three opposite pairs. The spheres spin on two axes and their orbit planes can turn on two axes. That makes ten bodies in one chamber, with most of the mass in those six spheres.</p>
-        <p>Here’s the time-machine part. I give one clock a path through the system and leave another clock at rest far away. As the spheres move, the gravitational potential along the first clock’s path changes. That potential and the clock’s own speed affect how much time it records. The difference when I compare the two is the lag.</p>
+        <h2 id="step-3-title">Finish the Time Chamber</h2>
+        <p>Farther out go six heavy <b>Mass Spheres</b> in three opposite pairs, spinning and orbiting on two axes each. That’s ten moving bodies in one chamber. The whole thing is about 4.6 meters across and weighs around 5,000 tonnes, about as much as a small cargo ship.</p>
+        <p>I put the test clock on the surface of one spinning sphere. Two things make a clock run slow: being deep in a gravity well, and moving fast. Here almost all of the temporal drag comes from the clock’s speed, and it’s tiny. So I tried packing more chambers together to see how much their weight could add.</p>
         <figure>
           <img src="assets/01-chamber.gif" width="820" height="516" loading="lazy" decoding="async" alt="One central magnet, three orbiting magnets, and six heavy spheres travel on the nested paths of one chamber.">
           <figcaption><a href="assets/01-chamber.gif" download aria-label="Download outer masses GIF">Download GIF</a></figcaption>
@@ -239,8 +281,8 @@
       </section>
 
       <section id="step-4" class="step" aria-labelledby="step-4-title">
-        <h2 id="step-4-title">Make 48 of those</h2>
-        <p>Put a chamber at each corner of a cube, then arrange six of those cubes around a shared center. That’s 48 chambers and 480 moving parts. This is about where the zoom slider starts earning its keep. For the next step, I can repeat either individual chambers or the whole 48-chamber network.</p>
+        <h2 id="step-4-title">Stack up the Time Cubes</h2>
+        <p>Put a Time Chamber on each corner of a cube and you have a <b>Time Cube</b>. Arrange six Time Cubes around a shared center and you have a <b>Time Network</b>: 48 chambers, 480 moving bodies, and a zoom slider that is now doing a lot of heavy lifting.</p>
         <figure>
           <img src="assets/chamber-network.gif" width="820" height="516" loading="lazy" decoding="async" alt="A cube has a chamber on each of its eight corners. A network uses six of these cubes, for 48 chambers.">
           <figcaption><a href="assets/chamber-network.gif" download aria-label="Download chamber network GIF">Download GIF</a></figcaption>
@@ -248,9 +290,9 @@
       </section>
 
       <section id="step-5" class="step" aria-labelledby="step-5-title">
-        <h2 id="step-5-title">Borrow a pattern from crystals</h2>
-        <p>Picture a cube with a place for a chamber or network at each corner and at the center of each face. Repeat that pattern in three dimensions and you get a face-centered cubic lattice. Each place you can put a piece is a site.</p>
-        <p>I fill sites in two layers around a hollow center, with different masses in the inner and outer layers. Keep repeating the pattern out to about the radius of Earth and you have a planet-sized lattice.</p>
+        <h2 id="step-5-title">Build a Time Planet</h2>
+        <p>To pack these together, picture a 3D grid of boxes. Put a chamber or a network on every corner and in the middle of every face, then repeat in all directions. (Crystal people call this face-centered cubic. Oranges at the grocery store stack the same way.)</p>
+        <p>I filled the grid in two layers around a hollow middle, with different weights in each layer, and kept going until the ball was about the size of Earth. That’s a <b>Time Planet</b>. Yes, I built a planet out of time machines. No, it didn’t work. Keep reading.</p>
         <figure>
           <img src="assets/02-layered-lattice.gif" width="820" height="516" loading="lazy" decoding="async" alt="Corners and face centers form a repeating lattice. A cutaway shows two layers of modules around an empty center.">
           <figcaption><a href="assets/02-layered-lattice.gif" download aria-label="Download planet-sized lattice GIF">Download GIF</a></figcaption>
@@ -259,90 +301,85 @@
 
       <section id="step-6" class="step" aria-labelledby="step-6-title">
         <h2 id="step-6-title">Put two of the planets in orbit</h2>
-        <p>At Level 5, I average the mass in each lattice into spherical layers and work out how fast the two bodies have to move sideways for gravity to keep them in a circular orbit. Both circle their shared center of mass, the barycenter.</p>
-        <p>Then I launch a small clock beyond the pair and let it fall freely under the gravity of both bodies. Now I have a path I can follow to see how much time the clock records along the way.</p>
+        <p>Two Time Planets make a <b>Time Pair</b>. I worked out how fast each has to move sideways so gravity keeps them on a circle, both going around their shared balance point. Then I dropped a test clock from outside their orbit and let it fall toward them.</p>
       </section>
 
-      <section id="step-7" class="step" aria-labelledby="step-7-title">
-        <h2 id="step-7-title">Try one clock around a black hole</h2>
-        <p>How much more could a clock lag in really strong gravity? For that comparison I use one small clock on a circular orbit around a nonspinning black hole. Its event horizon is the boundary light can’t escape from once it’s inside.</p>
-        <p>At the inner limit of stable circular orbits, three horizon radii out, the orbiting clock records about 0.707 seconds per distant second. To put a whole formation there, I’d also have to work out whether its members could hold their orbits and survive the difference in gravity between their near and far sides. Those differences are tides.</p>
-        <figure>
-          <img src="assets/03-orbital-balance.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two lattices circle their center of mass. In a separate model, a test clock orbits a nonspinning black hole.">
-          <figcaption><a href="assets/03-orbital-balance.gif" download aria-label="Download black-hole orbit GIF">Download GIF</a></figcaption>
-        </figure>
+      <section id="step-12" class="step" aria-labelledby="step-12-title">
+        <h2 id="step-12-title">The falling clock</h2>
+        <p>At the moment I let go, the falling clock was losing about 346 nanoseconds per hour. That’s a third of a millionth of a second. Two Earth-sized planets made of time machines, and the clock barely noticed.</p>
       </section>
 
       <section id="step-8" class="step" aria-labelledby="step-8-title">
         <h2 id="step-8-title">What I mean by a temporal field</h2>
-        <p>Back at the two planets, imagine holding a clock at every point around them. How much time would each one lose in an hour on the distant clock? Put those numbers on a map and that’s what I’m calling the temporal field. Think weather map, except the forecast is how much your watch falls behind.</p>
-        <p>To make the map, I add up the gravitational potential from the masses at each point. A nearby mass makes a bigger contribution than the same mass farther away. If the clock is moving, I also account for how fast it’s going. The map for clocks held still can look different from the one for clocks going around with the planets.</p>
-        <p>I draw the surface lower wherever the clocks lose more time. Those dips are the temporal wells, and they go around with the planets. A clock held at the barycenter stays the same distance from both planets, so its lag stays steady while the wells go around it.</p>
+        <p>Now imagine holding a clock at every point around the two planets, and writing down how much time each one loses per hour. Put those numbers on a map. That’s the <b>temporal field</b>: a weather map where the forecast is how far behind your watch will fall.</p>
+        <p>A <b>temporal well</b> is a spot on that map where clocks run slow. I draw it as a dip, deeper where time is slower. Here the wells ride along with the planets, while a clock in the exact middle stays the same distance from both and loses time at a steady rate.</p>
         <figure>
-          <img src="assets/temporal-well.gif" width="820" height="516" loading="lazy" decoding="async" alt="The dips in the clock-rate map rotate with the two bodies. The clock held in the middle has a steady lag.">
+          <img src="assets/temporal-well.gif" width="820" height="516" loading="lazy" decoding="async" alt="The dips in the clock-rate map rotate with the two bodies. The clock held in the middle has a steady temporal drag.">
           <figcaption><a href="assets/temporal-well.gif" download aria-label="Download moving temporal wells GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-9" class="step" aria-labelledby="step-9-title">
         <h2 id="step-9-title">What a clock sees as a well passes</h2>
-        <p>Leave a clock in one spot outside the pair. Each planet gets a turn passing close to it, and the rate of lag peaks twice per orbit for equal masses. Plot that rate over time and you get the wave-shaped line I’m calling a “temporal wave.” It’s the rate that rises and falls as the wells sweep past. The time the clock has already lost keeps adding up.</p>
+        <p>Leave a clock in one spot outside the pair. Each planet swings past it once per orbit, so the clock runs a bit slower, then a bit faster, twice per lap. That rise and fall of the clock’s speed is a <b>temporal wave</b>. The well is <i>where</i> time runs slow. The wave is time’s speed going up and down <i>over time</i>. A big swing can still average out to almost nothing, which will become a theme.</p>
         <figure>
-          <img src="assets/temporal-rate-wave.gif" width="820" height="516" loading="lazy" decoding="async" alt="The fixed outer clock’s lag peaks twice as the two equal masses make one circuit.">
+          <img src="assets/temporal-rate-wave.gif" width="820" height="516" loading="lazy" decoding="async" alt="The fixed outer clock’s temporal drag peaks twice as the two equal masses make one circuit.">
           <figcaption><a href="assets/temporal-rate-wave.gif" download aria-label="Download clock-rate oscillation GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-10" class="step" aria-labelledby="step-10-title">
-        <h2 id="step-10-title">What a gravitational wave does</h2>
-        <p>A gravitational wave travels out through spacetime and carries energy. Picture a ring of freely floating markers. A wave passing through can stretch their separation in one direction, squeeze it in the other, then reverse. The expanding dashed rings in the simulator illustrate that outward travel. The clock-rate plot above tracks the changing field near the orbiting masses.</p>
+        <h2 id="step-10-title">A temporal wave is not a gravitational wave</h2>
+        <p>People mix these up, so here’s the difference. A <b>gravitational wave</b> stretches and squeezes <i>distances</i>. Picture a ring of floating markers: the wave makes it oval one way, then the other. It doesn’t make clocks run slow. A <b>temporal wave</b> is the clock’s <i>speed</i> itself rising and falling. Different wave, different job. This project is about the second kind.</p>
         <figure>
-          <img src="assets/04-wells-and-waves.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two gravity wells rotate with the masses. In a separate view, a passing wave stretches a ring of markers and squeezes it across the other axis.">
+          <img src="assets/04-wells-and-waves.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two wells rotate with the masses. In a separate view, a passing gravitational wave stretches a ring of markers and squeezes it across the other axis.">
           <figcaption><a href="assets/04-wells-and-waves.gif" download aria-label="Download gravitational waves GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="step-7" class="step" aria-labelledby="step-7-title">
+        <h2 id="step-7-title">Try one clock around a black hole</h2>
+        <p>For a sense of scale, I put a clock on the closest stable orbit around a black hole, three times the size of its edge (the <b>event horizon</b>, the point of no return for light). That clock ticks about 0.707 seconds for every faraway second. That’s my benchmark. The rule for the machine: get there <i>without</i> a black hole. I also have to watch the <b>tides</b>, the difference in pull between your head and your feet.</p>
+        <figure>
+          <img src="assets/03-orbital-balance.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two lattices circle their center of mass. In a separate model, a test clock orbits a nonspinning black hole.">
+          <figcaption><a href="assets/03-orbital-balance.gif" download aria-label="Download black-hole orbit GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-11" class="step" aria-labelledby="step-11-title">
         <h2 id="step-11-title">Does it feel like slow motion?</h2>
-        <p>Your own watch ticks normally. So does everything else riding along with you. Take the black-hole comparison and give yourself a circular orbit at four horizon radii. Your watch records about 7.91 seconds while the distant one records 10. You find out when you compare the clocks. If the tides are strong enough, the stretching is something you could feel.</p>
+        <p>Nope. Your watch ticks normally. Your heartbeat feels normal. Everything riding along with you is slowed by the same amount, so nothing looks strange. Orbit a black hole at four times its horizon size and your watch records 7.91 seconds while the faraway one records 10. You only find out when you compare clocks afterward. (The tides, on the other hand, you might feel.)</p>
         <figure>
           <img src="assets/05-clock-perspectives.gif" width="820" height="516" loading="lazy" decoding="async" alt="The distant clock records ten seconds while a clock orbiting four horizon radii from a nonspinning black hole records 7.91 seconds.">
           <figcaption><a href="assets/05-clock-perspectives.gif" download aria-label="Download the traveler’s clock GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
-      <section id="step-12" class="step" aria-labelledby="step-12-title">
-        <h2 id="step-12-title">The first clock reading</h2>
-        <p>At launch, the Level 5 clock is falling behind at about 346 nanoseconds per distant hour. That’s the rate at launch. To find the difference at the end of a trip, I’d add up the lag along the whole path.</p>
-        <p>Anyway, 346 nanoseconds seemed like a perfectly reasonable excuse to add more planets.</p>
-      </section>
-
       <section id="step-13" class="step" aria-labelledby="step-13-title">
-        <h2 id="step-13-title">Seven planets on one orbit</h2>
-        <p>I put seven identical planet-sized lattices on a circle around a heavier body, 300,000 km from the center. Neighbors start about 260,000 km apart, and all seven go around in 34.21 hours. In a view that turns with the orbit, you can watch the gaps directly.</p>
-        <p>This is a Maxwell ring, named for James Clerk Maxwell’s work on Saturn’s rings. If the central mass is heavy enough, the spacing can hold up to small disturbances. My first center weighed as much as 136 of the planets. Give one planet a nudge and the gaps start to grow and shrink.</p>
+        <h2 id="step-13-title">The first Time Ring</h2>
+        <p>Seven Time Planets on a circle around a heavier body make a <b>Time Ring</b>. They start 300,000 km from the center, about 260,000 km apart, and go around once every 34.21 hours.</p>
+        <p>This setup is called a Maxwell ring, after James Clerk Maxwell, who worked out how Saturn’s rings stay together. If the middle is heavy enough, the spacing survives small bumps. My first center weighed as much as 136 planets. I bumped one planet and the gaps started growing.</p>
       </section>
 
       <section id="step-14" class="step" aria-labelledby="step-14-title">
-        <h2 id="step-14-title">The unstable ring and the magnet test</h2>
-        <p>I gave one planet in the 136:1 ring a nudge. With gravity alone, a 300 km nudge brought two planets into contact after 7.30 orbits. A 30 km nudge lasted 14.17 orbits. So I tried pushing neighboring planets apart with magnets.</p>
-        <p>At long range, dipole force drops with the fourth power of distance and gravity drops with the square. Put the planets ten times farther apart and the magnetic force drops by a factor of 10,000, while gravity drops by a factor of 100.</p>
+        <h2 id="step-14-title">The wobbly ring and the magnet test</h2>
+        <p>With gravity alone, a 300 km nudge had two planets touching after 7.30 orbits. A 30 km nudge lasted 14.17. So I tried pushing neighbors apart with magnets.</p>
+        <p>Bad news for magnets: their push fades much faster with distance than gravity’s pull. Move ten times farther away and the magnetic push drops 10,000-fold, while gravity only drops 100-fold.</p>
         <ul>
-          <li>Jupiter-scale dipoles supplied about five billionths of the gravitational pull between neighbors. The 300 km run ended in contact at about the same time.</li>
-          <li>In the idealized feedback test, each pair got dipoles almost 3,000 times Jupiter’s magnetic moment. The 30 km case stayed within 1.85% of the target spacing for 18 orbits. With the 300 km nudge, two planets touched at 8.62 orbits.</li>
+          <li>Magnets as strong as Jupiter’s gave about five billionths of the pull between neighbors. The planets touched on schedule anyway.</li>
+          <li>With magic, perfectly steered magnets almost 3,000 times stronger than Jupiter’s, the 30 km case held its spacing for 18 orbits. The 300 km case still crashed at 8.62 orbits.</li>
         </ul>
         <figure>
-          <img src="assets/magnetic-feedback.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two cards show the seven-planet ring after a 30 km nudge. With gravity alone, the planets drift out of their slots until two touch at 14.17 orbits. With idealized magnetic feedback, they stay in their slots for all 18 orbits.">
+          <img src="assets/magnetic-feedback.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two cards show the seven-planet ring after a 30 km nudge. With gravity alone, the planets drift until two touch at 14.17 orbits. With idealized magnetic feedback, they stay in their slots for all 18 orbits.">
           <figcaption><a href="assets/magnetic-feedback.gif" download aria-label="Download magnetic feedback GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-16" class="step" aria-labelledby="step-16-title">
         <h2 id="step-16-title">How I made the seven-planet ring stable</h2>
-        <p>The first ring could keep its spacing if I started every planet in exactly the right place at exactly the right speed. To find that speed, I added up the gravity from the central mass and the other six planets. With the planets evenly spaced, the pulls along the orbit cancel in pairs and the inward pulls add up. I set the sideways speed so that the total inward acceleration equals <var>v</var>²/<var>R</var>, what you need for a circle of radius <var>R</var>.</p>
-        <p>Then move one planet a little. The gaps become uneven, the planets pull on each other unevenly, and that can make the next gap bigger still. In the Maxwell-ring calculation for seven equal planets, the center has to weigh about 140 times one planet before small disturbances stop growing in the orbital plane. My first center weighed 136. For Level 6 I raised it to 200 so the center’s pull dominates more strongly, then recalculated the sideways speed. At the same 300,000 km radius, the planets now go about 18.5 km/s and get around in 28.3 hours. The center is about 0.8 Jupiter masses in a sphere 60,000 km in radius.</p>
-        <p>I tested the new ring under gravity alone. I moved one planet 30 km outward and left its velocity alone. Over 36 orbits, the spacing wobbled by at most 0.34%. Starting 300 km out gave it a bigger wobble, about 3.4%, and that stayed bounded over the run. That’s the difference I was after. I can bump the ring a little and it keeps orbiting with roughly the same gaps.</p>
-        <p>Compare three clocks here, all in microseconds of lag per distant hour. One held 10,000 km above the outward side of a planet loses 14.4. A clock riding on that planet’s surface loses 24.0, including the effect of its speed. A clock at rest on the surface of the central mass loses 68.3.</p>
+        <p>Maxwell’s math says seven planets need a center about 140 times heavier than one planet before small bumps stop growing. I had 136. Close, but no. I raised it to 200, about 0.8 Jupiters, and re-timed the orbits: 18.5 km/s, once around every 28.3 hours.</p>
+        <p>Then I bumped it again. A 30 km nudge made the spacing wobble by at most 0.34% over 36 orbits. A 300 km nudge, about 3.4%, and it stayed put. A ring you can bump without wrecking it. Progress.</p>
+        <p>The clocks, in millionths of a second lost per hour: hovering 10,000 km above a planet, 14.4. Riding on a planet, 24.0. Sitting on the big center, 68.3.</p>
         <figure>
           <img src="assets/level-6-ring.gif" width="820" height="516" loading="lazy" decoding="async" alt="Seven planets orbit a large central mass. Three clock positions light up in turn: held outside a planet, standing on a planet, and resting on the central mass.">
           <figcaption><a href="assets/level-6-ring.gif" download aria-label="Download Level 6 ring GIF">Download GIF</a></figcaption>
@@ -350,34 +387,32 @@
       </section>
 
       <section id="step-15" class="step" aria-labelledby="step-15-title">
-        <h2 id="step-15-title">A clock outside the lighter ring</h2>
-        <p>Back in the lighter 136:1 ring, a clock following a path through a gap lagged by about 14.44 microseconds per distant hour. To see what was left farther out, I held a clock still at twice that ring’s radius, 600,000 km from the center. It lost about 4.87 microseconds per distant hour. The planets went past and gave that rate a little wobble, only 2.09 nanoseconds per hour from peak to peak over 18 orbits. Most of the lag came from the heavy body in the middle.</p>
+        <h2 id="step-15-title">A clock outside the ring</h2>
+        <p>A clock held still at twice the ring’s radius lost about 4.87 millionths of a second per hour. As each planet went by, the rate wobbled by only about 2 billionths of a second per hour. Almost all of the temporal drag came from the heavy thing in the middle. The planets did a lot of orbiting for very little credit.</p>
         <figure>
-          <img src="assets/exterior-clocks.gif" width="820" height="516" loading="lazy" decoding="async" alt="The ring of seven planets turns past a clock held still at twice its radius. Its lag stays near 4.87 microseconds per distant hour, wobbling by about 2 nanoseconds as each planet passes.">
+          <img src="assets/exterior-clocks.gif" width="820" height="516" loading="lazy" decoding="async" alt="The ring of seven planets turns past a clock held still at twice its radius. Its temporal drag stays near 4.87 microseconds per distant hour, wobbling slightly as each planet passes.">
           <figcaption><a href="assets/exterior-clocks.gif" download aria-label="Download exterior clocks GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-17" class="step" aria-labelledby="step-17-title">
-        <h2 id="step-17-title">The first ring of rings was a 3D lattice</h2>
-        <p>The first 3D formation used twelve copies of the lighter ring. I spaced their centers 1 AU apart on a hollow 3D lattice. One astronomical unit is about 150 million km, roughly the distance from Earth to the Sun.</p>
-        <p>I checked three points in the temporal field before releasing the rings. The pulls cancel at the empty center, but the gravitational potentials add, so a clock there still lost about 234 nanoseconds per distant hour. At 2 AU out it was 115 nanoseconds. A clock 500,000 km outward from one ring’s center lost 6.02 microseconds. In this layout the deepest part I sampled was out by a ring, where the clock was much closer to a heavy body.</p>
+        <h2 id="step-17-title">Try a Planetary Time Lattice</h2>
+        <p>Next: twelve Time Rings arranged in a hollow 3D grid, 1 AU apart (one AU is the Earth–Sun distance, about 150 million km). That’s the <b>Planetary Time Lattice</b>. A clock in the empty middle felt no pull at all, but still lost 234 billionths of a second per hour. No pull, slow time anyway. Remember that. It matters later.</p>
       </section>
 
       <section id="step-18" class="step" aria-labelledby="step-18-title">
         <h2 id="step-18-title">Let go and see what falls</h2>
-        <p>I took away the support and let the twelve rings start from rest. They fell toward the center together. After 3.71 years the spacing was down from 1 AU to 0.041 AU, which is where I stopped the test.</p>
-        <p>To keep the original shape you’d need about 1.45 × 10²² newtons outward on every ring. The optimistic magnetic estimate gives you 6.4 × 10⁻¹⁷ of that. We are well into “maybe try a different shape” territory.</p>
-        <p>The whole formation’s mass has a Schwarzschild radius of about 19 meters. At the cutoff the ring centers are still millions of kilometers apart.</p>
+        <p>I removed the supports. All twelve rings fell toward the middle together. After 3.71 years they’d gone from 1 AU apart to 0.041 AU, and I stopped watching.</p>
+        <p>Holding the shape would take about 10²² newtons outward on every ring. My most optimistic magnets supplied a hundred-quadrillionth of that. We are firmly in “maybe try a different shape” territory.</p>
         <figure>
-          <img src="assets/lattice-release.gif" width="820" height="516" loading="lazy" decoding="async" alt="Twelve ring symbols start one astronomical unit apart and fall inward together. A side panel counts the years, the shrinking spacing, the center clock and a compactness far below the black-hole value.">
+          <img src="assets/lattice-release.gif" width="820" height="516" loading="lazy" decoding="async" alt="Twelve ring symbols start one astronomical unit apart and fall inward together. A side panel counts the years, the shrinking spacing, and the center clock.">
           <figcaption><a href="assets/lattice-release.gif" download aria-label="Download lattice release GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-19" class="step" aria-labelledby="step-19-title">
         <h2 id="step-19-title">Why spinning the lattice doesn’t fix it</h2>
-        <p>Spinning the lattice can give the four rings in the middle layer the right sideways speed for circular motion. The ones above and below also feel gravity pulling them toward that middle layer, along the spin axis. Turning faster changes the balance across the axis. It can’t cancel the pull along it.</p>
+        <p>Spinning it keeps the middle layer orbiting nicely. But the layers above and below still get pulled toward the middle, straight along the spin axis, and no amount of spinning cancels a pull along the axis you’re spinning around.</p>
         <figure>
           <img src="assets/spin-wont-help.gif" width="820" height="516" loading="lazy" decoding="async" alt="A 3D lattice has an inward pull at every ring. With rotation tuned to the middle layer, arrows show the remaining pull toward the middle plane on the two outer layers.">
           <figcaption><a href="assets/spin-wont-help.gif" download aria-label="Download why spinning won’t save it GIF">Download GIF</a></figcaption>
@@ -385,37 +420,32 @@
       </section>
 
       <section id="step-20" class="step" aria-labelledby="step-20-title">
-        <h2 id="step-20-title">So I flattened it</h2>
-        <p>I put all twelve rings on one circle, still 1 AU apart from their neighbors, and used the same trick as Level 6. Add up the inward pull on each ring and use it to set the sideways speed. For twelve equal masses the planar stability calculation puts the threshold at about 734 ring masses. I made the new center 1,000 times as heavy as one ring.</p>
-        <p>With the lighter rings I tried first, an orbit took 3.62 years. I nudged one ring 300 km outward and 300 km out of plane. Over 18 orbits the spacing between neighbors stayed within 0.006% of its starting value.</p>
-        <p>Level 7 uses the heavier Level 6 rings. They take 3.01 years to go around the big center, while the planets inside each ring go around their own center every 28.3 hours. I calculate the large orbit with one mass per ring and run the little orbits on the same clock. That lets me follow both scales. To test how they disturb each other I’d have to include tides between the tiers.</p>
-        <p>In the inertial view the whole formation goes around. Switch to the co-rotating view and the ring centers hold their places on screen because the camera goes around with them. The clocks keep ticking either way.</p>
+        <h2 id="step-20-title">Flatten it into a Time Ring Array</h2>
+        <p>So I flattened it: all twelve Time Rings on one big circle around a center 1,000 times heavier than one ring. That’s the <b>Time Ring Array</b>. It takes about 3 years to go around, while the planets inside each ring zip around every 28.3 hours. Bumped by 300 km, the spacing held within 0.006% for 18 laps. Finally, something that holds together.</p>
         <figure>
-          <img src="assets/level-7-formation.gif" width="820" height="516" loading="lazy" decoding="async" alt="Twelve seven-planet rings circle one central mass on a single orbit. A close-up of Ring 1 shows its seven planets going around their own center, about 932 times for each trip the ring makes around the formation.">
+          <img src="assets/level-7-formation.gif" width="820" height="516" loading="lazy" decoding="async" alt="Twelve seven-planet rings circle one central mass on a single orbit. A close-up of Ring 1 shows its seven planets going around their own center.">
           <figcaption><a href="assets/level-7-formation.gif" download aria-label="Download Level 7 formation GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-21" class="step" aria-labelledby="step-21-title">
         <h2 id="step-21-title">Put the clocks next to each other</h2>
-        <p>On the Level 7 overview, set <b>Field overlay</b> to <b>Both</b>. The gold lines join places with the same gravitational potential. The purple lines join places with the same clock lag for clocks going around with the formation. The big central mass contributes a broad, steady well, and each ring brings a smaller well along as it orbits. Open one ring and you can see the local field around its seven planets.</p>
-        <p>Under the simulator, the left clock stays far away and the middle one goes wherever I put the probe. The purple dial magnifies the difference so you can see it even when the hands look matched. At Level 7, these are the four places I can put a clock. All rates are per distant hour.</p>
+        <p>How much time does a clock lose in one faraway hour, at four spots in the array?</p>
         <ul>
-          <li>Held 500,000 km outside a ring’s envelope, it loses 19.9 microseconds.</li>
-          <li>Riding on a planet in a ring, it loses about 46.0 microseconds, including the motion on both orbits.</li>
-          <li>Resting on that ring’s own central body, it loses 90.4 microseconds.</li>
-          <li>Resting on the big central body in the middle of all twelve rings, it loses about 12.0 milliseconds. After a distant year, it’s about 1 minute and 46 seconds behind.</li>
+          <li>Hovering 500,000 km outside a ring: 19.9 millionths of a second.</li>
+          <li>Riding on a planet: about 46 millionths.</li>
+          <li>Sitting on one ring’s center: 90.4 millionths.</li>
+          <li>Sitting on the giant center of the whole thing: about 12 thousandths of a second. After a year, 1 minute and 46 seconds behind.</li>
         </ul>
         <figure>
-          <img src="assets/level-7-clocks.gif" width="820" height="516" loading="lazy" decoding="async" alt="A distant clock and a clock on the central mass are compared at noon each day for a year. The distant clock always reads noon while the other drifts behind. At the end of the year the animation holds on the result: 1 minute 45.5 seconds behind, with the missing time shaded on the clock face.">
+          <img src="assets/level-7-clocks.gif" width="820" height="516" loading="lazy" decoding="async" alt="A distant clock and a clock on the central mass are compared at noon each day for a year. At the end of the year the second clock is 1 minute 45.5 seconds behind.">
           <figcaption><a href="assets/level-7-clocks.gif" download aria-label="Download Level 7 clocks GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-22" class="step" aria-labelledby="step-22-title">
         <h2 id="step-22-title">Click all the way back to the magnet</h2>
-        <p>Open a ring, then a planet. The planet view shows 390 sampled sites in the two-layer lattice. Pick a site to open one chamber, then pick any of its ten parts. With playback running, the chamber uses the same motion code as the original view. The planets in the ring are drawn with one face pointed toward their ring’s center, like the Moon always showing us the same side.</p>
-        <p>After all that, you can still get right back to the one magnet in the middle.</p>
+        <p>In the simulator you can open a ring, then a planet, then one of its 390 sampled sites, then one chamber, then any of its ten parts. Eighty-four planets later, you can still get back to the one little magnet in the middle.</p>
         <figure>
           <img src="assets/nested-zoom.gif" width="820" height="516" loading="lazy" decoding="async" alt="A zoom from the twelve-ring formation into one ring, one planet’s lattice sites, one chamber with moving spheres and magnets, and finally a single spinning magnet.">
           <figcaption><a href="assets/nested-zoom.gif" download aria-label="Download nested zoom GIF">Download GIF</a></figcaption>
@@ -424,26 +454,444 @@
 
       <section id="step-23" class="step" aria-labelledby="step-23-title">
         <h2 id="step-23-title">Does the big center become a black hole?</h2>
-        <p>The big center weighs as much as 207,000 of the modeled planets, or about 0.79 Suns. Its Schwarzschild radius is 2.3 km. I gave the body a radius of 350,000 km, about 150,000 times larger. That’s a very long way from the black-hole scale.</p>
-        <p>The animation puts an Earth-sized white dwarf on the same ruler to give you a sense of the sizes. The calculation holds the central body’s radius fixed. To predict what it might collapse into, I’d need to model what it’s made of and how that matter responds as it gets squeezed.</p>
+        <p>The big center weighs about 0.79 Suns. To become a black hole it would have to be crushed until its radius was just 2.3 km. I gave it a radius of 350,000 km, about 150,000 times bigger. Not even close.</p>
         <figure>
-          <img src="assets/black-hole-check.gif" width="820" height="516" loading="lazy" decoding="async" alt="A logarithmic ruler compares the central body’s modeled radius of 350,000 km, an Earth-sized white dwarf, and the Schwarzschild radius of 2.3 km.">
+          <img src="assets/black-hole-check.gif" width="820" height="516" loading="lazy" decoding="async" alt="A logarithmic ruler compares the central body’s modeled radius of 350,000 km, an Earth-sized white dwarf, and the 2.3 km black-hole radius.">
           <figcaption><a href="assets/black-hole-check.gif" download aria-label="Download black-hole check GIF">Download GIF</a></figcaption>
         </figure>
       </section>
 
       <section id="step-24" class="step" aria-labelledby="step-24-title">
         <span id="step-25" aria-hidden="true"></span>
-        <h2 id="step-24-title">So, how much time travel?</h2>
-        <p>Keep a clock on that big central body for ten years and it’ll come back about 17.6 minutes behind one that stayed far away. A clock at the inner edge of stable orbits around a nonspinning black hole can fall behind by that much in about an hour.</p>
-        <p>So that’s one magnet, 84 planet-sized lattices and a star’s worth of paperwork to save a little under 18 minutes on a ten-year trip.</p>
+        <h2 id="step-24-title">Why the planets failed as a time machine</h2>
+        <p>The best planet clock lost 12 thousandths of a second per hour. Give it ten years and it’s 17.6 minutes behind. That’s 84 planets and a star’s worth of paperwork for less than one lunch break per decade.</p>
+        <p>Planets are a terrible way to slow time: all that mass, spread across a solar system, digs a shallow well. What matters is how much energy you can pack right around the clock. Which brings us to the rules.</p>
       </section>
+
+      <section id="rules" class="step" aria-labelledby="rules-title">
+        <h2 id="rules-title">The rules of temporal mechanics</h2>
+        <p>Every part of the machine is built around six rules. Call them temporal mechanics. They decide what works, what can’t possibly work, and why the final design looks the way it does.</p>
+        <ul>
+          <li><b>Rule 1: Time has two dials.</b> A clock runs slow if it sits deep in a temporal well, or if it moves fast. That’s it. Clever rhythms and timing only change <i>when</i> it loses time, not how much.</li>
+          <li><b>Rule 2: Temporal waves mostly cancel.</b> A clock that runs slow, then fast, ends up nearly even.</li>
+          <li><b>Rule 3: Energy digs the well.</b> Not just mass. Light, motion, and the energy a temporal wave carries all deepen the well (that’s what E = mc² buys you).</li>
+          <li><b>Rule 4: Time is stiff.</b> Making a temporal wave costs a fortune. More on that when we build one.</li>
+          <li><b>Rule 5: Held temporal fields don’t pull. Moving ones do.</b> This one decides what can and can’t become a black hole.</li>
+          <li><b>Rule 6: The middle is calm.</b> Energy held evenly all around a hollow slows the hollow’s clock and touches nothing inside it. This one decides where the passenger sits.</li>
+        </ul>
+        <p>One more thing before the details. The point of a <b>Time Stasis Chamber</b> is to carry someone forward in time while they stand perfectly still, and to hand them back <i>alive</i>. So we only get to use the first dial: the well. Strapping our passenger to something moving at 99.99996% of light speed works on paper (Rule 1, second dial), but that isn’t stasis. That’s a very aggressive carnival ride.</p>
+      </section>
+
+      <section id="rule-2" class="step" aria-labelledby="rule-2-title">
+        <h2 id="rule-2-title">Rule 2, up close: the swing won’t do it</h2>
+        <p>A temporal wave makes a clock run slow, then fast, then slow. You’d hope the slow parts win. They mostly don’t. Swing a clock’s rate by ±0.5 (half speed to one-and-a-half speed) and on average it loses only about 10%. And a real temporal wave can’t swing anywhere near that. Time is so stiff (Rule 4) that a free temporal wave carrying a swing of only about <b>±0.002</b> already holds enough energy in one wavelength to collapse into a black hole. At that swing a clock loses about 4 thousandths of a second per hour.</p>
+        <p>So the swing is never the point. Every temporal wave in this machine is a <b>delivery truck</b>. What we want is the energy it carries.</p>
+        <figure>
+          <img src="assets/swing-cancels.gif" width="820" height="516" loading="lazy" decoding="async" alt="A clock rate swings up and down with growing size. Its average stays close to one second per second, ending at 0.9003 for a swing of plus or minus 0.5. A note says a real free temporal wave collapses past about plus or minus 0.002, where it loses 4 milliseconds per hour.">
+          <figcaption><a href="assets/swing-cancels.gif" download aria-label="Download swing cancels GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="rule-3" class="step" aria-labelledby="rule-3-title">
+        <h2 id="rule-3-title">Rule 3, up close: two exchange rates</h2>
+        <p>Turning electricity into slow time happens in two steps, each with its own <b>exchange rate</b>.</p>
+        <ul>
+          <li><b>Watts into stored energy.</b> How much temporal-wave energy you can keep piled up around the clock for each watt you feed in. This is the one design can change, and most of this guide is about cranking it up: by the time we build the Temporal Reflectors, 12,500 times better than a bare crystal.</li>
+          <li><b>Stored energy into slow time.</b> How much the pile slows the clock. That’s set by gravity’s constant, G, and nobody gets a vote. Not me, not you, not the Hyper Time Cubes.</li>
+        </ul>
+        <p>So there are exactly two ways to win: keep more energy for each watt, or put the energy somewhere smarter. We’ll do both.</p>
+        <figure>
+          <img src="assets/exchange-rates.gif" width="820" height="516" loading="lazy" decoding="async" alt="Power flows through a pipe into a tank of stored temporal-wave energy, then through a locked pipe into a clock. The first pipe widens from times 1 to times 38 to times 12,500 as the design improves. The second pipe stays locked by G.">
+          <figcaption><a href="assets/exchange-rates.gif" download aria-label="Download exchange rates GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="rule-5" class="step" aria-labelledby="rule-5-title">
+        <h2 id="rule-5-title">Rule 5, up close: what can become a black hole</h2>
+        <p>What makes something pull isn’t just its energy. It’s its energy <i>plus all of its pushes</i>. For a held, steady temporal field, the outward push adds to the energy, but the two sideways pushes are negative and cancel it exactly. Total pull: zero. A steady temporal field carries real energy and doesn’t pull on anything. The exact solutions agree: give an object any steady <b>temporal charge</b> and it can never form an event horizon, no matter how strong it gets.</p>
+        <p>A moving temporal field is different. Its pushes add to its energy instead of cancelling it, so it pulls with two to four times its energy, depending on how it moves (four, for the oscillating field in the picture). Pile up enough temporal waves in one place and they <i>will</i> collapse. There’s a sharp threshold: below it they scatter away harmlessly, above it you’ve made a black hole. Keep that in mind; it’s exactly the problem the last part of this guide solves.</p>
+        <figure>
+          <img src="assets/held-vs-moving.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two bar charts. For a held temporal field, energy and outward push are positive and two sideways pushes are negative, adding to zero pull. For an oscillating temporal field, energy and three pushes are all positive, adding to four times the energy.">
+          <figcaption><a href="assets/held-vs-moving.gif" download aria-label="Download held versus moving GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="new-base-chamber" class="step" aria-labelledby="new-base-chamber-title">
+        <h2 id="new-base-chamber-title">Designing a new base Time Chamber</h2>
+        <p>Everything from here on is built out of one small part, so it had better be the right one. The Time Chamber we started with was built for orbits: a Core Magnet, three Orbit Magnets, and six heavy spheres in three pairs, each pair breathing in and out along its own axis. But its pairs breathe a third of a cycle apart. When one pair is out, another is in, so the chamber’s total size barely changes, and something that never changes size sends out almost no temporal wave. It’s like three people taking turns to push a swing from different sides.</p>
+        <p>So I redesigned it, keeping every part:</p>
+        <ul>
+          <li><b>All three pairs breathe in sync.</b> Now the whole chamber swells and shrinks at once, and every breath sends a round temporal wave out at the speed of light.</li>
+          <li><b>The spheres carry temporal charge.</b> That’s what lets matter grab hold of time’s own ripple, the way electric charge lets matter grab hold of light. (More on what it costs in a moment.)</li>
+          <li><b>The Core Magnet becomes a volume spring.</b> It resists any change in the chamber’s total size, so 99% of the wave it throws back goes into the round, breathing shape we want.</li>
+          <li><b>The Orbit Magnets levitate and spring the spheres</b>, so nothing rubs and almost nothing is lost.</li>
+          <li><b>The size is tuned to the wave.</b> Breathing ±0.25 m around 1.75 m, 50 million times a second, the chamber throws 98% of the strongest round wave a chamber its size can make. The spheres peak at 26% of light speed.</li>
+        </ul>
+        <figure>
+          <img src="assets/new-base-time-chamber.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two Time Chambers side by side. On the left the three sphere pairs breathe a third of a cycle apart and no wave leaves. On the right all three pairs breathe in sync, coils run from the Core Magnet to every sphere, the spheres glow at full speed, and round temporal waves ripple outward.">
+          <figcaption><a href="assets/new-base-time-chamber.gif" download aria-label="Download new base Time Chamber GIF">Download GIF</a></figcaption>
+        </figure>
+        <p>That’s the <b>new base Time Chamber</b>, and it’s the brick every later part is made of.</p>
+      </section>
+
+      <section id="base-chamber-hurdles" class="step" aria-labelledby="base-chamber-hurdles-title">
+        <h2 id="base-chamber-hurdles-title">The hurdles</h2>
+        <p>A good design on paper still has to get past physics. Four hurdles, in order of how much they hurt:</p>
+        <ul>
+          <li><b>Ordinary matter barely notices time’s ripple.</b> If temporal waves exist at all, the Cassini spacecraft already showed that ordinary matter can only grab them very weakly. Our chambers need to grab between 1,700 and 1,000,000 times harder than that allows. Temporal charge is a new kind of matter. It’s the single biggest assumption in this whole project, and I’m stating it up front.</li>
+          <li><b>Charge has to be paid for in mass.</b> No negative energy is allowed anywhere (that’s the line I won’t cross), and that has a consequence I call the <b>Strong-Wave Law</b>: a chamber strong enough to throw back a wave has to weigh at least 2GQ²/(Rc²), where Q is its charge and R its size. Stronger waves need heavier chambers. This bill comes due when we build walls.</li>
+          <li><b>The springs must be almost perfect.</b> Each breath can lose less than one part in 30 million of its energy, or the chamber spends its time heating up instead of breathing. Magnetic levitation does about one in 100 million, so this one passes.</li>
+          <li><b>The spheres move fast, which isn’t stasis.</b> A clock riding a sphere loses 62.6 seconds per hour, but that’s the second dial (speed), not the well. The passenger will never ride a sphere.</li>
+        </ul>
+        <p>One more property turns out to matter enormously later: the design doesn’t care about size. Shrink the chamber 10 times and it breathes 10 times faster. Every chamber in the final machine is this same design, scaled to whatever wave it has to handle.</p>
+      </section>
+
+      <section id="hyper-time-cube" class="step" aria-labelledby="hyper-time-cube-title">
+        <h2 id="hyper-time-cube-title">Meet the Hyper Time Cube</h2>
+        <p>Now stack the bricks. Put twelve new base Time Chambers on the corners of an <b>icosahedron</b> (the 20-sided shape of a D20 die) and you get the <b>Hyper Time Cube</b>. Yes, I know it has stopped being a cube. An icosahedron spreads twelve points as evenly as possible over a ball, and they come in six opposite pairs, so I can choose which chambers breathe together and watch which temporal waves add up and which cancel.</p>
+        <p>The waves are real. But in Einstein’s relativity, a temporal wave is stuck to whatever makes it, the way your shadow is stuck to you. You can wave your arms; your shadow can’t walk across the room without you.</p>
+        <figure>
+          <img src="assets/hyper-time-cube.gif" width="820" height="516" loading="lazy" decoding="async" alt="A rotating icosahedron has twelve chamber positions and highlights each of its six opposite pairs in turn.">
+          <figcaption><a href="assets/hyper-time-cube.gif" download aria-label="Download Hyper Time Cube GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="traveling-ripple" class="step" aria-labelledby="traveling-ripple-title">
+        <h2 id="traveling-ripple-title">Let time make its own ripples</h2>
+        <p>To throw a temporal wave across a room, I need the assumption from the hurdles above: that time can carry a ripple on its own, like a pond carries waves after the pebble has sunk. Einstein’s theory says no. Some rival theories say yes, and call it a “breathing” wave. Nobody has caught one.</p>
+        <p>This is Rule 4. Cassini put a limit on it: if these waves exist, time is <i>stiff</i>. Making a temporal wave takes about 320,000 times more energy than making a gravitational wave of the same size. So stiff that the biggest free temporal wave possible swings a clock by only about ±0.002, and almost all of that cancels out (Rule 2).</p>
+        <p>So the swing was never going to slow a clock much. The <i>energy</i> the wave carries can (Rule 3). Temporal waves are the delivery truck, not the package.</p>
+      </section>
+
+      <section id="one-emitter" class="step" aria-labelledby="one-emitter-title">
+        <h2 id="one-emitter-title">So what’s an emitter?</h2>
+        <p>Take a Hyper Time Cube and make all twelve chambers breathe together, so the whole cube swells and shrinks as one. Every breath squeezes the temporal field around it, then lets it go. That breathing Hyper Time Cube is an <b>emitter</b>.</p>
+        <figure>
+          <img src="assets/hyper-time-cube-emitter.gif" width="820" height="516" loading="lazy" decoding="async" alt="Twelve chambers on an icosahedron move outward and inward together while rings ripple out from the center.">
+          <figcaption><a href="assets/hyper-time-cube-emitter.gif" download aria-label="Download breathing Hyper Time Cube GIF">Download GIF</a></figcaption>
+        </figure>
+        <p>In the simulation each emitter is shrunk to a single point that breathes 50 million times a second. Its strength isn’t a free dial: the stronger it breathes, the more temporal charge it needs, and the Strong-Wave Law makes it pay for that charge in mass.</p>
+        <p>Switch one emitter on for four breaths and the ripple spreads out in every direction at the speed of light. Blue is the part where nearby clocks dip a little slower, gold where they bounce back. One emitter sprays everywhere. To aim it, I need a crowd.</p>
+        <figure>
+          <img src="assets/one-temporal-emitter.gif" width="820" height="516" loading="lazy" decoding="async" alt="A cut through one emitter’s pulse shows four alternating ripples spreading out from it. A trace beside it shows when the source turns on and off.">
+          <figcaption><a href="assets/one-temporal-emitter.gif" download aria-label="Download single temporal emitter GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="temporal-laser" class="step" aria-labelledby="temporal-laser-title">
+        <h2 id="temporal-laser-title">Build a Temporal Laser</h2>
+        <p>Put 24 emitters evenly around a ring with a 3-meter radius, and 24 more on a 6-meter ring around it, flat and sharing a center. That’s a <b>Temporal Laser</b>. (Technically it’s a phased array, the same trick radar uses. “Temporal Laser” tested better with my focus group, which was me.)</p>
+        <p>The target sits 24 meters straight ahead. From the side you can see the problem: the outer ring is a bit farther from the target, so if everyone fires at once, the inner ring’s ripples get there first.</p>
+        <figure>
+          <img src="assets/temporal-laser-assembly.gif" width="820" height="516" loading="lazy" decoding="async" alt="One emitter becomes an inner ring of 24. An outer ring of 24 assembles around it. The view then turns sideways to show the longer outer path and the shorter inner path meeting at the target.">
+          <figcaption><a href="assets/temporal-laser-assembly.gif" download aria-label="Download Temporal Laser assembly GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="laser-timing" class="step" aria-labelledby="laser-timing-title">
+        <h2 id="laser-timing-title">Give the outer ring a head start</h2>
+        <p>The outer ring’s ripple travels 24.74 meters; the inner ring’s, 24.19. That half-meter takes light 1.84 billionths of a second, so the outer ring fires that much earlier. Now everything arrives together: peak on peak, dip on dip, and the wave piles up at the target. Everywhere else the ripples arrive out of step and partly cancel. That’s aiming, done purely with timing.</p>
+        <figure>
+          <img src="assets/temporal-laser-timing.gif" width="820" height="516" loading="lazy" decoding="async" alt="A side view follows one pulse from each ring. The outer pulse gets a 1.84 nanosecond head start, so both reach the target together.">
+          <figcaption><a href="assets/temporal-laser-timing.gif" download aria-label="Download Temporal Laser timing GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="mirror-laser" class="step" aria-labelledby="mirror-laser-title">
+        <h2 id="mirror-laser-title">Upgrade to the Mirror Laser</h2>
+        <p>The chamber will have eight lasers, one on each corner of a cube, all aimed at the middle. Look down any one of those beam lines and the structure around it repeats every third of a turn, with three mirror planes. A laser laid out on a plain square grid doesn’t share that symmetry, so it keeps “almost” matching the structure, and almost costs a lot.</p>
+        <p>The <b>Mirror Laser</b> spreads its emitters in the beam line’s own pattern: turn it a third of a turn, or flip it in any of its three mirrors, and it lands exactly on itself. On its own, nothing changes. Paired with the Temporal Reflectors coming up, it’s the difference between 3,100× and 12,500× per watt.</p>
+        <figure>
+          <img src="assets/mirror-laser.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two emitter layouts turn by 120 degrees over a faint copy of their starting positions. The square grid no longer matches itself. The Mirror Laser, drawn with its three mirror lines, lands exactly on itself.">
+          <figcaption><a href="assets/mirror-laser.gif" download aria-label="Download Mirror Laser GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="temporal-beam" class="step" aria-labelledby="temporal-beam-title">
+        <h2 id="temporal-beam-title">Fire a Temporal Beam</h2>
+        <p>Fire it. The stream of ripples is the <b>Temporal Beam</b>. Watch it leave the rings, brighten at the target (the focus), and keep going. A flat array fires backward just as hard as forward, so this run adds a second, timed copy of the rings behind the first to quiet the backward beam.</p>
+        <p>Here’s the catch: a beam that passes straight through the target leaves nothing behind. I need the energy to stick around.</p>
+        <figure>
+          <img src="assets/temporal-beam.gif" width="820" height="516" loading="lazy" decoding="async" alt="A pulse leaves two rings of emitters, brightens near a focus 24 meters away, then carries on. Color shows how strong the ripple is.">
+          <figcaption><a href="assets/temporal-beam.gif" download aria-label="Download Temporal Beam GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="temporal-crystal" class="step" aria-labelledby="temporal-crystal-title">
+        <h2 id="temporal-crystal-title">Build a Temporal Crystal out of Hyper Time Cubes</h2>
+        <p>Mirrors would be nice. Nothing has a shiny surface for temporal waves, so I borrowed a trick from nature instead. The colors in an opal or a butterfly wing don’t come from mirrors. They come from tiny, evenly spaced layers that each bounce back a little light, and all those little bounces add up.</p>
+        <p>The <b>Temporal Crystal</b> does that with Hyper Time Cubes. Hundreds of them sit perfectly still on a 3D grid, 3.16 meters apart, filling a ball 22 meters across with a hollow middle. Each Hyper Time Cube catches a bit of any passing wave and throws it back out in every direction.</p>
+        <figure>
+          <img src="assets/temporal-crystal-assembly.gif" width="820" height="516" loading="lazy" decoding="async" alt="The Temporal Crystal forms as square-grid layers stack inside a spherical outline. The completed crystal turns, then the front layers fade to reveal the clock in the hollow core.">
+          <figcaption><a href="assets/temporal-crystal-assembly.gif" download aria-label="Download Temporal Crystal assembly GIF">Download GIF</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/crystal-of-hyper-time-cubes.gif" width="820" height="516" loading="lazy" decoding="async" alt="A zoom into one dot of the Temporal Crystal reveals a Hyper Time Cube of twelve chambers. A wave arrives from the left and the cube scatters part of it back out in every direction.">
+          <figcaption><a href="assets/crystal-of-hyper-time-cubes.gif" download aria-label="Download Hyper Time Cube crystal GIF">Download GIF</a></figcaption>
+        </figure>
+        <p>This only works because the chambers carry temporal charge. Built from ordinary matter, a Hyper Time Cube would scatter temporal waves about 100 billion billion times too weakly to matter. Everything after this depends on that assumption, and on paying the Strong-Wave Law’s bill for it.</p>
+      </section>
+
+      <section id="crystal-resonance" class="step" aria-labelledby="crystal-resonance-title">
+        <h2 id="crystal-resonance-title">Send the beam into the crystal</h2>
+        <p>Aim the laser at the middle and keep it firing. Each Hyper Time Cube throws back part of the wave, those bounced waves hit other cubes and bounce again, and at the right frequency they all pile up in the hollow core. That build-up is a <b>resonance</b>, the same reason a wine glass rings at one note. With one laser, the core ends up about two hundred times stronger than the beam alone would make it.</p>
+        <figure>
+          <img src="assets/temporal-crystal.gif" width="820" height="516" loading="lazy" decoding="async" alt="A cross-section of the crystal shows a steady build-up of waves oscillating around the hollow core. The dots mark Hyper Time Cubes in the plane.">
+          <figcaption><a href="assets/temporal-crystal.gif" download aria-label="Download Temporal Crystal GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="tune-crystal" class="step" aria-labelledby="tune-crystal-title">
+        <h2 id="tune-crystal-title">Give the frequency dial a turn</h2>
+        <p>Like the wine glass, it only rings at the right note. Sweeping the laser from 49 to 51 million breaths per second, the build-up peaks near 50. Change the spacing or add lasers and you have to tune it again.</p>
+        <figure>
+          <img src="assets/tune-temporal-crystal.gif" width="820" height="516" loading="lazy" decoding="async" alt="A frequency sweep traces the wave strength at the crystal's center compared with a bare beam. The curve peaks near 50 megahertz.">
+          <figcaption><a href="assets/tune-temporal-crystal.gif" download aria-label="Download Temporal Crystal frequency sweep GIF">Download GIF</a></figcaption>
+        </figure>
+        <p>With eight lasers instead of one, the crystal needs retuning. The best spacing drops from 3.16 to 2.82 metres, which packs 250 Hyper Time Cubes into the same 22-metre ball. That’s <b>Temporal Crystal A</b>. It’s a sharp optimum: at 2.75 or 2.9 metres the core gets about ten times less. Eight Mirror Lasers sit on the corners of an imaginary cube, all aimed at its hollow core.</p>
+        <figure>
+          <img src="assets/eight-temporal-lasers.gif" width="820" height="516" loading="lazy" decoding="async" alt="Eight Mirror Lasers appear on the corners of a cube around Temporal Crystal A, each aimed at the hollow core.">
+          <figcaption><a href="assets/eight-temporal-lasers.gif" download aria-label="Download eight lasers GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="one-reflector" class="step" aria-labelledby="one-reflector-title">
+        <h2 id="one-reflector-title">One Temporal Reflector: a mirror made of chambers</h2>
+        <p>Inside the crystal, every chamber a wave hits starts breathing along with it and throws a little of the wave back out, in every direction. One chamber on its own can’t stop anything. Line them up side by side in a flat sheet, though, and something better happens.</p>
+        <p>Two numbers turn a sheet of chambers into a mirror:</p>
+        <ul>
+          <li><b>Spacing: at most half a wavelength apart.</b> That’s 3 metres for a 50 MHz wave. Any farther and the thrown-back ripples also line up at slanted angles, leaking stray beams off to the sides. Closer than that, they merge into one flat wave heading straight back the way it came.</li>
+          <li><b>Strength: each chamber throws back exactly enough.</b> Each one must re-throw f = kψd²/(2π), where ψ is how strong the arriving wave is, d is the spacing, and k sets the wavelength. At that strength, behind the sheet, the chambers’ ripples and the incoming wave cancel exactly. Everything goes back; nothing goes through.</li>
+        </ul>
+        <p>That flat sheet is one <b>Temporal Reflector</b>. A real one leaks a little, so it’s built a few layers deep, each layer catching what the one in front missed. And it isn’t free: the Strong-Wave Law says stronger waves need heavier chambers, so a reflector facing intense waves gets heavy fast. A flat sheet is just the simplest shape. Next, the computer finds better ones.</p>
+        <figure>
+          <img src="assets/temporal-reflector-one.gif" width="820" height="516" loading="lazy" decoding="async" alt="Two panels. Left: a wave reaches a single chamber, which breathes with it and sends a small round ripple back out in every direction. Right: the same wave reaches a sheet of chambers half a wavelength apart, with two fainter layers behind it. The wave bounces straight back, building a standing pattern in front of the sheet, and almost nothing gets through behind it.">
+          <figcaption><a href="assets/temporal-reflector-one.gif" download aria-label="Download one Temporal Reflector GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="sculpt" class="step" aria-labelledby="sculpt-title">
+        <h2 id="sculpt-title">Let the computer do the sculpting</h2>
+        <p>Here’s where it would be tempting to say “lenses!” or “mirrors!” and draw something pretty. Temporal waves don’t care what looks pretty. So instead of guessing a shape, I let the simulation build one.</p>
+        <p>The method: start with the crystal. Try adding a set of Hyper Time Cubes at every possible spot (always as a full mirror-symmetric set of up to 48, so the structure keeps the beams’ symmetry). Keep whichever set raises the core’s energy most <i>for each watt the lasers actually draw</i>. Check it with an exact solve. Repeat until no cube anywhere helps.</p>
+        <ul>
+          <li><b>Let it work close in</b> and it wraps the crystal in a <a href="#temporal-mantle">Temporal Mantle</a>: 462 more cubes, 712 in all, 38 times more per watt than the bare crystal.</li>
+          <li><b>Let it reach out to 40 metres</b> and it builds the <a href="#temporal-reflectors">Temporal Reflectors</a>: 4,738 cubes in all, 12,500 times more per watt. Nobody told it to, but it packed 1,824 of them around and behind the lasers.</li>
+        </ul>
+        <figure>
+          <img src="assets/temporal-sculptor.gif" width="820" height="516" loading="lazy" decoding="async" alt="A rotating cloud of cubes grows in three stages: the 250-cube starting crystal in blue, a violet Temporal Mantle of 712 cubes, and finally 4,738 cubes with gold Temporal Reflectors filling out to 40 meters.">
+          <figcaption><a href="assets/temporal-sculptor.gif" download aria-label="Download sculpting GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="temporal-mantle" class="step" aria-labelledby="temporal-mantle-title">
+        <h2 id="temporal-mantle-title">The Temporal Mantle: timing, not thickness</h2>
+        <p>Allowed to work only close in, the search builds a thin, lumpy layer of 462 Hyper Time Cubes hugging Temporal Crystal A, from its surface at 11 metres out to about 19. That’s the <b>Temporal Mantle</b>. (The lab calls it the matched shell.) Measured in the same exact solve, with the same eight lasers:</p>
+        <ul>
+          <li><b>At the same laser drive, the core holds 18 times more wave energy.</b></li>
+          <li><b>The lasers draw 2.2 times less power</b>, because less of the wave escapes.</li>
+          <li><b>Together: 38 times more per watt</b> than the crystal alone.</li>
+        </ul>
+        <p>How it works: waves leaking out of the crystal hit the Mantle’s cubes, and part of each wave comes back as an echo. The echo meets the waves still ringing inside the crystal. Arriving in step, peak on peak, it makes the ringing grow; arriving out of step, it cancels it. The Mantle sits exactly where the echoes land in step. It’s the Temporal Laser’s head-start trick again, done with positions instead of timing.</p>
+        <p>And “exactly” means exactly. Move every Mantle cube 37.5 centimetres farther out, a sixteenth of a wavelength, and the echoes arrive out of step: the gain flips to ×0.25. That’s why every cube is held to the millimetre. It isn’t how much you add, it’s where the echoes land. Let the search reach farther, and it builds something far bigger on the same idea.</p>
+        <figure>
+          <img src="assets/temporal-mantle.gif" width="820" height="516" loading="lazy" decoding="async" alt="Three maps of stored wave energy through the core, same lasers, same drive, same brightness scale. Temporal Crystal A alone is dim. With the violet Mantle cubes around it, the crystal glows with 18 times the core energy, 38 times per watt. With the Mantle moved out 37.5 centimetres, it dims to 0.42 times the core energy, 0.25 times per watt.">
+          <figcaption><a href="assets/temporal-mantle.gif" download aria-label="Download Temporal Mantle GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="temporal-reflectors" class="step" aria-labelledby="temporal-reflectors-title">
+        <h2 id="temporal-reflectors-title">What the Temporal Reflectors do</h2>
+        <p>Temporal waves leak out of the crystal in every direction. The reflectors catch them and send them back: <b>99.96%</b> of everything trying to leave comes home. The lasers only have to top up the last 0.04%. That’s why the energy per watt jumps so much: the lasers stop refilling a bucket with no bottom.</p>
+        <p>The other trick: a flat laser fires backward as hard as forward. The cubes packed behind the lasers catch that backward half too. And this is how I measure the power: not “how strong is the beam”, but how much energy actually leaves a giant sphere drawn around everything. Whatever leaves, the lasers had to pay for. No cheating with half the bill.</p>
+        <p>The catch: precision. Every cube has to be held within about a millimeter. One millimeter of random error keeps 82% of the gain; one centimeter keeps 5%.</p>
+        <figure>
+          <img src="assets/temporal-reflector.gif" width="820" height="516" loading="lazy" decoding="async" alt="A slice through the chamber. Blue ripples leave the core and gold ripples return from the reflector cubes. Pink Mirror Laser emitters sit on four beam lines. A panel reads 100 percent trying to leave, 99.96 percent sent back, 0.04 percent topped up.">
+          <figcaption><a href="assets/temporal-reflector.gif" download aria-label="Download Temporal Reflectors GIF">Download GIF</a></figcaption>
+        </figure>
+        <p>That completes the energy store: eight Mirror Lasers, Temporal Crystal A and the Temporal Reflectors, 4,738 Hyper Time Cubes in all, out to 40 metres. (Here the search grew its own close-in layer, 240 cubes tuned to work with the reflectors, in place of the Mantle.) At 4 × 10⁴⁵ watts it piles up 38 Earths’ worth of temporal waves in 5 milliseconds, most of it within 10 metres of the core.</p>
+      </section>
+
+      <section id="passenger" class="step" aria-labelledby="passenger-title">
+        <h2 id="passenger-title">Where does the passenger stand?</h2>
+        <p>We can now pile up an enormous amount of energy. The obvious place for the passenger is right in the middle of the pile, where the well is deepest. It’s also the one place nobody could survive, for two reasons.</p>
+        <ul>
+          <li><b>The waves shake you.</b> Here’s a rule of relativity with no exceptions: anything that swings your clock swings you just as hard (the equivalence principle). At the core of the energy store the wave swing is around a thousandth. At 50 million breaths a second, that shakes a body at about 10¹⁴ m/s², roughly ten trillion g. To be survivable, the swing reaching the passenger has to be below 10⁻¹⁶.</li>
+          <li><b>The pile squeezes you.</b> Energy packed around a person doesn’t only slow their clock, it pulls. At the depth we’re after, just holding a body still one metre from the middle of the pile takes 46 trillion g.</li>
+        </ul>
+        <p>Light would cook the passenger; temporal waves would shake them apart. So the energy has to go around the passenger, never onto them. That sounds like a sacrifice. Rule 6 says it isn’t.</p>
+      </section>
+
+      <section id="rule-6" class="step" aria-labelledby="rule-6-title">
+        <h2 id="rule-6-title">Rule 6, up close: the calm room</h2>
+        <p>Newton noticed something strange about a hollow ball: inside it, the pull from every side cancels exactly. Relativity keeps that and adds a twist. Inside a hollow surrounded evenly by energy, space is perfectly flat: no force and no tide, nothing pulling anywhere. But the clock isn’t back to normal. Everything in the hollow runs at the same slowed rate as the hollow’s inner wall. It’s a quiet room at the bottom of a well.</p>
+        <p>This is exact (it’s called Birkhoff’s theorem), and it even holds while the energy pours in or drains away, as long as it does so evenly. So that’s the plan: the passenger’s room sits in the middle, a <b>calm room</b> that the energy surrounds. The waves stop at the room’s wall, and the passenger stands in a perfectly ordinary room whose time runs slow.</p>
+        <p>The catch is the word “evenly”. Anything lopsided pulls on the passenger as a tide. For our chamber, the machinery has to keep everything round to a few parts in a thousand trillion.</p>
+        <figure>
+          <img src="assets/calm-room-rule.gif" width="820" height="516" loading="lazy" decoding="async" alt="A hollow room surrounded by a glowing shell of energy. As the shell fills, three clocks inside slow together to 0.0086 seconds per second. Gold arrows show a pull outside the shell; inside there is no force, no tide and no waves.">
+          <figcaption><a href="assets/calm-room-rule.gif" download aria-label="Download calm room GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="temporal-balance" class="step" aria-labelledby="temporal-balance-title">
+        <h2 id="temporal-balance-title">Temporal Balance: how deep can trapped waves dig?</h2>
+        <p>Fill the space around the room with trapped temporal waves. They push equally every way, and they settle into a balance with their own temporal well. Call it <b>Temporal Balance</b>. The rule it obeys is beautiful: <i>energy density times the clock rate to the fourth power is the same everywhere</i>. Wherever the energy is denser, the clock is slower.</p>
+        <p>So the <b>focus</b>, how many times denser the energy is at the room’s wall than at the outer edge, sets the room’s clock directly: it slows as one over the fourth root of the focus. Focus by 10,000 and the room runs 10 times slower than the edge. This is exact relativity, no shortcuts.</p>
+        <figure>
+          <img src="assets/temporal-balance.gif" width="820" height="516" loading="lazy" decoding="async" alt="A focus dial turns from 1 to 100 million. A violet curve shows wave energy falling from the room wall to the outer edge; a green curve shows the clock rate rising toward the edge. At focus 10,000 the room clock is 10 times slower than the edge; at 100 million, 100 times.">
+          <figcaption><a href="assets/temporal-balance.gif" download aria-label="Download Temporal Balance GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="three-sevenths" class="step" aria-labelledby="three-sevenths-title">
+        <h2 id="three-sevenths-title">The Three-Sevenths Ceiling</h2>
+        <p>The scary question: piling temporal waves together is exactly how you make a black hole (Rule 5). So how close does this get?</p>
+        <p>Measure “closeness to a black hole” as compactness: 1 means black hole, 0 means empty space. Focus trapped waves harder and harder and the compactness doesn’t climb toward 1. It settles at <b>3/7</b>, about 0.43, and stays there. All the extra focus goes into making the room deeper, not into making the whole thing more compact. Call it the <b>Three-Sevenths Ceiling</b>. (The least-focused case matches the textbook limit for radiation in a box, and the deep-focus shape matches a known exact solution. This part isn’t made up.)</p>
+        <p>The bad news is the price. Waves on their own are soft: they push the same in every direction, so a fourth root is all they give you. For our 5-metre room to reach the clock we want, waves alone would need a ball about 31 km across weighing 2.5 Suns, before counting what real walls weigh.</p>
+        <figure>
+          <img src="assets/three-sevenths.gif" width="820" height="516" loading="lazy" decoding="async" alt="A curve of compactness against focus for trapped waves, from the exact solution. It rises, overshoots to about 0.49, and settles at three sevenths, about 0.43, far below the black-hole line at 1.">
+          <figcaption><a href="assets/three-sevenths.gif" download aria-label="Download Three-Sevenths Ceiling GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="load-bearing-crystal" class="step" aria-labelledby="load-bearing-crystal-title">
+        <h2 id="load-bearing-crystal-title">Let the crystal carry the load</h2>
+        <p>Here’s the fix. The Temporal Crystal is already there to hold the waves, so let it also <i>carry load</i>, like the stones in an arch. Relativity allows that up to a hard limit: nothing may push or pull harder than its own energy density. I keep the crystal 10% inside that limit.</p>
+        <p>Put a fifth of the energy into a crystal that bears load and four fifths into waves, and the same room clock comes from a chamber about <b>19 times smaller and 15 times lighter</b>. The price: the crystal’s own weight is still there when the waves are switched off, so the room never quite goes back to normal (0.55 s/s, waves off).</p>
+        <p>In the finished chamber the crystal runs from 7.3 metres out to 1.04 km: about 870 million chambers, each sized to the wave around it (the waves breathe faster deeper in, as we’ll see), 14,000 Earths in all.</p>
+        <figure>
+          <img src="assets/load-bearing-crystal.gif" width="820" height="516" loading="lazy" decoding="async" alt="Drawn to scale: a faint ring 31 kilometres across for waves alone shrinks to a small ball 1.6 kilometres across once a load-bearing crystal carries a fifth of the energy. Readouts: 2.5 Suns versus 0.17 Suns, about 19 times smaller and 15 times lighter.">
+          <figcaption><a href="assets/load-bearing-crystal.gif" download aria-label="Download load-bearing crystal GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="stasis-core" class="step" aria-labelledby="stasis-core-title">
+        <h2 id="stasis-core-title">The Stasis Core: the room</h2>
+        <p>Now build the chamber from the inside out, starting where the passenger goes. The <b>Stasis Core</b> is a plain round room, 5 metres in radius. Air, light, warmth: all ordinary. Nothing in it moves and nothing touches the passenger.</p>
+        <p>Rule 6 does the rest. With energy held evenly all around it, every clock in the room, at the middle or by the wall, runs at the same rate: the inner wall’s. Force: zero. Tide: zero. No force also means no weight, so the passenger floats, as on a space station, and holds a rail to stand. Their watch, their heartbeat and their thoughts all feel normal.</p>
+        <p>Why 5 metres? It’s room enough for a person to move around, and a bigger room is more forgiving: anything lopsided in the chamber pulls on the passenger less the farther away it is.</p>
+        <figure>
+          <img src="assets/stasis-core.gif" width="820" height="516" loading="lazy" decoding="async" alt="A round room 10 metres across, ringed by the cyan room wall and violet stored waves. A passenger floats by a handrail while a wall clock ticks. Readouts: radius 5 metres, clock 0.0086 seconds per second, force zero, tide zero, wave swing under 10 to the minus 16, air and light ordinary.">
+          <figcaption><a href="assets/stasis-core.gif" download aria-label="Download Stasis Core GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="room-wall" class="step" aria-labelledby="room-wall-title">
+        <h2 id="room-wall-title">The room wall: where the waves stop</h2>
+        <p>Around the room sits the <b>room wall</b>, from 5 metres out to 7.3. It’s a Temporal Reflector, sheets of chambers half a wavelength apart, about 50 layers deep, with two jobs:</p>
+        <ul>
+          <li><b>Throw the waves back.</b> The stored waves press on it from outside, and each layer sends most of what reaches it back out into the crystal.</li>
+          <li><b>Let nothing through.</b> What leaks past one layer is caught by the next, so the wave’s swing shrinks by the same factor layer after layer: from about 10⁻⁵ at its face to under 10⁻¹⁶ at the room. That’s 25 e-folds in 2.3 metres, enough to meet the survival limit.</li>
+        </ul>
+        <p>Its face is 320,000 chambers, each 66 times smaller than a base Time Chamber: breathing radius about 2.7 cm, 3.3 billion breaths a second. Why so small and so fast? That’s the next section, and it’s the trick that makes the whole chamber possible.</p>
+        <figure>
+          <img src="assets/room-wall.gif" width="820" height="516" loading="lazy" decoding="async" alt="Side view of the room wall. Strong violet waves on the right hit about fifty thin layers of tiny cyan chambers and shrink to nothing inside; the room on the left stays flat. A log-scale meter shows the swing falling from 9.4 times 10 to the minus 6 to under 10 to the minus 16 across the wall.">
+          <figcaption><a href="assets/room-wall.gif" download aria-label="Download room wall GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="real-walls" class="step" aria-labelledby="real-walls-title">
+        <h2 id="real-walls-title">Paying for the walls: let the waves speed up</h2>
+        <p>Walls aren’t free. A chamber strong enough to throw back a wave must weigh at least 2GQ²/(Rc²) (the Strong-Wave Law), so the stronger the waves, the heavier the wall. At the room wall the waves are the strongest in the whole chamber. Built from ordinary 50 MHz base chambers, it would take 34,000 Earths, packed so close to the room that the wall alone would be a black hole.</p>
+        <p>The way out is a gift from Rule 1. A wave falling into a well keeps its frequency as seen from far away, so seen locally it breathes faster and faster as it falls. Our waves leave the outer wall breathing 50 million times a second and reach the room wall at 3.3 billion: 66 times faster, exactly as much as the room’s clock is slower than the outer wall’s.</p>
+        <p>The Strong-Wave bill shrinks as the frequency rises, so the room wall is built from base chambers scaled down 66 times. It weighs 522 Earths instead of 34,000, and it’s only 2.3 metres thick.</p>
+        <figure>
+          <img src="assets/real-walls.gif" width="820" height="516" loading="lazy" decoding="async" alt="A temporal wave falls inward from the outer wall, drawn on a log scale of distance. Its wiggles bunch up as it goes, and the frequency label climbs from 50 megahertz at the outer wall of full-size chambers to about 3.3 gigahertz at the room wall of tiny chambers.">
+          <figcaption><a href="assets/real-walls.gif" download aria-label="Download walls GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="stored-waves" class="step" aria-labelledby="stored-waves-title">
+        <h2 id="stored-waves-title">The stored waves: what slows the room</h2>
+        <p>Between the room wall and the outer wall, held in the load-bearing Temporal Crystal, are the <b>stored temporal waves</b>: 3 × 10⁴⁶ joules, the mass-energy of 56,000 Earths, 70% of everything in the chamber. They dig the well (Rule 3), and they settle into Temporal Balance: densest at the room wall, thinning toward the outer wall.</p>
+        <p>Watch the clock rate across the chamber as they pour in. With the waves off, the crystal’s and walls’ own weight already slows the room to 0.55 s/s. As the waves fill in, the whole curve sinks, and the room settles at 0.0086 s/s. Inside the room the curve is perfectly flat: one rate, no slope, so no force.</p>
+        <figure>
+          <img src="assets/stored-waves.gif" width="820" height="516" loading="lazy" decoding="async" alt="Clock rate plotted against distance from the middle, from the room through the crystal to beyond the outer wall. As the stored waves rise to 56,163 Earths, the green curve sinks from the grey waves-off curve until the room reads 0.0086 seconds per second, flat across the whole room.">
+          <figcaption><a href="assets/stored-waves.gif" download aria-label="Download stored waves GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="outer-wall" class="step" aria-labelledby="outer-wall-title">
+        <h2 id="outer-wall-title">The outer wall</h2>
+        <p>At 1.04 km sits the <b>outer wall</b>: 1.5 million full-size new base Time Chambers, breathing at their own 50 MHz, 3 metres apart, half a wavelength. It’s the same Temporal Reflector as the first one we built, made enormous. Any wave that tries to leave the crystal is sent back in. Out here the waves are weaker and slower, so the Strong-Wave bill is gentle per square metre, but there are a lot of square metres: 9,500 Earths.</p>
+        <figure>
+          <img src="assets/outer-wall.gif" width="820" height="516" loading="lazy" decoding="async" alt="Left: one full-size outer-wall chamber breathes with a passing wave and throws a little back. Right: the wall of chambers 3 metres apart sends the wave straight back toward the crystal, and almost nothing gets outside.">
+          <figcaption><a href="assets/outer-wall.gif" download aria-label="Download outer wall GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="fill" class="step" aria-labelledby="fill-title">
+        <h2 id="fill-title">Fill it: eight Mirror Lasers</h2>
+        <p>On the outer wall, on the corners of an imaginary cube, sit eight Mirror Lasers built from the same 50 MHz chambers, all aimed at the middle and firing in step. At 4 × 10⁴⁵ watts they fill the chamber in 7.5 seconds. After that they only top up whatever leaks through the walls.</p>
+        <p>The room never notices the filling. The energy arrives evenly all around it, and Rule 6 holds while energy pours in, as long as it’s even. The passenger’s clock simply slows, from 0.55 to 0.0086 seconds per second, with no force and no tide at any moment.</p>
+        <figure>
+          <img src="assets/fill-the-chamber.gif" width="820" height="516" loading="lazy" decoding="async" alt="The chamber on a log scale: eight violet lasers on the gold outer wall fire inward and violet streaks pour through the crystal toward the cyan room wall. A fill bar reaches full at about 7.5 seconds while the passenger’s clock falls from 0.5517 to 0.0086 seconds per second; force and tide in the room stay zero.">
+          <figcaption><a href="assets/fill-the-chamber.gif" download aria-label="Download filling GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="steering" class="step" aria-labelledby="steering-title">
+        <h2 id="steering-title">Holding it steady</h2>
+        <p>Trapped waves on their own can balance themselves only up to a focus of about 22, like a ball in a bowl: nudge it and it settles back. Ours is far past that, and with a load-bearing crystal in the mix, nobody has solved whether it would settle by itself. So I don’t count on it.</p>
+        <p>Instead, the crystal’s machinery has a second job: steering. It notices any drift and corrects it before the drift can grow, about every 3.5 millionths of a second, the time light takes to cross from the outer wall to the middle. That’s the holding mechanism’s job, and I’m assuming it can do it.</p>
+        <figure>
+          <img src="assets/self-stable-or-steered.gif" width="820" height="516" loading="lazy" decoding="async" alt="Left: waves alone under focus 22 are like a ball in a bowl that settles back when nudged. Right: our chamber is like a ball on a hilltop, kept balanced by small corrections every 3.5 microseconds.">
+          <figcaption><a href="assets/self-stable-or-steered.gif" download aria-label="Download holding steady GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="calm-chamber" class="step" aria-labelledby="calm-chamber-title">
+        <h2 id="calm-chamber-title">The Time Stasis Chamber</h2>
+        <p>Here it is, every part in place, from the inside out:</p>
+        <ul>
+          <li><b>The Stasis Core:</b> a calm room 5 metres in radius. No force, no tide, no waves.</li>
+          <li><b>The room wall:</b> 5 to 7.3 metres. 320,000 tiny chambers at 3.3 GHz face the waves, and the layers behind them stop the last ripples. 522 Earths.</li>
+          <li><b>The load-bearing Temporal Crystal:</b> 7.3 metres to 1.04 km. About 870 million chambers, each sized to its wave, carrying load at 90% of relativity’s limit. 14,000 Earths.</li>
+          <li><b>The stored temporal waves:</b> 3 × 10⁴⁶ joules, 56,000 Earths of energy, 70% of the whole chamber.</li>
+          <li><b>The outer wall:</b> 1.5 million base Time Chambers at 50 MHz. 9,500 Earths.</li>
+          <li><b>Eight Mirror Lasers</b> on the outer wall, and the holding machinery steering every 3.5 µs.</li>
+        </ul>
+        <p>All of it is 0.24 Suns (80,000 Earths) in a ball 2.1 km across. Its compactness never rises above 0.74, so no part of it comes near a black hole. The whole chamber holds perfectly still; only the waves move. Every clock rate here comes from an exact relativity solve, and every solver was checked against textbook results first.</p>
+        <figure>
+          <img src="assets/time-stasis-chamber.gif" width="820" height="516" loading="lazy" decoding="async" alt="The Time Stasis Chamber built from the inside out on a log scale: the room with its passenger, the cyan room wall, the crystal of chambers, the gold outer wall and eight violet lasers. Then the waves pour in and the field glows green-blue, while the passenger’s clock falls to 0.0086 seconds per second.">
+          <figcaption><a href="assets/time-stasis-chamber.gif" download aria-label="Download Time Stasis Chamber GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="time-stasis" class="step" aria-labelledby="time-stasis-title">
+        <h2 id="time-stasis-title">Time stasis</h2>
+        <p>The lasers fill the chamber in 7.5 seconds. Then, while the faraway clock counts one hour, our passenger gets <b>31 seconds</b>: <b>0.0086 seconds per Earth second</b>. They never moved and nothing touched them. No rings, no rocket, no light-speed anything. Just a person standing in a quiet room in the middle of a very, very expensive building.</p>
+        <p>Stand inside for a day and you step out 116 days later. Stand for a year and 116 years have passed outside. Want more? A chamber built the same way for 0.001 s/s (3.6 seconds per hour) is 2.4 Suns and 23 km across, with its room wall tuned to 31 GHz.</p>
+        <figure>
+          <img src="assets/calm-room-hour.gif" width="820" height="516" loading="lazy" decoding="async" alt="Three clock faces run through one Earth hour. The faraway clock shows 60 minutes, the room with the waves released shows 33 minutes 6 seconds, and the passenger in the full chamber shows 30.9 seconds.">
+          <figcaption><a href="assets/calm-room-hour.gif" download aria-label="Download calm-room hour GIF">Download GIF</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="size-and-bill" class="step" aria-labelledby="size-and-bill-title">
+        <h2 id="size-and-bill-title">The size of it, and the power bill</h2>
+        <ul>
+          <li><b>The chamber:</b> a ball 2.1 km across weighing 0.24 Suns (80,000 Earths). About 870 million crystal chambers, 320,000 tiny room-wall chambers, 1.5 million outer-wall chambers, and eight Mirror Lasers.</li>
+          <li><b>The fill:</b> 4 × 10⁴⁵ watts, about 1% of all the starlight in the observable universe, for 7.5 seconds. After that the lasers only top up whatever leaks through the walls.</li>
+          <li><b>The precision:</b> everything round to a few parts in a thousand trillion, with corrections every 3.5 millionths of a second.</li>
+        </ul>
+        <p>In exchange, someone standing in a room gets 31 seconds while you get an hour. In one of your days, they live 12 minutes.</p>
+      </section>
+
+      <section id="made-up" class="step" aria-labelledby="made-up-title">
+        <h2 id="made-up-title">What’s real and what’s made up</h2>
+        <p><b>Real physics:</b> clocks really slow down in temporal wells and at high speed. Energy really does deepen the well. Timing a crowd of sources really does aim a wave, and regularly spaced scatterers really do build up waves at a resonance. A held, steady field really carries no pull and can’t form a horizon; moving waves really do collapse past a threshold. Anything that swings your clock really does shake you. A hollow surrounded evenly by energy really is calm inside with a slow clock. Radiation held in balance really obeys the fourth-power rule, the Three-Sevenths Ceiling is a real exact result, and nothing may push harder than its own energy density. The Strong-Wave Law is what “no negative energy” costs.</p>
+        <p><b>Assumed:</b> that time can carry its own traveling ripple (no one has seen one); temporal charge, 1,700 to 1,000,000 times what Cassini allows ordinary matter; springs that lose less than one part in 30 million per breath; matter dense enough for chambers weighing hundreds of millions of times more than they look; machinery that keeps everything round to a few parts in a thousand trillion, holds the crystal at 90% of relativity’s limit, and steers at light speed; and about 1% of all the starlight in the observable universe, for 7.5 seconds.</p>
+        <p><b>Not needed:</b> negative energy, or breaking relativity. I checked. The books balance.</p>
+        <p>So: one magnet, a planet-sized detour, a Time Chamber taught to breathe, a crystal made of time machines, and a calm little room in the middle of 80,000 Earths of held time. Thirty-one seconds per hour, standing perfectly still, with nothing touching you. Small time machine experiment, as promised.</p>
+      </section>
+
 
     </article>
   </div>
 
   <footer>
-    <p>Sources for the clock and orbit calculations</p>
+    <p>Sources for the clock, orbit, wave and balance calculations</p>
     <nav aria-label="Sources">
       <a href="https://bohr.physics.berkeley.edu/classes/139/s14/solutions/PS8sol.pdf">Circular-orbit clock rates</a>
       <a href="https://w0.ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll7.html">Schwarzschild orbit stability</a>
@@ -454,7 +902,22 @@
       <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html">Jupiter’s magnetic field</a>
       <a href="https://www.roe.ac.uk/japwww/teaching/gr/GR_notes_2021.pdf#page=14">Weak-field clock rates</a>
       <a href="https://www-users.cse.umn.edu/~rmoeckel/notes/CentralConfigurations.pdf#page=7">Newtonian collapse from rest</a>
-      <a href="https://arxiv.org/abs/2202.00043">Relativistic compactness</a>
+      <a href="https://en.wikipedia.org/wiki/Brans%E2%80%93Dicke_theory">Breathing waves in rival theories of gravity</a>
+      <a href="https://www.nature.com/articles/nature01997">Cassini’s limit on them</a>
+      <a href="https://en.wikipedia.org/wiki/Photonic_crystal">Crystals that trap waves</a>
+      <a href="https://en.wikipedia.org/wiki/Phased_array">Phased arrays</a>
+      <a href="https://en.wikipedia.org/wiki/Rapidity">How speeds stack near light speed</a>
+      <a href="https://arxiv.org/abs/gr-qc/9512030">Steady fields that never form a horizon</a>
+      <a href="https://ar5iv.arxiv.org/html/1303.0746">No temporal charge on black holes</a>
+      <a href="https://www.arxiv.org/pdf/gr-qc/9604019">The collapse threshold for waves</a>
+      <a href="https://arxiv.org/abs/math/9901147">Why unsteered balances collapse</a>
+      <a href="https://doi.org/10.1007/BF00759862">Radiation held in a box</a>
+      <a href="https://ar5iv.arxiv.org/html/1103.3898">The deep-focus solution</a>
+      <a href="https://en.wikipedia.org/wiki/Tolman%E2%80%93Oppenheimer%E2%80%93Volkoff_equation">Exact balance of self-gravitating energy</a>
+          <a href="https://en.wikipedia.org/wiki/Birkhoff%27s_theorem_(relativity)">Calm inside a round hollow (Birkhoff)</a>
+      <a href="https://en.wikipedia.org/wiki/Tolman%E2%80%93Ehrenfest_effect">Clock rate and energy in balance (Tolman)</a>
+      <a href="https://en.wikipedia.org/wiki/Energy_condition">Relativity’s stress limit (energy conditions)</a>
+      <a href="https://en.wikipedia.org/wiki/Equivalence_principle">Why waves that swing clocks shake bodies</a>
     </nav>
   </footer>
 </main>
@@ -466,10 +929,8 @@ const status = document.querySelector('#copy-status');
 const walkthroughText = Array.from(messages.querySelectorAll('.step'), step => {
   const heading = step.querySelector('h2').textContent;
   const paragraphs = Array.from(step.querySelectorAll('p, li'), item => (item.tagName === 'LI' ? '- ' : '') + item.textContent);
-  const image = step.querySelector('img');
-  if (image) {
-    const filename = image.getAttribute('src').split('/').pop();
-    paragraphs.push('[Attach ' + filename + ']');
+  for (const image of step.querySelectorAll('img')) {
+    paragraphs.push('[Attach ' + image.getAttribute('src').split('/').pop() + ']');
   }
   return ['**' + heading + '**', ...paragraphs].join('\n\n');
 }).join('\n\n');
@@ -478,14 +939,11 @@ if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-moti
   const reveal = new IntersectionObserver((entries, observer) => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
-      entry.target.classList.replace('awaiting-reveal', 'reveal-in-view');
+      entry.target.classList.add('reveal-in-view');
       observer.unobserve(entry.target);
     }
   }, { rootMargin: '0px 0px -24px 0px' });
-  for (const item of messages.querySelectorAll('.step, figure')) {
-    item.classList.add('awaiting-reveal');
-    reveal.observe(item);
-  }
+  for (const item of messages.querySelectorAll('.step, figure')) reveal.observe(item);
 }
 
 document.querySelector('#copy').addEventListener('click', async () => {

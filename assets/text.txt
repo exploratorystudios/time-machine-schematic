@@ -1,189 +1,443 @@
-**Start with one magnet**
+**We need two clocks. And a few names.**
 
-So, to boil it down, start with a magnet in the middle of a chamber. It spins around its long axis, and that axis can turn around a second one. That’s what I mean by dual-axial rotation here. In the simulator I start from rest and switch on one motion at a time.
+Every test here uses two clocks. One stays far away and minds its own business. The other goes in the machine, rides on one of its parts, or sits next to it. An hour on the faraway clock is my yardstick. If the test clock only records half an hour in that time, it’s running at half speed. That difference is time dilation, and it’s real: GPS satellites have to correct for it every day.
 
-[Attach central-magnet.gif]
+The amount the test clock falls behind, I call the temporal drag. The goal: a Time Stasis Chamber, a room that carries a passenger forward in time while they sit perfectly still. Everything here is a computer simulation. It starts with a little assembly of magnets and heavy balls, which I call the Time Chamber, because “the thing with the magnets” was only going to last about two paragraphs.
 
-**Give it three neighbors**
+**Start with the Core Magnet**
 
-Now put three smaller electromagnets around it, each starting in a different orbital plane. Each one can spin on two axes as it goes around. The orbit itself can turn on two axes too. I can spin the magnet, send it around its orbit, or turn the whole orbit separately.
+Put the Core Magnet in the middle of the Time Chamber. It spins around its long axis, and that axis swings around a second axis, like a spinning top that’s also wobbling. In the simulator I start everything at rest and switch on one motion at a time.
 
-[Attach outer-electromagnets.gif]
+**Give it three Orbit Magnets**
 
-**Put the heavy stuff farther out**
+Around it go three smaller electromagnets, each on its own tilted orbit. These are the Orbit Magnets. Each one spins on two axes while it orbits, and each orbit can tilt and turn too. It’s a lot of spinning. It’s going to get worse.
 
-Farther out, I put six heavy spheres in three opposite pairs. The spheres spin on two axes and their orbit planes can turn on two axes. That makes ten bodies in one chamber, with most of the mass in those six spheres.
+**Finish the Time Chamber**
 
-Here’s the time-machine part. I give one clock a path through the system and leave another clock at rest far away. As the spheres move, the gravitational potential along the first clock’s path changes. That potential and the clock’s own speed affect how much time it records. The difference when I compare the two is the lag.
+Farther out go six heavy Mass Spheres in three opposite pairs, spinning and orbiting on two axes each. That’s ten moving bodies in one chamber. The whole thing is about 4.6 meters across and weighs around 5,000 tonnes, about as much as a small cargo ship.
 
-[Attach 01-chamber.gif]
+I put the test clock on the surface of one spinning sphere. Two things make a clock run slow: being deep in a gravity well, and moving fast. Here almost all of the temporal drag comes from the clock’s speed, and it’s tiny. So I tried packing more chambers together to see how much their weight could add.
 
-**Make 48 of those**
+**Stack up the Time Cubes**
 
-Put a chamber at each corner of a cube, then arrange six of those cubes around a shared center. That’s 48 chambers and 480 moving parts. This is about where the zoom slider starts earning its keep. For the next step, I can repeat either individual chambers or the whole 48-chamber network.
+Put a Time Chamber on each corner of a cube and you have a Time Cube. Arrange six Time Cubes around a shared center and you have a Time Network: 48 chambers, 480 moving bodies, and a zoom slider that is now doing a lot of heavy lifting.
 
-[Attach chamber-network.gif]
+**Build a Time Planet**
 
-**Borrow a pattern from crystals**
+To pack these together, picture a 3D grid of boxes. Put a chamber or a network on every corner and in the middle of every face, then repeat in all directions. (Crystal people call this face-centered cubic. Oranges at the grocery store stack the same way.)
 
-Picture a cube with a place for a chamber or network at each corner and at the center of each face. Repeat that pattern in three dimensions and you get a face-centered cubic lattice. Each place you can put a piece is a site.
-
-I fill sites in two layers around a hollow center, with different masses in the inner and outer layers. Keep repeating the pattern out to about the radius of Earth and you have a planet-sized lattice.
-
-[Attach 02-layered-lattice.gif]
+I filled the grid in two layers around a hollow middle, with different weights in each layer, and kept going until the ball was about the size of Earth. That’s a Time Planet. Yes, I built a planet out of time machines. No, it didn’t work. Keep reading.
 
 **Put two of the planets in orbit**
 
-At Level 5, I average the mass in each lattice into spherical layers and work out how fast the two bodies have to move sideways for gravity to keep them in a circular orbit. Both circle their shared center of mass, the barycenter.
+Two Time Planets make a Time Pair. I worked out how fast each has to move sideways so gravity keeps them on a circle, both going around their shared balance point. Then I dropped a test clock from outside their orbit and let it fall toward them.
 
-Then I launch a small clock beyond the pair and let it fall freely under the gravity of both bodies. Now I have a path I can follow to see how much time the clock records along the way.
+**The falling clock**
 
-**Try one clock around a black hole**
-
-How much more could a clock lag in really strong gravity? For that comparison I use one small clock on a circular orbit around a nonspinning black hole. Its event horizon is the boundary light can’t escape from once it’s inside.
-
-At the inner limit of stable circular orbits, three horizon radii out, the orbiting clock records about 0.707 seconds per distant second. To put a whole formation there, I’d also have to work out whether its members could hold their orbits and survive the difference in gravity between their near and far sides. Those differences are tides.
-
-[Attach 03-orbital-balance.gif]
+At the moment I let go, the falling clock was losing about 346 nanoseconds per hour. That’s a third of a millionth of a second. Two Earth-sized planets made of time machines, and the clock barely noticed.
 
 **What I mean by a temporal field**
 
-Back at the two planets, imagine holding a clock at every point around them. How much time would each one lose in an hour on the distant clock? Put those numbers on a map and that’s what I’m calling the temporal field. Think weather map, except the forecast is how much your watch falls behind.
+Now imagine holding a clock at every point around the two planets, and writing down how much time each one loses per hour. Put those numbers on a map. That’s the temporal field: a weather map where the forecast is how far behind your watch will fall.
 
-To make the map, I add up the gravitational potential from the masses at each point. A nearby mass makes a bigger contribution than the same mass farther away. If the clock is moving, I also account for how fast it’s going. The map for clocks held still can look different from the one for clocks going around with the planets.
-
-I draw the surface lower wherever the clocks lose more time. Those dips are the temporal wells, and they go around with the planets. A clock held at the barycenter stays the same distance from both planets, so its lag stays steady while the wells go around it.
-
-[Attach temporal-well.gif]
+A temporal well is a spot on that map where clocks run slow. I draw it as a dip, deeper where time is slower. Here the wells ride along with the planets, while a clock in the exact middle stays the same distance from both and loses time at a steady rate.
 
 **What a clock sees as a well passes**
 
-Leave a clock in one spot outside the pair. Each planet gets a turn passing close to it, and the rate of lag peaks twice per orbit for equal masses. Plot that rate over time and you get the wave-shaped line I’m calling a “temporal wave.” It’s the rate that rises and falls as the wells sweep past. The time the clock has already lost keeps adding up.
+Leave a clock in one spot outside the pair. Each planet swings past it once per orbit, so the clock runs a bit slower, then a bit faster, twice per lap. That rise and fall of the clock’s speed is a temporal wave. The well is where time runs slow. The wave is time’s speed going up and down over time. A big swing can still average out to almost nothing, which will become a theme.
 
-[Attach temporal-rate-wave.gif]
+**A temporal wave is not a gravitational wave**
 
-**What a gravitational wave does**
+People mix these up, so here’s the difference. A gravitational wave stretches and squeezes distances. Picture a ring of floating markers: the wave makes it oval one way, then the other. It doesn’t make clocks run slow. A temporal wave is the clock’s speed itself rising and falling. Different wave, different job. This project is about the second kind.
 
-A gravitational wave travels out through spacetime and carries energy. Picture a ring of freely floating markers. A wave passing through can stretch their separation in one direction, squeeze it in the other, then reverse. The expanding dashed rings in the simulator illustrate that outward travel. The clock-rate plot above tracks the changing field near the orbiting masses.
+**Try one clock around a black hole**
 
-[Attach 04-wells-and-waves.gif]
+For a sense of scale, I put a clock on the closest stable orbit around a black hole, three times the size of its edge (the event horizon, the point of no return for light). That clock ticks about 0.707 seconds for every faraway second. That’s my benchmark. The rule for the machine: get there without a black hole. I also have to watch the tides, the difference in pull between your head and your feet.
 
 **Does it feel like slow motion?**
 
-Your own watch ticks normally. So does everything else riding along with you. Take the black-hole comparison and give yourself a circular orbit at four horizon radii. Your watch records about 7.91 seconds while the distant one records 10. You find out when you compare the clocks. If the tides are strong enough, the stretching is something you could feel.
+Nope. Your watch ticks normally. Your heartbeat feels normal. Everything riding along with you is slowed by the same amount, so nothing looks strange. Orbit a black hole at four times its horizon size and your watch records 7.91 seconds while the faraway one records 10. You only find out when you compare clocks afterward. (The tides, on the other hand, you might feel.)
 
-[Attach 05-clock-perspectives.gif]
+**The first Time Ring**
 
-**The first clock reading**
+Seven Time Planets on a circle around a heavier body make a Time Ring. They start 300,000 km from the center, about 260,000 km apart, and go around once every 34.21 hours.
 
-At launch, the Level 5 clock is falling behind at about 346 nanoseconds per distant hour. That’s the rate at launch. To find the difference at the end of a trip, I’d add up the lag along the whole path.
+This setup is called a Maxwell ring, after James Clerk Maxwell, who worked out how Saturn’s rings stay together. If the middle is heavy enough, the spacing survives small bumps. My first center weighed as much as 136 planets. I bumped one planet and the gaps started growing.
 
-Anyway, 346 nanoseconds seemed like a perfectly reasonable excuse to add more planets.
+**The wobbly ring and the magnet test**
 
-**Seven planets on one orbit**
+With gravity alone, a 300 km nudge had two planets touching after 7.30 orbits. A 30 km nudge lasted 14.17. So I tried pushing neighbors apart with magnets.
 
-I put seven identical planet-sized lattices on a circle around a heavier body, 300,000 km from the center. Neighbors start about 260,000 km apart, and all seven go around in 34.21 hours. In a view that turns with the orbit, you can watch the gaps directly.
+Bad news for magnets: their push fades much faster with distance than gravity’s pull. Move ten times farther away and the magnetic push drops 10,000-fold, while gravity only drops 100-fold.
 
-This is a Maxwell ring, named for James Clerk Maxwell’s work on Saturn’s rings. If the central mass is heavy enough, the spacing can hold up to small disturbances. My first center weighed as much as 136 of the planets. Give one planet a nudge and the gaps start to grow and shrink.
+- Magnets as strong as Jupiter’s gave about five billionths of the pull between neighbors. The planets touched on schedule anyway.
 
-**The unstable ring and the magnet test**
-
-I gave one planet in the 136:1 ring a nudge. With gravity alone, a 300 km nudge brought two planets into contact after 7.30 orbits. A 30 km nudge lasted 14.17 orbits. So I tried pushing neighboring planets apart with magnets.
-
-At long range, dipole force drops with the fourth power of distance and gravity drops with the square. Put the planets ten times farther apart and the magnetic force drops by a factor of 10,000, while gravity drops by a factor of 100.
-
-- Jupiter-scale dipoles supplied about five billionths of the gravitational pull between neighbors. The 300 km run ended in contact at about the same time.
-
-- In the idealized feedback test, each pair got dipoles almost 3,000 times Jupiter’s magnetic moment. The 30 km case stayed within 1.85% of the target spacing for 18 orbits. With the 300 km nudge, two planets touched at 8.62 orbits.
-
-[Attach magnetic-feedback.gif]
+- With magic, perfectly steered magnets almost 3,000 times stronger than Jupiter’s, the 30 km case held its spacing for 18 orbits. The 300 km case still crashed at 8.62 orbits.
 
 **How I made the seven-planet ring stable**
 
-The first ring could keep its spacing if I started every planet in exactly the right place at exactly the right speed. To find that speed, I added up the gravity from the central mass and the other six planets. With the planets evenly spaced, the pulls along the orbit cancel in pairs and the inward pulls add up. I set the sideways speed so that the total inward acceleration equals v²/R, what you need for a circle of radius R.
+Maxwell’s math says seven planets need a center about 140 times heavier than one planet before small bumps stop growing. I had 136. Close, but no. I raised it to 200, about 0.8 Jupiters, and re-timed the orbits: 18.5 km/s, once around every 28.3 hours.
 
-Then move one planet a little. The gaps become uneven, the planets pull on each other unevenly, and that can make the next gap bigger still. In the Maxwell-ring calculation for seven equal planets, the center has to weigh about 140 times one planet before small disturbances stop growing in the orbital plane. My first center weighed 136. For Level 6 I raised it to 200 so the center’s pull dominates more strongly, then recalculated the sideways speed. At the same 300,000 km radius, the planets now go about 18.5 km/s and get around in 28.3 hours. The center is about 0.8 Jupiter masses in a sphere 60,000 km in radius.
+Then I bumped it again. A 30 km nudge made the spacing wobble by at most 0.34% over 36 orbits. A 300 km nudge, about 3.4%, and it stayed put. A ring you can bump without wrecking it. Progress.
 
-I tested the new ring under gravity alone. I moved one planet 30 km outward and left its velocity alone. Over 36 orbits, the spacing wobbled by at most 0.34%. Starting 300 km out gave it a bigger wobble, about 3.4%, and that stayed bounded over the run. That’s the difference I was after. I can bump the ring a little and it keeps orbiting with roughly the same gaps.
+The clocks, in millionths of a second lost per hour: hovering 10,000 km above a planet, 14.4. Riding on a planet, 24.0. Sitting on the big center, 68.3.
 
-Compare three clocks here, all in microseconds of lag per distant hour. One held 10,000 km above the outward side of a planet loses 14.4. A clock riding on that planet’s surface loses 24.0, including the effect of its speed. A clock at rest on the surface of the central mass loses 68.3.
+**A clock outside the ring**
 
-[Attach level-6-ring.gif]
+A clock held still at twice the ring’s radius lost about 4.87 millionths of a second per hour. As each planet went by, the rate wobbled by only about 2 billionths of a second per hour. Almost all of the temporal drag came from the heavy thing in the middle. The planets did a lot of orbiting for very little credit.
 
-**A clock outside the lighter ring**
+**Try a Planetary Time Lattice**
 
-Back in the lighter 136:1 ring, a clock following a path through a gap lagged by about 14.44 microseconds per distant hour. To see what was left farther out, I held a clock still at twice that ring’s radius, 600,000 km from the center. It lost about 4.87 microseconds per distant hour. The planets went past and gave that rate a little wobble, only 2.09 nanoseconds per hour from peak to peak over 18 orbits. Most of the lag came from the heavy body in the middle.
-
-[Attach exterior-clocks.gif]
-
-**The first ring of rings was a 3D lattice**
-
-The first 3D formation used twelve copies of the lighter ring. I spaced their centers 1 AU apart on a hollow 3D lattice. One astronomical unit is about 150 million km, roughly the distance from Earth to the Sun.
-
-I checked three points in the temporal field before releasing the rings. The pulls cancel at the empty center, but the gravitational potentials add, so a clock there still lost about 234 nanoseconds per distant hour. At 2 AU out it was 115 nanoseconds. A clock 500,000 km outward from one ring’s center lost 6.02 microseconds. In this layout the deepest part I sampled was out by a ring, where the clock was much closer to a heavy body.
+Next: twelve Time Rings arranged in a hollow 3D grid, 1 AU apart (one AU is the Earth–Sun distance, about 150 million km). That’s the Planetary Time Lattice. A clock in the empty middle felt no pull at all, but still lost 234 billionths of a second per hour. No pull, slow time anyway. Remember that. It matters later.
 
 **Let go and see what falls**
 
-I took away the support and let the twelve rings start from rest. They fell toward the center together. After 3.71 years the spacing was down from 1 AU to 0.041 AU, which is where I stopped the test.
+I removed the supports. All twelve rings fell toward the middle together. After 3.71 years they’d gone from 1 AU apart to 0.041 AU, and I stopped watching.
 
-To keep the original shape you’d need about 1.45 × 10²² newtons outward on every ring. The optimistic magnetic estimate gives you 6.4 × 10⁻¹⁷ of that. We are well into “maybe try a different shape” territory.
-
-The whole formation’s mass has a Schwarzschild radius of about 19 meters. At the cutoff the ring centers are still millions of kilometers apart.
-
-[Attach lattice-release.gif]
+Holding the shape would take about 10²² newtons outward on every ring. My most optimistic magnets supplied a hundred-quadrillionth of that. We are firmly in “maybe try a different shape” territory.
 
 **Why spinning the lattice doesn’t fix it**
 
-Spinning the lattice can give the four rings in the middle layer the right sideways speed for circular motion. The ones above and below also feel gravity pulling them toward that middle layer, along the spin axis. Turning faster changes the balance across the axis. It can’t cancel the pull along it.
+Spinning it keeps the middle layer orbiting nicely. But the layers above and below still get pulled toward the middle, straight along the spin axis, and no amount of spinning cancels a pull along the axis you’re spinning around.
 
-[Attach spin-wont-help.gif]
+**Flatten it into a Time Ring Array**
 
-**So I flattened it**
-
-I put all twelve rings on one circle, still 1 AU apart from their neighbors, and used the same trick as Level 6. Add up the inward pull on each ring and use it to set the sideways speed. For twelve equal masses the planar stability calculation puts the threshold at about 734 ring masses. I made the new center 1,000 times as heavy as one ring.
-
-With the lighter rings I tried first, an orbit took 3.62 years. I nudged one ring 300 km outward and 300 km out of plane. Over 18 orbits the spacing between neighbors stayed within 0.006% of its starting value.
-
-Level 7 uses the heavier Level 6 rings. They take 3.01 years to go around the big center, while the planets inside each ring go around their own center every 28.3 hours. I calculate the large orbit with one mass per ring and run the little orbits on the same clock. That lets me follow both scales. To test how they disturb each other I’d have to include tides between the tiers.
-
-In the inertial view the whole formation goes around. Switch to the co-rotating view and the ring centers hold their places on screen because the camera goes around with them. The clocks keep ticking either way.
-
-[Attach level-7-formation.gif]
+So I flattened it: all twelve Time Rings on one big circle around a center 1,000 times heavier than one ring. That’s the Time Ring Array. It takes about 3 years to go around, while the planets inside each ring zip around every 28.3 hours. Bumped by 300 km, the spacing held within 0.006% for 18 laps. Finally, something that holds together.
 
 **Put the clocks next to each other**
 
-On the Level 7 overview, set Field overlay to Both. The gold lines join places with the same gravitational potential. The purple lines join places with the same clock lag for clocks going around with the formation. The big central mass contributes a broad, steady well, and each ring brings a smaller well along as it orbits. Open one ring and you can see the local field around its seven planets.
+How much time does a clock lose in one faraway hour, at four spots in the array?
 
-Under the simulator, the left clock stays far away and the middle one goes wherever I put the probe. The purple dial magnifies the difference so you can see it even when the hands look matched. At Level 7, these are the four places I can put a clock. All rates are per distant hour.
+- Hovering 500,000 km outside a ring: 19.9 millionths of a second.
 
-- Held 500,000 km outside a ring’s envelope, it loses 19.9 microseconds.
+- Riding on a planet: about 46 millionths.
 
-- Riding on a planet in a ring, it loses about 46.0 microseconds, including the motion on both orbits.
+- Sitting on one ring’s center: 90.4 millionths.
 
-- Resting on that ring’s own central body, it loses 90.4 microseconds.
-
-- Resting on the big central body in the middle of all twelve rings, it loses about 12.0 milliseconds. After a distant year, it’s about 1 minute and 46 seconds behind.
-
-[Attach level-7-clocks.gif]
+- Sitting on the giant center of the whole thing: about 12 thousandths of a second. After a year, 1 minute and 46 seconds behind.
 
 **Click all the way back to the magnet**
 
-Open a ring, then a planet. The planet view shows 390 sampled sites in the two-layer lattice. Pick a site to open one chamber, then pick any of its ten parts. With playback running, the chamber uses the same motion code as the original view. The planets in the ring are drawn with one face pointed toward their ring’s center, like the Moon always showing us the same side.
-
-After all that, you can still get right back to the one magnet in the middle.
-
-[Attach nested-zoom.gif]
+In the simulator you can open a ring, then a planet, then one of its 390 sampled sites, then one chamber, then any of its ten parts. Eighty-four planets later, you can still get back to the one little magnet in the middle.
 
 **Does the big center become a black hole?**
 
-The big center weighs as much as 207,000 of the modeled planets, or about 0.79 Suns. Its Schwarzschild radius is 2.3 km. I gave the body a radius of 350,000 km, about 150,000 times larger. That’s a very long way from the black-hole scale.
+The big center weighs about 0.79 Suns. To become a black hole it would have to be crushed until its radius was just 2.3 km. I gave it a radius of 350,000 km, about 150,000 times bigger. Not even close.
 
-The animation puts an Earth-sized white dwarf on the same ruler to give you a sense of the sizes. The calculation holds the central body’s radius fixed. To predict what it might collapse into, I’d need to model what it’s made of and how that matter responds as it gets squeezed.
+**Why the planets failed as a time machine**
 
-[Attach black-hole-check.gif]
+The best planet clock lost 12 thousandths of a second per hour. Give it ten years and it’s 17.6 minutes behind. That’s 84 planets and a star’s worth of paperwork for less than one lunch break per decade.
 
-**So, how much time travel?**
+Planets are a terrible way to slow time: all that mass, spread across a solar system, digs a shallow well. What matters is how much energy you can pack right around the clock. Which brings us to the rules.
 
-Keep a clock on that big central body for ten years and it’ll come back about 17.6 minutes behind one that stayed far away. A clock at the inner edge of stable orbits around a nonspinning black hole can fall behind by that much in about an hour.
+**The rules of temporal mechanics**
 
-So that’s one magnet, 84 planet-sized lattices and a star’s worth of paperwork to save a little under 18 minutes on a ten-year trip.
+Every part of the machine is built around six rules. Call them temporal mechanics. They decide what works, what can’t possibly work, and why the final design looks the way it does.
+
+- Rule 1: Time has two dials. A clock runs slow if it sits deep in a temporal well, or if it moves fast. That’s it. Clever rhythms and timing only change when it loses time, not how much.
+
+- Rule 2: Temporal waves mostly cancel. A clock that runs slow, then fast, ends up nearly even.
+
+- Rule 3: Energy digs the well. Not just mass. Light, motion, and the energy a temporal wave carries all deepen the well (that’s what E = mc² buys you).
+
+- Rule 4: Time is stiff. Making a temporal wave costs a fortune. More on that when we build one.
+
+- Rule 5: Held temporal fields don’t pull. Moving ones do. This one decides what can and can’t become a black hole.
+
+- Rule 6: The middle is calm. Energy held evenly all around a hollow slows the hollow’s clock and touches nothing inside it. This one decides where the passenger sits.
+
+One more thing before the details. The point of a Time Stasis Chamber is to carry someone forward in time while they stand perfectly still, and to hand them back alive. So we only get to use the first dial: the well. Strapping our passenger to something moving at 99.99996% of light speed works on paper (Rule 1, second dial), but that isn’t stasis. That’s a very aggressive carnival ride.
+
+**Rule 2, up close: the swing won’t do it**
+
+A temporal wave makes a clock run slow, then fast, then slow. You’d hope the slow parts win. They mostly don’t. Swing a clock’s rate by ±0.5 (half speed to one-and-a-half speed) and on average it loses only about 10%. And a real temporal wave can’t swing anywhere near that. Time is so stiff (Rule 4) that a free temporal wave carrying a swing of only about ±0.002 already holds enough energy in one wavelength to collapse into a black hole. At that swing a clock loses about 4 thousandths of a second per hour.
+
+So the swing is never the point. Every temporal wave in this machine is a delivery truck. What we want is the energy it carries.
+
+**Rule 3, up close: two exchange rates**
+
+Turning electricity into slow time happens in two steps, each with its own exchange rate.
+
+- Watts into stored energy. How much temporal-wave energy you can keep piled up around the clock for each watt you feed in. This is the one design can change, and most of this guide is about cranking it up: by the time we build the Temporal Reflectors, 12,500 times better than a bare crystal.
+
+- Stored energy into slow time. How much the pile slows the clock. That’s set by gravity’s constant, G, and nobody gets a vote. Not me, not you, not the Hyper Time Cubes.
+
+So there are exactly two ways to win: keep more energy for each watt, or put the energy somewhere smarter. We’ll do both.
+
+**Rule 5, up close: what can become a black hole**
+
+What makes something pull isn’t just its energy. It’s its energy plus all of its pushes. For a held, steady temporal field, the outward push adds to the energy, but the two sideways pushes are negative and cancel it exactly. Total pull: zero. A steady temporal field carries real energy and doesn’t pull on anything. The exact solutions agree: give an object any steady temporal charge and it can never form an event horizon, no matter how strong it gets.
+
+A moving temporal field is different. Its pushes add to its energy instead of cancelling it, so it pulls with two to four times its energy, depending on how it moves (four, for the oscillating field in the picture). Pile up enough temporal waves in one place and they will collapse. There’s a sharp threshold: below it they scatter away harmlessly, above it you’ve made a black hole. Keep that in mind; it’s exactly the problem the last part of this guide solves.
+
+**Designing a new base Time Chamber**
+
+Everything from here on is built out of one small part, so it had better be the right one. The Time Chamber we started with was built for orbits: a Core Magnet, three Orbit Magnets, and six heavy spheres in three pairs, each pair breathing in and out along its own axis. But its pairs breathe a third of a cycle apart. When one pair is out, another is in, so the chamber’s total size barely changes, and something that never changes size sends out almost no temporal wave. It’s like three people taking turns to push a swing from different sides.
+
+So I redesigned it, keeping every part:
+
+- All three pairs breathe in sync. Now the whole chamber swells and shrinks at once, and every breath sends a round temporal wave out at the speed of light.
+
+- The spheres carry temporal charge. That’s what lets matter grab hold of time’s own ripple, the way electric charge lets matter grab hold of light. (More on what it costs in a moment.)
+
+- The Core Magnet becomes a volume spring. It resists any change in the chamber’s total size, so 99% of the wave it throws back goes into the round, breathing shape we want.
+
+- The Orbit Magnets levitate and spring the spheres, so nothing rubs and almost nothing is lost.
+
+- The size is tuned to the wave. Breathing ±0.25 m around 1.75 m, 50 million times a second, the chamber throws 98% of the strongest round wave a chamber its size can make. The spheres peak at 26% of light speed.
+
+That’s the new base Time Chamber, and it’s the brick every later part is made of.
+
+**The hurdles**
+
+A good design on paper still has to get past physics. Four hurdles, in order of how much they hurt:
+
+- Ordinary matter barely notices time’s ripple. If temporal waves exist at all, the Cassini spacecraft already showed that ordinary matter can only grab them very weakly. Our chambers need to grab between 1,700 and 1,000,000 times harder than that allows. Temporal charge is a new kind of matter. It’s the single biggest assumption in this whole project, and I’m stating it up front.
+
+- Charge has to be paid for in mass. No negative energy is allowed anywhere (that’s the line I won’t cross), and that has a consequence I call the Strong-Wave Law: a chamber strong enough to throw back a wave has to weigh at least 2GQ²/(Rc²), where Q is its charge and R its size. Stronger waves need heavier chambers. This bill comes due when we build walls.
+
+- The springs must be almost perfect. Each breath can lose less than one part in 30 million of its energy, or the chamber spends its time heating up instead of breathing. Magnetic levitation does about one in 100 million, so this one passes.
+
+- The spheres move fast, which isn’t stasis. A clock riding a sphere loses 62.6 seconds per hour, but that’s the second dial (speed), not the well. The passenger will never ride a sphere.
+
+One more property turns out to matter enormously later: the design doesn’t care about size. Shrink the chamber 10 times and it breathes 10 times faster. Every chamber in the final machine is this same design, scaled to whatever wave it has to handle.
+
+**Meet the Hyper Time Cube**
+
+Now stack the bricks. Put twelve new base Time Chambers on the corners of an icosahedron (the 20-sided shape of a D20 die) and you get the Hyper Time Cube. Yes, I know it has stopped being a cube. An icosahedron spreads twelve points as evenly as possible over a ball, and they come in six opposite pairs, so I can choose which chambers breathe together and watch which temporal waves add up and which cancel.
+
+The waves are real. But in Einstein’s relativity, a temporal wave is stuck to whatever makes it, the way your shadow is stuck to you. You can wave your arms; your shadow can’t walk across the room without you.
+
+**Let time make its own ripples**
+
+To throw a temporal wave across a room, I need the assumption from the hurdles above: that time can carry a ripple on its own, like a pond carries waves after the pebble has sunk. Einstein’s theory says no. Some rival theories say yes, and call it a “breathing” wave. Nobody has caught one.
+
+This is Rule 4. Cassini put a limit on it: if these waves exist, time is stiff. Making a temporal wave takes about 320,000 times more energy than making a gravitational wave of the same size. So stiff that the biggest free temporal wave possible swings a clock by only about ±0.002, and almost all of that cancels out (Rule 2).
+
+So the swing was never going to slow a clock much. The energy the wave carries can (Rule 3). Temporal waves are the delivery truck, not the package.
+
+**So what’s an emitter?**
+
+Take a Hyper Time Cube and make all twelve chambers breathe together, so the whole cube swells and shrinks as one. Every breath squeezes the temporal field around it, then lets it go. That breathing Hyper Time Cube is an emitter.
+
+In the simulation each emitter is shrunk to a single point that breathes 50 million times a second. Its strength isn’t a free dial: the stronger it breathes, the more temporal charge it needs, and the Strong-Wave Law makes it pay for that charge in mass.
+
+Switch one emitter on for four breaths and the ripple spreads out in every direction at the speed of light. Blue is the part where nearby clocks dip a little slower, gold where they bounce back. One emitter sprays everywhere. To aim it, I need a crowd.
+
+**Build a Temporal Laser**
+
+Put 24 emitters evenly around a ring with a 3-meter radius, and 24 more on a 6-meter ring around it, flat and sharing a center. That’s a Temporal Laser. (Technically it’s a phased array, the same trick radar uses. “Temporal Laser” tested better with my focus group, which was me.)
+
+The target sits 24 meters straight ahead. From the side you can see the problem: the outer ring is a bit farther from the target, so if everyone fires at once, the inner ring’s ripples get there first.
+
+**Give the outer ring a head start**
+
+The outer ring’s ripple travels 24.74 meters; the inner ring’s, 24.19. That half-meter takes light 1.84 billionths of a second, so the outer ring fires that much earlier. Now everything arrives together: peak on peak, dip on dip, and the wave piles up at the target. Everywhere else the ripples arrive out of step and partly cancel. That’s aiming, done purely with timing.
+
+**Upgrade to the Mirror Laser**
+
+The chamber will have eight lasers, one on each corner of a cube, all aimed at the middle. Look down any one of those beam lines and the structure around it repeats every third of a turn, with three mirror planes. A laser laid out on a plain square grid doesn’t share that symmetry, so it keeps “almost” matching the structure, and almost costs a lot.
+
+The Mirror Laser spreads its emitters in the beam line’s own pattern: turn it a third of a turn, or flip it in any of its three mirrors, and it lands exactly on itself. On its own, nothing changes. Paired with the Temporal Reflectors coming up, it’s the difference between 3,100× and 12,500× per watt.
+
+**Fire a Temporal Beam**
+
+Fire it. The stream of ripples is the Temporal Beam. Watch it leave the rings, brighten at the target (the focus), and keep going. A flat array fires backward just as hard as forward, so this run adds a second, timed copy of the rings behind the first to quiet the backward beam.
+
+Here’s the catch: a beam that passes straight through the target leaves nothing behind. I need the energy to stick around.
+
+**Build a Temporal Crystal out of Hyper Time Cubes**
+
+Mirrors would be nice. Nothing has a shiny surface for temporal waves, so I borrowed a trick from nature instead. The colors in an opal or a butterfly wing don’t come from mirrors. They come from tiny, evenly spaced layers that each bounce back a little light, and all those little bounces add up.
+
+The Temporal Crystal does that with Hyper Time Cubes. Hundreds of them sit perfectly still on a 3D grid, 3.16 meters apart, filling a ball 22 meters across with a hollow middle. Each Hyper Time Cube catches a bit of any passing wave and throws it back out in every direction.
+
+This only works because the chambers carry temporal charge. Built from ordinary matter, a Hyper Time Cube would scatter temporal waves about 100 billion billion times too weakly to matter. Everything after this depends on that assumption, and on paying the Strong-Wave Law’s bill for it.
+
+**Send the beam into the crystal**
+
+Aim the laser at the middle and keep it firing. Each Hyper Time Cube throws back part of the wave, those bounced waves hit other cubes and bounce again, and at the right frequency they all pile up in the hollow core. That build-up is a resonance, the same reason a wine glass rings at one note. With one laser, the core ends up about two hundred times stronger than the beam alone would make it.
+
+**Give the frequency dial a turn**
+
+Like the wine glass, it only rings at the right note. Sweeping the laser from 49 to 51 million breaths per second, the build-up peaks near 50. Change the spacing or add lasers and you have to tune it again.
+
+With eight lasers instead of one, the crystal needs retuning. The best spacing drops from 3.16 to 2.82 metres, which packs 250 Hyper Time Cubes into the same 22-metre ball. That’s Temporal Crystal A. It’s a sharp optimum: at 2.75 or 2.9 metres the core gets about ten times less. Eight Mirror Lasers sit on the corners of an imaginary cube, all aimed at its hollow core.
+
+**One Temporal Reflector: a mirror made of chambers**
+
+Inside the crystal, every chamber a wave hits starts breathing along with it and throws a little of the wave back out, in every direction. One chamber on its own can’t stop anything. Line them up side by side in a flat sheet, though, and something better happens.
+
+Two numbers turn a sheet of chambers into a mirror:
+
+- Spacing: at most half a wavelength apart. That’s 3 metres for a 50 MHz wave. Any farther and the thrown-back ripples also line up at slanted angles, leaking stray beams off to the sides. Closer than that, they merge into one flat wave heading straight back the way it came.
+
+- Strength: each chamber throws back exactly enough. Each one must re-throw f = kψd²/(2π), where ψ is how strong the arriving wave is, d is the spacing, and k sets the wavelength. At that strength, behind the sheet, the chambers’ ripples and the incoming wave cancel exactly. Everything goes back; nothing goes through.
+
+That flat sheet is one Temporal Reflector. A real one leaks a little, so it’s built a few layers deep, each layer catching what the one in front missed. And it isn’t free: the Strong-Wave Law says stronger waves need heavier chambers, so a reflector facing intense waves gets heavy fast. A flat sheet is just the simplest shape. Next, the computer finds better ones.
+
+**Let the computer do the sculpting**
+
+Here’s where it would be tempting to say “lenses!” or “mirrors!” and draw something pretty. Temporal waves don’t care what looks pretty. So instead of guessing a shape, I let the simulation build one.
+
+The method: start with the crystal. Try adding a set of Hyper Time Cubes at every possible spot (always as a full mirror-symmetric set of up to 48, so the structure keeps the beams’ symmetry). Keep whichever set raises the core’s energy most for each watt the lasers actually draw. Check it with an exact solve. Repeat until no cube anywhere helps.
+
+- Let it work close in and it wraps the crystal in a Temporal Mantle: 462 more cubes, 712 in all, 38 times more per watt than the bare crystal.
+
+- Let it reach out to 40 metres and it builds the Temporal Reflectors: 4,738 cubes in all, 12,500 times more per watt. Nobody told it to, but it packed 1,824 of them around and behind the lasers.
+
+**The Temporal Mantle: timing, not thickness**
+
+Allowed to work only close in, the search builds a thin, lumpy layer of 462 Hyper Time Cubes hugging Temporal Crystal A, from its surface at 11 metres out to about 19. That’s the Temporal Mantle. (The lab calls it the matched shell.) Measured in the same exact solve, with the same eight lasers:
+
+- At the same laser drive, the core holds 18 times more wave energy.
+
+- The lasers draw 2.2 times less power, because less of the wave escapes.
+
+- Together: 38 times more per watt than the crystal alone.
+
+How it works: waves leaking out of the crystal hit the Mantle’s cubes, and part of each wave comes back as an echo. The echo meets the waves still ringing inside the crystal. Arriving in step, peak on peak, it makes the ringing grow; arriving out of step, it cancels it. The Mantle sits exactly where the echoes land in step. It’s the Temporal Laser’s head-start trick again, done with positions instead of timing.
+
+And “exactly” means exactly. Move every Mantle cube 37.5 centimetres farther out, a sixteenth of a wavelength, and the echoes arrive out of step: the gain flips to ×0.25. That’s why every cube is held to the millimetre. It isn’t how much you add, it’s where the echoes land. Let the search reach farther, and it builds something far bigger on the same idea.
+
+**What the Temporal Reflectors do**
+
+Temporal waves leak out of the crystal in every direction. The reflectors catch them and send them back: 99.96% of everything trying to leave comes home. The lasers only have to top up the last 0.04%. That’s why the energy per watt jumps so much: the lasers stop refilling a bucket with no bottom.
+
+The other trick: a flat laser fires backward as hard as forward. The cubes packed behind the lasers catch that backward half too. And this is how I measure the power: not “how strong is the beam”, but how much energy actually leaves a giant sphere drawn around everything. Whatever leaves, the lasers had to pay for. No cheating with half the bill.
+
+The catch: precision. Every cube has to be held within about a millimeter. One millimeter of random error keeps 82% of the gain; one centimeter keeps 5%.
+
+That completes the energy store: eight Mirror Lasers, Temporal Crystal A and the Temporal Reflectors, 4,738 Hyper Time Cubes in all, out to 40 metres. (Here the search grew its own close-in layer, 240 cubes tuned to work with the reflectors, in place of the Mantle.) At 4 × 10⁴⁵ watts it piles up 38 Earths’ worth of temporal waves in 5 milliseconds, most of it within 10 metres of the core.
+
+**Where does the passenger stand?**
+
+We can now pile up an enormous amount of energy. The obvious place for the passenger is right in the middle of the pile, where the well is deepest. It’s also the one place nobody could survive, for two reasons.
+
+- The waves shake you. Here’s a rule of relativity with no exceptions: anything that swings your clock swings you just as hard (the equivalence principle). At the core of the energy store the wave swing is around a thousandth. At 50 million breaths a second, that shakes a body at about 10¹⁴ m/s², roughly ten trillion g. To be survivable, the swing reaching the passenger has to be below 10⁻¹⁶.
+
+- The pile squeezes you. Energy packed around a person doesn’t only slow their clock, it pulls. At the depth we’re after, just holding a body still one metre from the middle of the pile takes 46 trillion g.
+
+Light would cook the passenger; temporal waves would shake them apart. So the energy has to go around the passenger, never onto them. That sounds like a sacrifice. Rule 6 says it isn’t.
+
+**Rule 6, up close: the calm room**
+
+Newton noticed something strange about a hollow ball: inside it, the pull from every side cancels exactly. Relativity keeps that and adds a twist. Inside a hollow surrounded evenly by energy, space is perfectly flat: no force and no tide, nothing pulling anywhere. But the clock isn’t back to normal. Everything in the hollow runs at the same slowed rate as the hollow’s inner wall. It’s a quiet room at the bottom of a well.
+
+This is exact (it’s called Birkhoff’s theorem), and it even holds while the energy pours in or drains away, as long as it does so evenly. So that’s the plan: the passenger’s room sits in the middle, a calm room that the energy surrounds. The waves stop at the room’s wall, and the passenger stands in a perfectly ordinary room whose time runs slow.
+
+The catch is the word “evenly”. Anything lopsided pulls on the passenger as a tide. For our chamber, the machinery has to keep everything round to a few parts in a thousand trillion.
+
+**Temporal Balance: how deep can trapped waves dig?**
+
+Fill the space around the room with trapped temporal waves. They push equally every way, and they settle into a balance with their own temporal well. Call it Temporal Balance. The rule it obeys is beautiful: energy density times the clock rate to the fourth power is the same everywhere. Wherever the energy is denser, the clock is slower.
+
+So the focus, how many times denser the energy is at the room’s wall than at the outer edge, sets the room’s clock directly: it slows as one over the fourth root of the focus. Focus by 10,000 and the room runs 10 times slower than the edge. This is exact relativity, no shortcuts.
+
+**The Three-Sevenths Ceiling**
+
+The scary question: piling temporal waves together is exactly how you make a black hole (Rule 5). So how close does this get?
+
+Measure “closeness to a black hole” as compactness: 1 means black hole, 0 means empty space. Focus trapped waves harder and harder and the compactness doesn’t climb toward 1. It settles at 3/7, about 0.43, and stays there. All the extra focus goes into making the room deeper, not into making the whole thing more compact. Call it the Three-Sevenths Ceiling. (The least-focused case matches the textbook limit for radiation in a box, and the deep-focus shape matches a known exact solution. This part isn’t made up.)
+
+The bad news is the price. Waves on their own are soft: they push the same in every direction, so a fourth root is all they give you. For our 5-metre room to reach the clock we want, waves alone would need a ball about 31 km across weighing 2.5 Suns, before counting what real walls weigh.
+
+**Let the crystal carry the load**
+
+Here’s the fix. The Temporal Crystal is already there to hold the waves, so let it also carry load, like the stones in an arch. Relativity allows that up to a hard limit: nothing may push or pull harder than its own energy density. I keep the crystal 10% inside that limit.
+
+Put a fifth of the energy into a crystal that bears load and four fifths into waves, and the same room clock comes from a chamber about 19 times smaller and 15 times lighter. The price: the crystal’s own weight is still there when the waves are switched off, so the room never quite goes back to normal (0.55 s/s, waves off).
+
+In the finished chamber the crystal runs from 7.3 metres out to 1.04 km: about 870 million chambers, each sized to the wave around it (the waves breathe faster deeper in, as we’ll see), 14,000 Earths in all.
+
+**The Stasis Core: the room**
+
+Now build the chamber from the inside out, starting where the passenger goes. The Stasis Core is a plain round room, 5 metres in radius. Air, light, warmth: all ordinary. Nothing in it moves and nothing touches the passenger.
+
+Rule 6 does the rest. With energy held evenly all around it, every clock in the room, at the middle or by the wall, runs at the same rate: the inner wall’s. Force: zero. Tide: zero. No force also means no weight, so the passenger floats, as on a space station, and holds a rail to stand. Their watch, their heartbeat and their thoughts all feel normal.
+
+Why 5 metres? It’s room enough for a person to move around, and a bigger room is more forgiving: anything lopsided in the chamber pulls on the passenger less the farther away it is.
+
+**The room wall: where the waves stop**
+
+Around the room sits the room wall, from 5 metres out to 7.3. It’s a Temporal Reflector, sheets of chambers half a wavelength apart, about 50 layers deep, with two jobs:
+
+- Throw the waves back. The stored waves press on it from outside, and each layer sends most of what reaches it back out into the crystal.
+
+- Let nothing through. What leaks past one layer is caught by the next, so the wave’s swing shrinks by the same factor layer after layer: from about 10⁻⁵ at its face to under 10⁻¹⁶ at the room. That’s 25 e-folds in 2.3 metres, enough to meet the survival limit.
+
+Its face is 320,000 chambers, each 66 times smaller than a base Time Chamber: breathing radius about 2.7 cm, 3.3 billion breaths a second. Why so small and so fast? That’s the next section, and it’s the trick that makes the whole chamber possible.
+
+**Paying for the walls: let the waves speed up**
+
+Walls aren’t free. A chamber strong enough to throw back a wave must weigh at least 2GQ²/(Rc²) (the Strong-Wave Law), so the stronger the waves, the heavier the wall. At the room wall the waves are the strongest in the whole chamber. Built from ordinary 50 MHz base chambers, it would take 34,000 Earths, packed so close to the room that the wall alone would be a black hole.
+
+The way out is a gift from Rule 1. A wave falling into a well keeps its frequency as seen from far away, so seen locally it breathes faster and faster as it falls. Our waves leave the outer wall breathing 50 million times a second and reach the room wall at 3.3 billion: 66 times faster, exactly as much as the room’s clock is slower than the outer wall’s.
+
+The Strong-Wave bill shrinks as the frequency rises, so the room wall is built from base chambers scaled down 66 times. It weighs 522 Earths instead of 34,000, and it’s only 2.3 metres thick.
+
+**The stored waves: what slows the room**
+
+Between the room wall and the outer wall, held in the load-bearing Temporal Crystal, are the stored temporal waves: 3 × 10⁴⁶ joules, the mass-energy of 56,000 Earths, 70% of everything in the chamber. They dig the well (Rule 3), and they settle into Temporal Balance: densest at the room wall, thinning toward the outer wall.
+
+Watch the clock rate across the chamber as they pour in. With the waves off, the crystal’s and walls’ own weight already slows the room to 0.55 s/s. As the waves fill in, the whole curve sinks, and the room settles at 0.0086 s/s. Inside the room the curve is perfectly flat: one rate, no slope, so no force.
+
+**The outer wall**
+
+At 1.04 km sits the outer wall: 1.5 million full-size new base Time Chambers, breathing at their own 50 MHz, 3 metres apart, half a wavelength. It’s the same Temporal Reflector as the first one we built, made enormous. Any wave that tries to leave the crystal is sent back in. Out here the waves are weaker and slower, so the Strong-Wave bill is gentle per square metre, but there are a lot of square metres: 9,500 Earths.
+
+**Fill it: eight Mirror Lasers**
+
+On the outer wall, on the corners of an imaginary cube, sit eight Mirror Lasers built from the same 50 MHz chambers, all aimed at the middle and firing in step. At 4 × 10⁴⁵ watts they fill the chamber in 7.5 seconds. After that they only top up whatever leaks through the walls.
+
+The room never notices the filling. The energy arrives evenly all around it, and Rule 6 holds while energy pours in, as long as it’s even. The passenger’s clock simply slows, from 0.55 to 0.0086 seconds per second, with no force and no tide at any moment.
+
+**Holding it steady**
+
+Trapped waves on their own can balance themselves only up to a focus of about 22, like a ball in a bowl: nudge it and it settles back. Ours is far past that, and with a load-bearing crystal in the mix, nobody has solved whether it would settle by itself. So I don’t count on it.
+
+Instead, the crystal’s machinery has a second job: steering. It notices any drift and corrects it before the drift can grow, about every 3.5 millionths of a second, the time light takes to cross from the outer wall to the middle. That’s the holding mechanism’s job, and I’m assuming it can do it.
+
+**The Time Stasis Chamber**
+
+Here it is, every part in place, from the inside out:
+
+- The Stasis Core: a calm room 5 metres in radius. No force, no tide, no waves.
+
+- The room wall: 5 to 7.3 metres. 320,000 tiny chambers at 3.3 GHz face the waves, and the layers behind them stop the last ripples. 522 Earths.
+
+- The load-bearing Temporal Crystal: 7.3 metres to 1.04 km. About 870 million chambers, each sized to its wave, carrying load at 90% of relativity’s limit. 14,000 Earths.
+
+- The stored temporal waves: 3 × 10⁴⁶ joules, 56,000 Earths of energy, 70% of the whole chamber.
+
+- The outer wall: 1.5 million base Time Chambers at 50 MHz. 9,500 Earths.
+
+- Eight Mirror Lasers on the outer wall, and the holding machinery steering every 3.5 µs.
+
+All of it is 0.24 Suns (80,000 Earths) in a ball 2.1 km across. Its compactness never rises above 0.74, so no part of it comes near a black hole. The whole chamber holds perfectly still; only the waves move. Every clock rate here comes from an exact relativity solve, and every solver was checked against textbook results first.
+
+**Time stasis**
+
+The lasers fill the chamber in 7.5 seconds. Then, while the faraway clock counts one hour, our passenger gets 31 seconds: 0.0086 seconds per Earth second. They never moved and nothing touched them. No rings, no rocket, no light-speed anything. Just a person standing in a quiet room in the middle of a very, very expensive building.
+
+Stand inside for a day and you step out 116 days later. Stand for a year and 116 years have passed outside. Want more? A chamber built the same way for 0.001 s/s (3.6 seconds per hour) is 2.4 Suns and 23 km across, with its room wall tuned to 31 GHz.
+
+**The size of it, and the power bill**
+
+- The chamber: a ball 2.1 km across weighing 0.24 Suns (80,000 Earths). About 870 million crystal chambers, 320,000 tiny room-wall chambers, 1.5 million outer-wall chambers, and eight Mirror Lasers.
+
+- The fill: 4 × 10⁴⁵ watts, about 1% of all the starlight in the observable universe, for 7.5 seconds. After that the lasers only top up whatever leaks through the walls.
+
+- The precision: everything round to a few parts in a thousand trillion, with corrections every 3.5 millionths of a second.
+
+In exchange, someone standing in a room gets 31 seconds while you get an hour. In one of your days, they live 12 minutes.
+
+**What’s real and what’s made up**
+
+Real physics: clocks really slow down in temporal wells and at high speed. Energy really does deepen the well. Timing a crowd of sources really does aim a wave, and regularly spaced scatterers really do build up waves at a resonance. A held, steady field really carries no pull and can’t form a horizon; moving waves really do collapse past a threshold. Anything that swings your clock really does shake you. A hollow surrounded evenly by energy really is calm inside with a slow clock. Radiation held in balance really obeys the fourth-power rule, the Three-Sevenths Ceiling is a real exact result, and nothing may push harder than its own energy density. The Strong-Wave Law is what “no negative energy” costs.
+
+Assumed: that time can carry its own traveling ripple (no one has seen one); temporal charge, 1,700 to 1,000,000 times what Cassini allows ordinary matter; springs that lose less than one part in 30 million per breath; matter dense enough for chambers weighing hundreds of millions of times more than they look; machinery that keeps everything round to a few parts in a thousand trillion, holds the crystal at 90% of relativity’s limit, and steers at light speed; and about 1% of all the starlight in the observable universe, for 7.5 seconds.
+
+Not needed: negative energy, or breaking relativity. I checked. The books balance.
+
+So: one magnet, a planet-sized detour, a Time Chamber taught to breathe, a crystal made of time machines, and a calm little room in the middle of 80,000 Earths of held time. Thirty-one seconds per hour, standing perfectly still, with nothing touching you. Small time machine experiment, as promised.
