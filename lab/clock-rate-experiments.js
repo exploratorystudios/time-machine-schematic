@@ -22,9 +22,9 @@ const crystalLevel=13, stasisLevel=14, chargeLevel=15;
 const CHARGE_COMPONENTS=['chamber','hyper','emitter','laser'];
 const CHARGE_NOTES={
   chamber:'The new base Time Chamber: the research Time Chamber rebuilt for temporal waves. Same Core Magnet, three Orbit Magnets and three sphere pairs, but the spheres carry temporal charge and all three pairs breathe in sync. The research chamber’s pairs breathe a third of a cycle apart, so their breathing cancels and it sends out no wave; in sync, it sends out a round breathing wave (the rings leaving it). The Core Magnet now resists any change in total volume (the coils), which puts 99% of the re-thrown wave into the round mode, and the Orbit Magnets levitate and spring the spheres. Breathing ±0.25 m at 1.75 m (98% of the strongest wave amplitude, 96% in power), 50 MHz, peaking at 0.26c. Shown at research size and the research weight of 5,050 t; in the stasis structures each chamber is sized to its gap (stroke up to 0.5 m) and weighs 0.04–11 Earths. Temporal charge is an assumption: it needs 1,700–1,000,000× the coupling Cassini allows ordinary matter.',
-  hyper:'Twelve of the new base Time Chambers on the corners of an icosahedron, 4.83 m from the centre, each breathing in sync inside itself. The icosahedron spreads twelve points as evenly as a ball allows, in six opposite pairs, so you can choose which chambers move together. Same scene and controls as Level 12’s chamber icosahedron. Its drive and clock numbers are still the old research array’s pre-computed data (0.32 Hz), not yet recomputed for the new chambers.',
-  emitter:'A Hyper Time Cube with all twelve chambers moving in and out together: one Temporal Emitter. In the wave model it is a single point breathing 50 million times a second; every breath sends a round temporal wave out at the speed of light. Same beam scene and controls as Level 12, with one emitter. Its strength is assumed, not yet derived from the new chamber.',
-  laser:'Temporal Laser: 24 emitters on a 3 m ring and 24 on a 6 m ring, aimed at a target 24 m ahead. The outer ring fires 1.84 ns early so both rings’ waves arrive together: aiming done purely with timing. Same beam scene and controls as Level 12. The full chamber (part 7) uses eight Mirror Lasers, the same rings laid out on each beam line’s three mirror planes. Emitter strength is assumed, not yet derived from the new chamber.',
+  hyper:'The Hyper Time Cube at rest, with twelve Time Chambers at a 7 m radius. The emitter’s drive makes the chambers slide in step. Level 12 has a separate frequency study for a different set of driven corner phases.',
+  emitter:'The Temporal Emitter drives all twelve chamber centers inward and outward in step, with a separate sphere motion inside each chamber. This scene follows the outgoing wave using a single point source at 50 MHz. The 4.47× RMS amplitude comes from the separate fixed-center calculation.',
+  laser:'Temporal Laser at real size: 48 Temporal Emitters (18.6 m across each) packed edge to edge on a hemispherical dish, 48.1 m from the focus. Every emitter is the same distance from the focus, so they all fire together and their waves arrive in step: 0.86× the focus of the old compact model (48 points on 3 m and 6 m rings, which can’t fit real emitters); 66 emitters on a wider dish match it fully. Two flat rings of real emitters would manage only 0.50×. Same beam scene and controls as Level 12 (studies/laser-real-size.cjs). Emitter strength rests on the assumed temporal charge.',
 };
 function applyChargeGeometry(){
   const value=element('charge-geometry').value, calm=value.startsWith('calm-'), unit=CHARGE_COMPONENTS.includes(value)||calm, d=stasisWave.designs[value];
@@ -34,7 +34,7 @@ function applyChargeGeometry(){
   // The parts reuse the lab's own scenes: Level 1's chamber (in sync), Level 12's icosahedron and its beam.
   if(value==='hyper')element('beam-mode').value='near';
   if(value==='emitter'){element('beam-mode').value='pulse';element('pulse-geometry').value='single';element('pulse-timing').value='flat';}
-  if(value==='laser'){element('beam-mode').value='pulse';element('pulse-geometry').value='rings';element('pulse-timing').value='focus';element('pulse-frequency').value='50000000';}
+  if(value==='laser'){element('beam-mode').value='pulse';element('pulse-geometry').value='dish';element('pulse-timing').value='focus';element('pulse-frequency').value='50000000';}
   element('beam-mode-control').hidden=true;
   // The parts have no laser power to set; only the wave-solved structures use the operating point.
   element('crystal-controls').dataset.chargeHidden=unit?'1':'';
@@ -125,9 +125,9 @@ function stasisCandidates(base){
       ['Twelve beams, steady phasing',stasisPresets.B],
       ['Face-centred cubic, dark core',stasisPresets.C],
       ['Six-axis geometry',stasisPresets.L],
-      ['Mirror lasers, plain crystal A',stasisPresets.M],
+      ['Compact symmetric sources, plain Crystal A',stasisPresets.M],
       ['Matched shell, 712 cubes',stasisPresets.S],
-      ['Temporal reflectors, mirror lasers',stasisPresets.R]
+      ['Temporal reflectors, compact symmetric sources',stasisPresets.R]
     ].map(([label,preset])=>[label,stasisPresetConfig(base,preset)]),
     ['Current design',base]
   ];
@@ -203,7 +203,7 @@ function beamSceneSelection() {
   if(element('beam-mode').value==='near'){
     const selection=beamSelection();
     const {bench,control,channel,selected}=selection;
-    if(chargePart)return {...selection,pattern:'sync',key:[bench,control,channel,selected.frequencyHz,'sync'].join('/')};
+    if(chargePart)return {...selection,stationary:true,pattern:'fixed',radiusM:7,key:['charge-hyper-rest',bench].join('/')};
     return {...selection,key:[bench,control,channel,selected.frequencyHz].join('/')};
   }
   const pulse={

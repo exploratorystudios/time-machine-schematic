@@ -55,7 +55,7 @@
 <header class="masthead">
   <p class="kicker">Technical paper · companion to “A small time machine experiment”</p>
   <h1>Temporal Mechanics: the physics and mathematics of a Time Stasis Chamber</h1>
-  <p>The equations, derivations, solvers and checks behind the explainer, from one clock to a 0.24-solar-mass chamber whose passenger lives 31 seconds per Earth hour. Every result is labelled as exact relativity or as one of the project’s stated assumptions.</p>
+  <p>Start with two clocks. Add a source that can launch a wave, a crystal that can hold it, and a room that can stay empty. These are the equations behind the 30.9-second result, including where the machine still asks for hypothetical physics.</p>
   <div class="actions">
     <a href="index.html">← Back to the explainer</a>
     <a href="time_machine.html">Open the Time Machine Toolkit</a>
@@ -74,11 +74,11 @@
     <li><a href="#s5">5 · The base Time Chamber</a></li>
     <li><a href="#s6">6 · Emitters and lasers</a></li>
     <li><a href="#s7">7 · Crystals and reflectors</a></li>
-    <li><a href="#s8">8 · Keeping the passenger alive</a></li>
+    <li><a href="#s8">8 · The passenger’s clock and tides</a></li>
     <li><a href="#s9">9 · Self-gravitating trapped waves</a></li>
     <li><a href="#s10">10 · The Time Stasis Chamber</a></li>
-    <li><a href="#s11">11 · Exact versus assumed</a></li>
-    <li><a href="#s12">12 · Open problems</a></li>
+    <li><a href="#s11">11 · Where the models meet</a></li>
+    <li><a href="#s12">12 · Could matter acquire Temporal Charge?</a></li>
     <li><a href="#refs">References</a></li>
   </ol>
 </nav>
@@ -87,33 +87,30 @@
 
 <section class="abstract" id="abstract">
   <h2>Abstract</h2>
-  <p>We define <em>temporal mechanics</em> as the study of clock rates, rather than forces or distances, in relativistic gravity, extended by one hypothesis: a scalar “breathing” degree of freedom of time that ordinary matter barely couples to but a new form of matter (<em>temporal charge</em>) couples to strongly. From six rules, five of them consequences of general relativity, we design a Time Stasis Chamber that slows a stationary, unaccelerated passenger’s clock to 0.0086 s per distant second. The design is a calm 5 m room (flat spacetime by Birkhoff’s theorem) surrounded by a reflecting wall, a load-bearing lattice of breathing chambers, 3.0 × 10⁴⁶ J of trapped temporal waves in Tolman equilibrium, and an outer reflecting wall at 1.04 km. The total is 0.241 M<sub>☉</sub>, with maximum compactness 2Gm/(rc²) = 0.74 and no horizon. No negative energy is used. We give the governing equations (proper time, the static lapse identity, scalar–tensor wave energy, Foldy–Lax multiple scattering, anisotropic Tolman–Oppenheimer–Volkoff structure with Israel walls) and every assumption, and we list what remains open.</p>
+  <p>This design aims to slow a stationary clock inside a vacuum cavity by storing radiation around it. It uses three models. Flat-space wave equations give the beam and scattering patterns for a hypothetical scalar mode. Local estimates set dimensions for the emitters and reflectors. A static spherical general-relativity solve gives the room rate for prescribed matter, stresses and radiation. For a 5 m room radius, it gives <strong>30.9 seconds per distant hour</strong>, with maximum compactness 0.740. Finding a source with the required coupling, loading the energy and controlling disturbances remain separate physical tests.</p>
+
 </section>
 
 <h2 id="s1">1 · Scope and ground rules</h2>
-<p>The goal is a <strong>Time Stasis Chamber</strong>: a room that carries a person forward in time while they stand still, and returns them alive. The project fixes these ground rules:</p>
-<ol>
-  <li><strong>No negative energy</strong> anywhere, and nothing that violates relativity. Every stress tensor obeys the dominant energy condition |<i>p<sub>i</sub></i>| ≤ <i>ε</i>.</li>
-  <li><strong>Holding mechanisms are assumed.</strong> Any part may be held, driven and steered by machinery, subject only to relativity’s limits (energy conditions, causality, no horizons).</li>
-  <li><strong>The passenger must survive.</strong> They are never placed inside focused energy or waves, and the shaking and tides they feel must be bounded.</li>
-  <li><strong>Temporal waves are not gravitational waves.</strong> A temporal wave is a swing of the clock rate itself (§2.3), not a strain of distances.</li>
-</ol>
-<p>The paper follows the build order of the explainer: clocks and rules (§2–3), the one assumption (§4), the parts (§5–7), the passenger (§8), the exact strong-field structure (§9) and the finished chamber (§10).</p>
+<p>The clock stays at rest. The design uses positive energy, causal drives, and material stresses bounded in magnitude by local energy density. I allow machinery to support and move the parts. Its energy and stress still belong in the model. The final configuration must have an untrapped room, and a passenger would need both a quiet cavity and a survivable route in and out.</p>
 
 <h2 id="s2">2 · Clocks and the temporal field</h2>
 <h3>2.1 Proper time and clock rate</h3>
-<p>All results compare a test clock with a distant reference clock at rest at infinity, whose time is the coordinate time <i>t</i>. The <strong>clock rate</strong> is</p>
+<p>In the static chamber, <i>t</i> is normalized to the proper time of a clock at rest at infinity. Once a clock path and a comparison time have been specified, the <strong>clock rate</strong> is</p>
 <div class="eq"><span class="m"><i>q</i> = <span class="fr"><span><i>dτ</i></span><span><i>dt</i></span></span> = <span class="fr"><span>1</span><span><i>c</i></span></span> √( −<i>g<sub>μν</sub></i> <span class="fr"><span><i>dx<sup>μ</sup></i></span><span><i>dt</i></span></span> <span class="fr"><span><i>dx<sup>ν</sup></i></span><span><i>dt</i></span></span> )</span><span class="n">(1)</span></div>
 <p>and the <strong>temporal drag</strong> is <i>D</i> = 1 − <i>q</i>, the fraction of each distant second the clock fails to record. For a static spacetime, <span class="math"><i>ds</i>² = −<i>α</i>²<i>c</i>²<i>dt</i>² + <i>γ<sub>ij</sub>dx<sup>i</sup>dx<sup>j</sup></i></span>, a clock held still runs at the lapse, <i>q</i> = <i>α</i>(<b>x</b>). A clock moving at local speed <i>v</i> runs at <span class="math"><i>q</i> = <i>α</i>√(1 − <i>v</i>²/<i>c</i>²)</span>.</p>
 
 <h3>2.2 The two dials</h3>
 <p>In a weak static field with Newtonian potential depth <i>U</i> = −Φ ≥ 0 and low speed,</p>
 <div class="eq"><span class="m"><i>D</i> ≈ <span class="fr"><span><i>U</i></span><span><i>c</i>²</span></span> + <span class="fr"><span><i>v</i>²</span><span>2<i>c</i>²</span></span></span><span class="n">(2)</span></div>
-<p>Depth and speed are the only two dials. A stasis passenger is at rest, so only depth is available. Rhythm and timing matter only through how they change the distribution of energy (which sets <i>U</i>) or the clock’s motion.</p>
+<p>Equation (2) describes weak fields and slow clocks. The stasis clock is at rest, so the static lapse is the quantity to compute in strong gravity. Moving sources can also change signal travel times. A general time-dependent comparison needs specified worldlines and a timing protocol.</p>
 
 <h3>2.3 Temporal field, wells and waves</h3>
-<p>The <strong>temporal field</strong> is the map <i>D</i>(<b>x</b>) of drag for clocks held at each point. A <strong>temporal well</strong> is a region of high <i>D</i>. A <strong>temporal wave</strong> is the time-varying part at a fixed place, <span class="math"><i>δD</i> = <i>D</i> − <i>D̄</i></span>.</p>
-<p>A gravitational wave is different. In its transverse-traceless gauge <i>h</i><sub>00</sub> = 0: it strains distances between free markers and leaves the rates of clocks on those markers unchanged. In general relativity a temporal wave is <em>bound</em>: it follows its sources and cannot travel freely (§3.4).</p>
+<p>The <strong>temporal field</strong> is the map of drag for a specified family of clock paths. A <strong>temporal well</strong> is a region of high <i>D</i>. A <strong>temporal wave</strong> in a readout is the change <i>δD</i> = <i>D</i> − <i>D̄</i> at one probe. That trace can come from nearby moving machinery, from a wave crossing a timing link, or from both.</p>
+<p>To see which patterns can appear locally in GR, build Fermi normal coordinates around a freely falling central clock. For nearby clocks held at small spatial offsets, write the first curvature correction using an orthonormal frame. The inverse-length-squared units of the Riemann tensor make the correction dimensionless. <a href="https://doi.org/10.1063/1.1724316">Manasse and Misner, Fermi normal coordinates</a>.</p>
+<div class="eq"><span class="m"><i>g</i><sub>00</sub> = −1 − <i>R</i><sub>0̂<i>i</i>0̂<i>j</i></sub><i>x<sup>i</sup>x<sup>j</sup></i> + O(<i>r</i>³), &nbsp; <i>D</i> ≈ −½<i>R</i><sub>0̂<i>i</i>0̂<i>j</i></sub><i>x<sup>i</sup>x<sup>j</sup></i></span></div>
+<p>Averaging over directions at radius <i>r</i> replaces <i>x<sup>i</sup>x<sup>j</sup></i> by <i>r</i>²<i>δ</i><sup><i>ij</i></sup>/3. The resulting leading angular mean is −<i>r</i>²<i>R</i><sub>0̂0̂</sub>/6. In vacuum it vanishes, while the direction-dependent terms can remain. In a material rest frame Einstein’s equation gives <i>R</i><sub>0̂0̂</sub> = 4π<i>G</i>(<i>ε</i> + Σ<i>p</i>)/<i>c</i>⁴. This is a local result for the stated clock arrangement. A wave can still affect a timing link through the path taken by the signal. <a href="https://arxiv.org/abs/2306.16213">NANOGrav timing correlations</a>.</p>
+<p>The laser calculations specify an additional scalar mode with transverse breathing polarization. Its field amplitude and a particular clock’s rate are separate quantities until a coupling, trajectory and measurement are specified. Vacuum GR’s observed tensor-wave description does not supply that extra degree of freedom. <a href="https://ligo.org/science-summaries/O1StochNonGR/">LIGO polarization analysis</a>.</p>
 
 <h3>2.4 The static lapse identity</h3>
 <p>For any static spacetime, the <i>tt</i> component of Einstein’s equations is an exact elliptic equation for the lapse:</p>
@@ -129,47 +126,47 @@
 <h2 id="s3">3 · The six rules of temporal mechanics</h2>
 
 <h3>Rule 1 · Time has two dials <span class="tag exact">exact</span></h3>
-<p>Equations (1)–(2). Clocks are slowed only by depth in a well and by speed. Rapidities of aligned motions add (<span class="math"><i>γ</i> = cosh Σ artanh <i>β<sub>i</sub></i></span>), which is why ring stacks can slow a <em>rider</em> without limit. A rider is not in stasis, so the chamber uses depth alone.</p>
+<p>Equations (1)–(2) describe clock rates for the metric and trajectories used here. In the static spherical case, the held clock’s rate is the lapse and a moving clock’s rate includes the local speed factor. For aligned local velocities the rapidities add. The chamber’s target is a held clock.</p>
 
 <h3>Rule 2 · Temporal waves mostly cancel <span class="tag exact">exact</span></h3>
 <p>Suppose a clock’s squared rate swings, <span class="math"><i>q</i>² = <i>q̄</i><sub>0</sub>²(1 + 2<i>A</i> cos <i>ωt</i>)</span>. Averaging the square root over a cycle gives</p>
 <div class="eq"><span class="m">⟨<i>q</i>⟩ / <i>q̄</i><sub>0</sub> = ⟨√(1 + 2<i>A</i> cos <i>ωt</i>)⟩ = 1 − <span class="fr"><span><i>A</i>²</span><span>4</span></span> − <span class="fr"><span>15<i>A</i>⁴</span><span>64</span></span> − …</span><span class="n">(5)</span></div>
-<p>The first-order swing averages to zero. Only the second-order <strong>rectification</strong> survives. Even <i>A</i> = ½, which in linear terms is half speed to one-and-a-half speed (exactly, <i>q</i>² swings between 0 and 2), loses only 1 − 2√2/π ≈ 10%. <i>N</i> in-phase swings add before squaring, so their rectified drag grows as <i>N</i>²; opposite phases cancel.</p>
-<p>A free temporal wave also cannot swing far. Using the energy density (7) below, the energy in a sphere of diameter one wavelength exceeds the hoop limit 2<i>GE</i>/<i>c</i>⁴ ≥ <i>λ</i>/2 once</p>
+<p>The first-order term averages to zero in this particular response model. Equation (5) gives the leading correction. At <i>A</i> = ½ the exact toy average gives a slowdown of 1 − 2√2/π ≈ 10%. For small coherent drives, amplitudes add before the quadratic correction is evaluated.</p>
+<p>An order-of-magnitude compactness estimate compares the energy from (7) inside a sphere of diameter one wavelength with the mass-energy associated with that radius’s Schwarzschild value. With that choice of profile and length scale the estimate gives</p>
 <div class="eq"><span class="m"><i>A</i>² ≳ <span class="fr"><span>3</span><span>π²(2<i>ω</i><sub>BD</sub> + 3)</span></span> &nbsp;⇒&nbsp; <i>A</i><sub>max</sub> ≈ 2 × 10⁻³ &nbsp;(<i>ω</i><sub>BD</sub> = 4 × 10⁴)</span><span class="n">(6)</span></div>
-<p>At that limit the rectified drag is <i>A</i>²/4 ≈ 10⁻⁶, about 3.6 ms per hour. <strong>Temporal waves slow clocks through the energy they carry, not through their swing.</strong></p>
+<p>In the square-root toy model that amplitude yields approximately 3.6 ms of rectification per hour. This is a scale estimate. A collapse threshold depends on the wave’s spacetime evolution, initial data and geometry.</p>
 
 <h3>Rule 3 · Energy digs the well <span class="tag exact">exact</span></h3>
 <p>Equations (3)–(4): every form of energy and stress sources the lapse, including light, motion, magnetic fields and temporal waves. Turning power into slow time involves two exchange rates:</p>
 <ul>
   <li><strong>Stored energy per watt.</strong> This is set by design, through storage time and placement (§7).</li>
-  <li><strong>Drag per joule.</strong> This is fixed by <i>G</i>. At a perfect focus the drag is of order 1.5 <i>P</i>/(<i>c</i>⁵/<i>G</i>), whatever the frequency or wave type, with <i>c</i>⁵/<i>G</i> = 3.6 × 10⁵² W.</li>
+  <li><strong>Drag from the stored energy.</strong> In the weak-field estimate (4), the clock’s distance to the energy and the distribution of stress both matter. A patch of radius <i>R</i> with residence time of order <i>R</i>/<i>c</i> has <i>E</i> of order <i>PR</i>/<i>c</i>. Its lag has a scale of order <i>GP</i>/<i>c</i>⁵, with geometry-dependent factors. Confinement changes the residence time.</li>
 </ul>
 
-<h3>Rule 4 · Time is stiff <span class="tag assumed">hypothesis + measured bound</span></h3>
-<p>Pure general relativity has no free temporal waves. We assume the scalar breathing mode of a scalar–tensor theory of the Brans–Dicke type, with coupling constant <i>ω</i><sub>BD</sub>. A plane breathing wave of clock-rate amplitude <i>A</i> and angular frequency <i>w</i> carries positive energy density</p>
+<h3>Rule 4 · The proposed extra wave <span class="tag assumed">conditional</span></h3>
+<p>For an illustrative massless Brans–Dicke normalization, let <i>A</i> denote the normalized breathing-wave amplitude and <i>w</i> its angular frequency. Its time-averaged energy density can then be compared with the tensor-wave expression</p>
 <div class="eq"><span class="m"><i>u</i><sub>T</sub> = <span class="fr"><span>(2<i>ω</i><sub>BD</sub> + 3) <i>c</i>² <i>w</i>² <i>A</i>²</span><span>8π<i>G</i></span></span> &nbsp;&nbsp;versus&nbsp;&nbsp; <i>u</i><sub>GW</sub> = <span class="fr"><span><i>c</i>² <i>w</i>² <i>h</i>²</span><span>32π<i>G</i></span></span></span><span class="n">(7)</span></div>
-<p>The Cassini time-delay measurement requires <i>ω</i><sub>BD</sub> &gt; 4 × 10⁴. A temporal wave therefore carries 4(2<i>ω</i><sub>BD</sub> + 3) ≈ 320,000 times the energy of a gravitational wave of equal amplitude: at equal power its swing is √320,012 ≈ 566 times smaller. This stiffness gives the bound (6).</p>
+<p>Cassini’s time-delay measurements constrain the ordinary-matter coupling in the massless Brans–Dicke model. Taking ω<sub>BD</sub> = 40,000 in the conventions of (7) gives an energy-density ratio of about 320,000 for the two amplitudes used there. This convention-dependent benchmark depends on the weak-field theory. The apparatus assigns a separate matter coupling in §4.</p>
 
-<h3>Rule 5 · Held temporal fields don’t pull; moving ones do <span class="tag exact">exact (given the scalar)</span></h3>
+<h3>Rule 5 · Static and moving sources in the lapse equation <span class="tag exact">exact (given the scalar)</span></h3>
 <p>For a scalar field with stress tensor <span class="math"><i>T<sub>μν</sub></i> ∝ ∂<sub><i>μ</i></sub><i>φ</i>∂<sub><i>ν</i></sub><i>φ</i> − ½<i>g<sub>μν</sub></i>(∂<i>φ</i>)²</span>:</p>
 <ul>
-  <li><strong>Static, radial gradient</strong> <i>E</i> = |∇<i>φ</i>|²: <i>ε</i> = ½<i>E</i>, <i>p<sub>r</sub></i> = +½<i>E</i>, <i>p<sub>t</sub></i> = −½<i>E</i>, so <i>ε</i> + <i>p<sub>r</sub></i> + 2<i>p<sub>t</sub></i> = 0. A held field has real energy but no active mass. The static spherically symmetric solutions (Fisher; Janis–Newman–Winicour) never have an event horizon.</li>
+  <li><strong>Static, radial gradient</strong> <i>E</i> = |∇<i>φ</i>|²: <i>ε</i> = ½<i>E</i>, <i>p<sub>r</sub></i> = +½<i>E</i>, <i>p<sub>t</sub></i> = −½<i>E</i>, so <i>ε</i> + <i>p<sub>r</sub></i> + 2<i>p<sub>t</sub></i> = 0. This particular kinetic term makes zero local contribution to the static lapse source. Stress, curvature and the source that supports the field still enter the full solution. The Fisher and Janis–Newman–Winicour exterior has a naked singularity for nonzero scalar charge. It does not establish regularity or immunity to collapse for a charged device.</li>
   <li><strong>Homogeneous oscillation</strong>: <i>ε</i> = <i>p</i> = ½<i>φ̇</i>², so <i>ε</i> + 3<i>p</i> = 4<i>ε</i>. <strong>Null wave</strong>: <i>ε</i> + Σ<i>p</i> = 2<i>ε</i>. Moving fields pull with two to four times their energy.</li>
 </ul>
-<p>Enough moving field in one place collapses. Scalar collapse has a sharp threshold (Choptuik’s critical behaviour): below it the field disperses, above it a black hole forms. This is the danger §9 controls.</p>
+<p>Numerical families of massless scalar collapse show a threshold between dispersal and black-hole formation. These results motivate checking the configuration and its evolution separately.</p>
 
 <h3>Rule 6 · The middle is calm <span class="tag exact">exact</span></h3>
-<p>By Birkhoff’s theorem (the Jebsen–Birkhoff theorem), the vacuum inside any spherically symmetric distribution of energy is flat, whether that distribution is static or changing in time. With the lapse constant inside,</p>
+<p>Birkhoff’s theorem implies a Schwarzschild vacuum interior region under spherical symmetry. For an empty cavity containing a regular center, the Schwarzschild mass parameter is zero and the interior geometry is flat. A time-dependent normalization of the interior clock relative to the exterior is possible while the cavity remains vacuum and the motion is spherical.</p>
 <div class="eq"><span class="m"><i>ds</i>² = −<i>α</i><sub>room</sub>² <i>c</i>²<i>dt</i>² + <i>dx</i>² + <i>dy</i>² + <i>dz</i>²,&nbsp;&nbsp; ∇<i>α</i> = 0,&nbsp;&nbsp; <i>R</i><sup><i>μ</i></sup><sub><i>νρσ</i></sub> = 0</span><span class="n">(8)</span></div>
-<p>Every clock in the hollow runs at the inner wall’s rate <i>α</i><sub>room</sub>, with zero force and zero tide. Departures from spherical symmetry produce a tide of order</p>
+<p>Every stationary clock in the ideal vacuum hollow shares the rate <i>α</i><sub>room</sub>. The cavity has zero gravitational acceleration and tidal curvature in the spherical static model. Departures from spherical symmetry produce a tide of order</p>
 <div class="eq"><span class="m">𝒯 ≈ 0.6 · <i>ϵ</i> · Σ <span class="fr"><span><i>G δm</i></span><span><i>r</i>³</span></span></span><span class="n">(9)</span></div>
 <p>where <i>ϵ</i> is the fractional lopsidedness of mass <i>δm</i> at radius <i>r</i>. For the final chamber this requires roundness to a few parts in 10¹⁵ (§10), which the holding mechanism must provide.</p>
 
 <h2 id="s4">4 · Temporal charge and the Strong-Wave Law</h2>
-<h3>4.1 The one physical assumption <span class="tag assumed">assumed</span></h3>
+<h3>4.1 What Temporal Charge does <span class="tag assumed">assumed</span></h3>
 <p>Matter may carry a <strong>temporal charge</strong> <i>Q</i> (in kilogram-equivalents) that couples to the scalar <i>ψ</i> through <span class="math"><i>L</i><sub>int</sub> = −<i>Q c</i>² <i>ψ</i></span>. A static charge produces <span class="math"><i>ψ</i> = −4<i>GQ</i>/(<i>c</i>²<i>r</i>)</span>, and two charges feel a force 4<i>G Q</i><sub>1</sub><i>Q</i><sub>2</sub>/<i>r</i>², which is attractive between like charges, as for any scalar.</p>
-<p>For ordinary matter the scalar-to-gravity force ratio is 4(<i>Q</i>/<i>m</i>)² ≤ 1.25 × 10⁻⁵ (Cassini), so <i>Q</i>/<i>m</i> ≤ 1.8 × 10⁻³. The chamber needs <i>Q</i>/<i>m</i> ≈ 3 for its inner units and up to ≈ 2,000 for reflectors: 1,700 to 1,000,000 times the bound. <strong>Temporal charge is a new kind of matter.</strong> It is the project’s largest assumption, and without it the crystals, reflectors and emitters below do nothing. Ordinary matter scatters temporal waves only through its weight, at strength ≈ 5 × 10⁻²⁰ of what is used here.</p>
+<p>In the weak-field normalization used here, the Cassini bound for ordinary matter corresponds to a scalar-to-gravity force ratio of order 10⁻⁵, or <i>Q</i>/<i>m</i> of order 10⁻³. The scattering design calls for ratios of roughly 3 to 2,000. These are requirements inferred from the model, with no known material that supplies them. An alternative theory could change how charge develops at high density. That possibility has its own tests in §12. <a href="https://www.nature.com/articles/nature01997">Cassini time-delay result</a>.</p>
 
 <h3>4.2 The Strong-Wave Law <span class="tag exact">exact, given 4.1</span></h3>
 <p>The static field of a charge <i>Q</i> confined within radius <i>R</i><sub>min</sub> stores energy 2<i>GQ</i>²/<i>R</i><sub>min</sub>. No negative energy is allowed, so the unit’s total mass-energy must at least pay for it:</p>
@@ -180,14 +177,15 @@
 <p>This scaling is why the finished chamber’s room wall is built for 3.28 GHz rather than 50 MHz (§10.3).</p>
 
 <h3>4.3 Energy accounting</h3>
-<p>The bound part of a temporal wave carries negative field energy (about −360 J for a research-size chamber). This is ordinary gravitational binding energy: it has no local density and cannot be collected, and the total mass is positive by the Schoen–Yau and Witten theorems. Free breathing waves carry positive energy for <i>ω</i><sub>BD</sub> &gt; −3/2. The only true negative energies present are quantum (moving-mirror radiation ≲ 10⁻⁴⁵ W, Casimir ≈ 10⁻²⁸ J/m³ at metre gaps), and they are irrelevant at 10³⁰–10⁴⁷ times below every other term.</p>
+<p>The wave energy used in the storage calculation is positive. Gravitational binding changes the total mass compared with the sum of isolated parts. It gives the drive no separate energy reservoir. Equation (10) prices the energy of the specified scalar exterior. A physical chamber must additionally pay for its springs, internal motion and losses.</p>
 
 <h2 id="s5">5 · The base Time Chamber</h2>
 <h3>5.1 Parts</h3>
 <p>The base Time Chamber has a central <strong>Core Magnet</strong>, three <strong>Orbit Magnets</strong> on tilted orbits, and six <strong>Mass Spheres</strong> in three opposite pairs. At research scale it is 4.61 m across and has a mass of 5,050 t. Each pair breathes radially, ±0.25 m about 1.75 m.</p>
 
-<h3>5.2 Why the research chamber was silent</h3>
-<p>In the original design the three pairs breathe a third of a cycle apart. The total “size” of the chamber is then constant, and because charge is conserved the breathing (monopole) wave comes only from changes in size. The original chamber emits essentially no free wave. The new base chamber breathes all three pairs <strong>in sync</strong>.</p>
+<h3>5.2 Timing the three pairs</h3>
+<p>For three equal pairs, the first harmonic of the radius change sums to zero at phase offsets 0, 2π/3 and 4π/3. Driving them together adds the three amplitudes in that symmetry channel. Higher harmonics and direction-dependent effects can survive the staggered motion. A 0.25 m stroke at 50 MHz gives <i>v</i><sub>max</sub> = 0.262<i>c</i>. The prescribed masses exchange about 1.6 × 10²² J with their springs per half-cycle. This is mechanical energy exchanged in the model, not energy radiated per stroke.</p>
+<p>A separate weak near-field estimate uses the cross term in the magnetic energy density, <i>B</i><sub>1</sub> · <i>B</i><sub>2</sub>/μ<sub>0</sub>. It changes sign with field alignment. Weighting it by distance in (4) estimates one contribution to a clock trace; a time-dependent Einstein–Maxwell calculation needs the conserved stress-energy of the fields, machinery and material together.</p>
 
 <h3>5.3 Monopole radiation of a breathing charged sphere <span class="tag exact">exact</span></h3>
 <p>A spherical charge distribution of radius <i>R</i>(<i>t</i>) = <i>R</i> + <i>x</i> cos <i>ωt</i> radiates an outgoing s-wave whose amplitude is proportional to <i>Q j</i><sub>0</sub>(<i>kR</i>(<i>t</i>)). To first order in the stroke <i>x</i>,</p>
@@ -205,42 +203,44 @@
   <tr><td>cube, 8</td><td>core-coupled</td><td class="r">99.5%</td></tr>
   <tr><td>icosahedron, 12</td><td>core-coupled</td><td class="r">100%</td></tr>
 </table></div>
-<p>The Core Magnet resists any change of total volume, which lifts the breathing mode above the others. The Orbit Magnets levitate and spring the spheres.</p>
+<p>In the spring model, an extra restoring term couples to the sum of the radial displacements and separates the breathing mode. The proposed Core and Orbit Magnets would have to implement this force law at the specified stroke and speed.</p>
 
 <h3>5.5 Coupling and loss <span class="tag assumed">loss assumed achievable</span></h3>
 <p>The fraction of a unit’s ringing energy radiated per radian is</p>
 <div class="eq"><span class="m"><i>g</i> = <span class="fr"><span>Γ<sub>rad</sub></span><span><i>ω</i></span></span> = 4 <span class="fr"><span><i>GQ</i></span><span><i>c</i>²</span></span> <span class="fr"><span><i>Q</i></span><span><i>M</i></span></span> <i>k</i> <i>j</i><sub>1</sub>(<i>kR</i>)² &nbsp;→&nbsp; <i>kR</i> <i>j</i><sub>1</sub>² ≈ 0.34 at the edge of (10)</span><span class="n">(14)</span></div>
-<p>In the full structure each watt passes through the units about 2 × 10⁶ times, so the internal loss per pass must satisfy <i>Q</i><sub>loss</sub> · <i>g</i> ≳ 10⁷, i.e. <i>Q</i><sub>loss</sub> ≳ 3 × 10⁷. Magnetic levitation reaches about 10⁸.</p>
+<p>In the full structure each watt passes through the units about 2 × 10⁶ times, so the internal loss per pass must satisfy <i>Q</i><sub>loss</sub> · <i>g</i> ≳ 10⁷, i.e. <i>Q</i><sub>loss</sub> ≳ 3 × 10⁷. That is a quality-factor requirement for these particular masses and frequencies. The assumed suspension has no verified loss budget at this operating point.</p>
 
 <h3>5.6 Pure-tone strokes</h3>
 <p>A sinusoidal stroke of finite size also radiates at 2<i>ω</i>, 3<i>ω</i>, …, and that power escapes the structure. At a 0.5 m stroke the overtone loss is 35% of the scattered power per pass, against an allowance of ~10⁻⁷. The holding mechanism therefore shapes <i>R</i>(<i>θ</i>) with about 20 overtone terms, solved by Newton’s method so that <i>C</i><sub>2</sub>…<i>C</i><sub>20</sub> vanish. This works (loss &lt; 10⁻⁸) up to peak speeds of about 0.4–0.5<i>c</i>.</p>
 
 <h3>5.7 Scale invariance</h3>
-<p>Every relation above depends on <i>kR</i> and <i>kx</i>. Shrinking a chamber by a factor <i>s</i> raises its frequency by <i>s</i>. Every chamber in the final machine is this design, scaled to the local frequency of its waves.</p>
+<p>Every relation above depends on <i>kR</i> and <i>kx</i>. Scaling lengths and stroke by <i>s</i> while scaling the frequency by 1/<i>s</i> preserves those dimensionless quantities. Local wavelength also sets the space available at a lattice site, so the packing sets a separate size and stroke limit.</p>
 
 <h2 id="s6">6 · From emitters to lasers</h2>
 <h3>6.1 Hyper Time Cube and Temporal Emitter</h3>
-<p>Twelve base chambers on the vertices of an icosahedron form a <strong>Hyper Time Cube</strong>: the most even spread of twelve points over a sphere, in six antipodal pairs. When all twelve breathe in phase the cube is a <strong>Temporal Emitter</strong>. In the solvers it is modelled as a point monopole of polarisability <i>α</i> (§7.1), whose strength is paid for through (10).</p>
+<p>Place twelve Time Chambers at the vertices of a regular icosahedron. At circumradius <i>R</i> = 7.00 m their nearest-neighbor distance is 4<i>R</i>/√(10 + 2√5) = 7.36 m. The Hyper Time Cube at rest has a conservative span of about 18.6 m, allowing 4.61 m for each chamber’s envelope. Driving it as a <strong>Temporal Emitter</strong> shifts each chamber center along its vertex direction, <i>x</i><sub><i>a</i></sub>(<i>t</i>) = [<i>R</i> + <i>δR</i>(<i>t</i>)] <b>n</b><sub><i>a</i></sub>, in the cube frame. The same <i>δR</i>(<i>t</i>) applies to all twelve corners. The six spheres inside each chamber have a separate radial motion (§5).</p>
+<div class="eq"><span class="m"><i>F</i>(<b>n</b>) = Σ<sub><i>a</i></sub> exp(−<i>ik</i><b>n</b> · <b>x</b><sub><i>a</i></sub>), &nbsp; <i>A</i><sub>rms</sub> = √⟨|<i>F</i>|²⟩<sub><b>n</b></sub></span></div>
+<p>The 50 MHz angular scan gives <i>A</i><sub>rms</sub> ≈ 4.47 in units of one prescribed chamber at 7 m, versus 2.66 at 4.83 m. Those are fixed-center array factors for equal isotropic sources. The separate radial-drive clock sweep uses prescribed moving centers. It does not solve the radiation from both motions together. The dish calculation represents each full emitter by one stationary point assigned a burst. A maximum outward center stroke <i>a</i> increases the conservative emitter envelope diameter by 2<i>a</i>, so the nominal dish fit needs a fresh clearance check for the driven assembly.</p>
 
-<h3>6.2 Temporal Laser: a phased array <span class="tag exact">exact</span></h3>
-<p>24 emitters lie on a ring of radius 3 m and 24 on a ring of radius 6 m, coplanar and concentric, focused at <i>F</i> = 24 m on axis. The path lengths are √(<i>F</i>² + <i>ρ</i>²) = 24.187 m and 24.739 m, so the outer ring fires early by</p>
-<div class="eq"><span class="m">Δ<i>t</i> = <span class="fr"><span>√(<i>F</i>² + <i>ρ</i><sub>o</sub>²) − √(<i>F</i>² + <i>ρ</i><sub>i</sub>²)</span><span><i>c</i></span></span> = 1.84 ns</span><span class="n">(15)</span></div>
-<p>Then all contributions arrive in phase at the focus and partly cancel elsewhere. A closed array cannot oscillate its monopole or dipole moments, so its lowest pattern is mirror-symmetric and fires backward as strongly as forward. A second, timed copy of the rings behind the first suppresses the backward lobe.</p>
+<h3>6.2 Temporal Laser: the packed dish</h3>
+<p>The <strong>Temporal Laser</strong> puts 48 emitter centers on a hemispherical cap of radius 48.12 m, with a minimum chord separation of about 18.6 m. The drive triggers all 48 together. Each center has the same distance to the focus. A flat-space pulse from every center therefore reaches it after about 161 ns. A flat two-ring benchmark with rings at 3 m and 6 m aimed 24 m downrange would require the outer ring to fire 1.84 ns early.</p>
+<div class="eq"><span class="m"><i>ψ</i>(<b>x</b>,<i>t</i>) ∝ Σ<sub><i>a</i></sub> <i>S</i>(<i>t</i> − <i>t</i><sub><i>a</i></sub> − |<b>x</b> − <b>x</b><sub><i>a</i></sub>|/<i>c</i>)/|<b>x</b> − <b>x</b><sub><i>a</i></sub>|</span><span class="n">(15)</span></div>
+<p>Here <i>S</i> is the four-cycle burst. Using the 7 m emitter’s 1.68-fold source amplitude relative to the compact emitter, the packed dish preserves about 86% of the compact 48-point array’s focal amplitude. The larger flat rings preserve about 50%. A scan with 66 emitters at roughly 57 m recovers parity with the compact benchmark. The modeled half-power transverse diameter is about 2.6 m. A sampling of positions behind the dish gives roughly 2% in the reported back-plane comparison. That statistic is specific to the sample locations and drive. Integrating the steady point-source pattern over large solid angles gives about 50% of its power in the forward hemisphere.</p>
 
-<h3>6.3 Mirror Laser</h3>
-<p>Eight lasers sit on the corners of a cube, all aimed at its centre. Along each body diagonal the cube’s symmetry group <i>O<sub>h</sub></i> leaves the subgroup <i>C</i><sub>3<i>v</i></sub>: a three-fold rotation and three mirror planes. A <strong>Mirror Laser</strong> places its emitters in a <i>C</i><sub>3<i>v</i></sub>-invariant pattern, so it couples only to modes of the structure that share the beam line’s symmetry. On its own this changes nothing. With the Temporal Reflectors it raises the gain from 3,100× to 12,500× per watt.</p>
+<h3>6.3 Eight Temporal Lasers</h3>
+<p>Place eight Temporal Lasers along the cube diagonals and aim them at a shared crystal. The nominal apertures require roughly a 96 m common radius by area. The compact-source reflector calculation also compares emitter patterns on these axes. Its threefold-symmetric pattern is called <em>Mirror Laser</em> in the lab preset. That symmetry test belongs to the compact calculation. The full packed dishes need a joint scattering solve.</p>
 
 <h2 id="s7">7 · Multiple scattering: crystals, the Mantle and reflectors</h2>
 <h3>7.1 The Foldy–Lax equations <span class="tag exact">exact wave math</span></h3>
-<p>Point scatterers at <b>x</b><sub><i>j</i></sub> with polarisability <i>α<sub>j</sub></i>, driven by an incident field <i>ψ</i><sub>inc</sub>, satisfy</p>
+<p>Fixed point scatterers at <b>x</b><sub><i>j</i></sub> with polarisability <i>α<sub>j</sub></i>, driven by an incident field <i>ψ</i><sub>inc</sub>, satisfy</p>
 <div class="eq"><span class="m"><i>ψ</i><sub><i>i</i></sub><sup>exc</sup> = <i>ψ</i><sub>inc</sub>(<b>x</b><sub><i>i</i></sub>) + Σ<sub><i>j</i>≠<i>i</i></sub> <i>α<sub>j</sub></i> <i>G</i>(<b>x</b><sub><i>i</i></sub> − <b>x</b><sub><i>j</i></sub>) <i>ψ</i><sub><i>j</i></sub><sup>exc</sup>,&nbsp;&nbsp; <i>G</i>(<i>r</i>) = <span class="fr"><span><i>e</i><sup>−<i>ikr</i></sup></span><span>4π<i>r</i></span></span></span><span class="n">(16)</span></div>
 <p>The total field is <span class="math"><i>ψ</i>(<b>x</b>) = <i>ψ</i><sub>inc</sub>(<b>x</b>) + Σ<sub><i>j</i></sub> <i>α<sub>j</sub> G</i>(<b>x</b> − <b>x</b><sub><i>j</i></sub>) <i>ψ</i><sub><i>j</i></sub><sup>exc</sup></span>. Each scatterer has bare strength <i>s</i>, <i>α</i><sub>0</sub> = 4π<i>s</i>/<i>k</i>, and is renormalised by radiation reaction:</p>
 <div class="eq"><span class="m"><span class="fr"><span>1</span><span><i>α</i></span></span> = <span class="fr"><span>1</span><span><i>α</i><sub>0</sub></span></span> + <span class="fr"><span><i>ik</i></span><span>4π</span></span> &nbsp;⇒&nbsp; |<i>α</i>| ≤ <span class="fr"><span>4π</span><span><i>k</i></span></span></span><span class="n">(17)</span></div>
 <p>This is the optical theorem for a lossless unit: Im(1/<i>α</i>) = <i>k</i>/4π, so energy is conserved and no scatterer can exceed the unitary limit. The lab’s solver (<code>temporal-crystal.js</code>) solves (16) directly, using the incident plane wave <i>ψ</i><sub>inc</sub> = <i>e</i><sup>−<i>ikx</i></sup> or the lasers’ fields. Power is measured as the net flux through a large sphere enclosing everything, so the lasers pay for all the energy that leaves, backward lobes included.</p>
 
 <h3>7.2 The Temporal Crystal <span class="tag assumed">strength s = 5 assumed</span></h3>
-<p>Hyper Time Cubes on a simple cubic lattice fill a ball 22 m across with a hollow core. Waves scattered from the lattice build up in the core at the Bragg-like resonance. With one beam, at 3.16 m spacing (178 cubes) and 50 MHz (<i>λ</i> = 6.0 m), the core intensity is about 200× the bare focus. The resonance is narrow: sweeping 49–51 MHz shows a single peak near 50 MHz.</p>
-<p>With eight lasers on the cube corners the optimum spacing moves to 2.818 m (250 cubes): this is <strong>Temporal Crystal A</strong>. The optimum is sharp:</p>
+<p>Hyper Time Cubes on a stationary simple cubic lattice fill a ball 22 m across with a hollow core. The external wave induces the modeled scattering response at each site. The lattice geometry is time independent. Waves scattered from the lattice build up in the core at the Bragg-like resonance. With one beam, at 3.16 m spacing (178 cubes) and 50 MHz (<i>λ</i> = 6.0 m), the core intensity is about 200× the bare focus. The resonance is narrow: sweeping 49–51 MHz shows a single peak near 50 MHz.</p>
+<p>With eight ideal sources on the cube diagonals the optimum spacing moves to 2.818 m (250 sites), yielding <strong>Temporal Crystal A</strong>. That spacing fits an 18.6 m Hyper Time Cube at about 0.151× scale. Packing a scaled copy does not settle its scattering strength at 50 MHz. The point-source response uses the assigned polarizability in (17). The modeled resonance is sharp:</p>
 <div class="table-scroll"><table>
   <tr><th>spacing</th><th class="r">2.6 m</th><th class="r">2.75 m</th><th class="r">2.818 m</th><th class="r">2.9 m</th><th class="r">3.16 m</th></tr>
   <tr><td>temporal drag per watt</td><td class="r">1.7e-52</td><td class="r">9.2e-53</td><td class="r"><b>9.4e-52</b></td><td class="r">1.2e-52</td><td class="r">9.6e-53</td></tr>
@@ -249,47 +249,47 @@
 <h3>7.3 One Temporal Reflector <span class="tag exact">exact wave math</span></h3>
 <p>Take a square sheet of scatterers with spacing <i>d</i>, each re-radiating <i>f</i> <i>e</i><sup>−<i>ikr</i></sup>/<i>r</i>. Summing over the sheet (only the zeroth diffraction order survives) gives a plane wave on each side:</p>
 <div class="eq"><span class="m"><i>ψ</i><sub>sheet</sub>(<i>z</i>) = <span class="fr"><span>2π<i>f</i></span><span><i>ik d</i>²</span></span> <i>e</i><sup>−<i>ik</i>|<i>z</i>|</sup> &nbsp;⇒&nbsp; total cancellation behind the sheet when&nbsp; |<i>f</i>| = <span class="fr"><span><i>k ψ d</i>²</span><span>2π</span></span></span><span class="n">(18)</span></div>
-<p>Higher diffraction orders propagate when <i>d</i> &gt; <i>λ</i>/(1 + sin <i>θ</i>). Spacing <i>d</i> ≤ <i>λ</i>/2 (3 m at 50 MHz) therefore keeps every stray beam evanescent at every angle of incidence. With the units tuned to the sheet’s collective resonance, the toolkit’s exact solve of a 13 × 13 sheet (<i>s</i> = −1.2) passes 0.11% of the wave energy and returns 96%. The remainder goes into edge diffraction from the finite sheet.</p>
-<p>Stacking layers multiplies transmissions. If each layer passes amplitude fraction <i>t</i>, then after <i>N</i> layers <i>A<sub>N</sub></i> = <i>A</i><sub>0</sub><i>t<sup>N</sup></i>, i.e. <i>N</i> ln(1/<i>t</i>) e-folds of blocking.</p>
+<p>Higher diffraction orders propagate when <i>d</i> &gt; <i>λ</i>/(1 + sin <i>θ</i>). Spacing <i>d</i> ≤ <i>λ</i>/2 (3 m at 50 MHz) suppresses propagating higher diffraction orders for the ideal infinite sheet, up to the grazing threshold at equality. With the units tuned to the sheet’s collective resonance, the toolkit’s exact solve of a 13 × 13 sheet (<i>s</i> = −1.2) passes 0.11% of the wave energy and returns 96%. The remainder goes into edge diffraction from the finite sheet.</p>
+<p>In an independent-layer estimate, stacking layers multiplies transmissions. If each layer passes amplitude fraction <i>t</i>, then after <i>N</i> layers <i>A<sub>N</sub></i> = <i>A</i><sub>0</sub><i>t<sup>N</sup></i>, i.e. <i>N</i> ln(1/<i>t</i>) e-folds of blocking.</p>
 
 <h3>7.4 Inverse design</h3>
 <p>Structures beyond the crystal are found by a greedy search:</p>
 <ol>
   <li>Enumerate candidate sites as complete orbits of <i>O<sub>h</sub></i> (sets of up to 48 symmetric cubes, so the beams’ symmetry is preserved).</li>
   <li>Solve (16) exactly for each candidate.</li>
-  <li>Keep the orbit that most raises core energy per watt actually drawn.</li>
+  <li>Keep the orbit that most raises the estimated clock drag per watt drawn.</li>
   <li>Repeat until no orbit helps.</li>
 </ol>
 
-<h3>7.5 The Temporal Mantle: timing, not thickness</h3>
-<p>Restricted to the region close to the crystal, the search adds 462 cubes between 11.2 and 18.7 m (712 in all). Measured with the same eight lasers:</p>
+<h3 id="mantle-layout">7.5 The Temporal Mantle</h3>
+<p>The Temporal Mantle adds 462 stationary Hyper Time Cube sites at radii of 11.2–18.7 m around the 250 sites of Crystal A. Each added site scatters some of the outward wave back toward the core. Path length controls the returned phase through the propagator in (16). At the chosen positions the return reinforces the driven field. The compact calculation gives these ratios with the same eight sources:</p>
 <ul>
-  <li>at the same drive the core energy rises ×18.3;</li>
+  <li>at the same drive the core energy density rises ×18.3;</li>
   <li>the power drawn falls ×0.447;</li>
-  <li>the gain per watt rises ×39 (the archived design record gives ×38).</li>
+  <li>the local core energy density per watt rises about 41×, and modeled clock drag per watt rises about 39×. The latter includes energy distributed away from the core.</li>
 </ul>
-<p>Moving every Mantle cube outward by <i>λ</i>/16 = 0.375 m (a round-trip phase change of π/4) drops the gain to ×0.25; 0.75 m gives ×0.08. The Mantle works by placing echoes in phase with the crystal’s ringing.</p>
+<p>Moving each Mantle cube by <i>λ</i>/16 = 0.375 m increases a radial round-trip path by <i>λ</i>/8, shifting its phase by π/4. All the other paths are recomputed in the multiple-scattering solution. The clock drag per watt falls to 0.25× the bare Crystal A result. A displacement of 0.75 m gives 0.08× that same baseline.</p>
 
 <h3>7.6 The Temporal Reflectors: the energy store</h3>
-<p>Allowed to reach 40 m, the search builds 4,738 cubes. These include a close-in layer of its own (240 cubes; it does not contain the Mantle) and 1,824 cubes packed around and behind the lasers. The result:</p>
+<p>A separate search starts with the same 250 sites and can place cubes out to 40 m. The result has 4,738 sites total, including its own 240-site inner group and 1,824 sites around and behind the lasers. The Mantle and the larger reflector layout are separate test configurations. The result in the compact flat-space model:</p>
 <ul>
   <li>99.96% of the outgoing energy is returned;</li>
-  <li>the gain is 12,500× per watt over the bare crystal.</li>
+  <li>the modeled clock drag per watt is about 12,500× that of the bare crystal.</li>
 </ul>
 <p>Because each joule is recycled about 2 × 10⁶ times, placement tolerance is severe: 1 mm of random error keeps 82% of the gain, and 1 cm keeps 5%. Stored energy is <i>E</i> = <i>P</i> <i>τ</i>. At 4 × 10⁴⁵ W the store holds 2 × 10⁴³ J (37 Earth masses) after 5 ms.</p>
 
-<h2 id="s8">8 · Keeping the passenger alive</h2>
-<h3>8.1 Waves shake <span class="tag exact">exact</span></h3>
-<p>Held matter feels the acceleration <b>g</b> = −<i>c</i>²∇ln <i>α</i> ≈ <i>c</i>²∇<i>D</i>. By the equivalence principle, a temporal wave <i>δD</i> = <i>A</i> cos(<i>ωt</i> − <i>kr</i>) therefore shakes anything it passes through:</p>
+<h2 id="s8">8 · The passenger’s clock and tides</h2>
+<h3>8.1 Waves shake <span class="tag assumed">response estimate</span></h3>
+<p>For a static metric with zero shift, the acceleration needed to hold position is related to the gradient of the lapse. As a diagnostic, inserting a traveling sinusoidal perturbation into the corresponding weak-field expression gives the acceleration scale below. A time-dependent metric and the passenger’s material response are needed to compute actual force, strain and tolerances.</p>
 <div class="eq"><span class="m">|<i>a</i>| ≈ <i>c</i>² <i>k A</i>,&nbsp;&nbsp;&nbsp; <i>ξ</i> = <span class="fr"><span>|<i>a</i>|</span><span><i>ω</i>²</span></span> = <span class="fr"><span><i>A</i></span><span><i>k</i></span></span>,&nbsp;&nbsp;&nbsp; strain ≈ <i>kξ</i> = <i>A</i></span><span class="n">(19)</span></div>
 <p>At the core of the energy store, <i>A</i> ≈ 10⁻³ at 50 MHz gives <i>a</i> ≈ 9 × 10¹³ m/s², about 10¹³ <i>g</i>. The design criterion carried through the project is <i>A</i> ≲ 10⁻¹⁶ at the passenger, which at 50 MHz is about 1 <i>g</i>.</p>
-<div class="note"><strong>Open point.</strong> In the finished chamber, waves reach the room wall blueshifted to 3.28 GHz (§10.3). The same <i>A</i> = 10⁻¹⁶ there corresponds to a peak acceleration of ≈ 620 m/s² (≈ 63 <i>g</i>) but a displacement of only <i>ξ</i> ≈ 1.5 × 10⁻¹⁸ m and a strain of ≈ 10⁻¹⁶. Measured by strain or displacement this is negligible. Measured by acceleration, a 1 <i>g</i> limit needs <i>A</i> ≲ 1.5 × 10⁻¹⁸: about 4.2 more e-folds of blocking, roughly 0.4 m more room wall at its present 11 e-folds per metre. The accepted design is unchanged here, and the question is listed in §12.</div>
+<p>An explicit room-wall lattice estimate gives a residual fractional clock swing near 4.1 × 10⁻¹⁶. Under its assumed coupling and tissue response it yields about 5 m/s² of differential acceleration across a 2 m body at 3.28 GHz, with displacement of order 10⁻²⁰ m. The modeled body scarcely moves at that frequency. This calculation tests an ideal lattice and a simple response model. It leaves fabrication errors, sustained exposure, solid walls and human access open.</p>
 
 <h3>8.2 Energy squeezes</h3>
 <p>Energy packed around a person pulls on them (Rule 3). At the depth needed, holding a body still 1 m from the centre of a focused pile takes about 4.6 × 10¹³ <i>g</i>.</p>
 
 <h3>8.3 Consequence</h3>
-<p>The energy must surround the passenger and never reach them. Rule 6 makes this free: the room inside an even distribution of energy is flat and slow-clocked (8). The waves stop at the room wall.</p>
+<p>The layout puts the energy around the passenger, with the inner reflector separating the wave region from the cavity. The spherical vacuum limit gives a flat room (8). Finite leakage and departures from symmetry determine how close a real room can come to it.</p>
 
 <h2 id="s9">9 · Self-gravitating trapped waves (exact general relativity)</h2>
 <h3>9.1 Structure equations <span class="tag exact">exact</span></h3>
@@ -306,25 +306,25 @@
 <h3>9.2 Temporal Balance <span class="tag exact">exact</span></h3>
 <p>For trapped radiation-like waves (<i>p</i> = <i>ε</i>/3) in equilibrium, Tolman’s law says the local temperature scales as 1/<i>α</i>, and <i>u</i> ∝ <i>T</i>⁴. Hence</p>
 <div class="eq"><span class="m"><i>u</i>(<i>r</i>) · <i>α</i>(<i>r</i>)⁴ = const &nbsp;⇒&nbsp; <i>α</i><sub>room</sub> = <i>α</i><sub>edge</sub> · <i>F</i><sup>−1/4</sup>,&nbsp;&nbsp; <i>F</i> = <i>u</i><sub>room wall</sub> / <i>u</i><sub>edge</sub></span><span class="n">(22)</span></div>
-<p>This holds whatever carries the energy. Temporal waves cannot beat light here.</p>
+<p>The relation follows from the static isotropic radiation equation of state. Light and the modeled wave bath give the same relation when their stress-energy has that form.</p>
 
-<h3>9.3 The Three-Sevenths Ceiling <span class="tag exact">exact</span></h3>
+<h3>9.3 The three-sevenths benchmark <span class="tag exact">exact</span></h3>
 <p>The self-similar solution of (20)–(21) with <i>p</i> = <i>ε</i>/3 is</p>
 <div class="eq"><span class="m"><i>ε</i>(<i>r</i>) = <span class="fr"><span>3<i>c</i>⁴</span><span>56π<i>G r</i>²</span></span>,&nbsp;&nbsp; <i>m</i>(<i>r</i>) = <span class="fr"><span>3<i>c</i>² <i>r</i></span><span>14<i>G</i></span></span>,&nbsp;&nbsp; <span class="fr"><span>2<i>Gm</i></span><span><i>rc</i>²</span></span> = <span class="fr"><span>3</span><span>7</span></span></span><span class="n">(23)</span></div>
-<p>Regular radiation balls of increasing focus spiral onto it. Their compactness peaks at 0.4926 near <i>F</i> = 10<sup>1.35</sup> and settles to 3/7 ≈ 0.43. Extra focus deepens the room without bringing the structure nearer a horizon. Because <span class="math">√(1 − 3/7) = 0.756</span>, (22) gives a room clock of 0.756 <i>F</i><sup>−1/4</sup>; reaching 0.0086 needs <i>F</i> = 10<sup>7.78</sup>.</p>
+<p>Regular radiation balls of increasing focus spiral onto it. Their compactness peaks at 0.4926 near <i>F</i> = 10<sup>1.35</sup> and settles to 3/7 ≈ 0.43. Along the deep-focus end of this sequence, the redshift grows as compactness approaches a value below one. The contained radiation alone follows this curve. The container and source add to the total. Because <span class="math">√(1 − 3/7) = 0.756</span>, (22) gives a room clock of 0.756 <i>F</i><sup>−1/4</sup>; reaching 0.0086 needs <i>F</i> = 10<sup>7.78</sup>.</p>
 
 <h3>9.4 Stability</h3>
-<p>Past the maximum-mass turning point (<i>F</i> ≈ 22), an unsupported radiation ball is dynamically unstable. The finished chamber is far past this point. Its stability is therefore an active task of the holding mechanism: steering corrections faster than the light-crossing time of the structure (§10.6).</p>
+<p>The first mass maximum on the reference radiation-only sequence occurs near <i>F</i> ≈ 22 and signals a change in radial stability. It does not determine stability for the supported mixed chamber. No stabilizing control law has been solved for that chamber.</p>
 
 <h2 id="s10">10 · The Time Stasis Chamber</h2>
 <h3>10.1 Model</h3>
-<p>The chamber is solved exactly with (20)–(22), with these components:</p>
+<p>The discrete layouts in §7 test how waves can be stored. For the full spherical chamber, the numerical solution uses the static equations (20)–(21) with a prescribed continuous mixture of radiation and anisotropic material. Equation (22) gives the radiation-only comparison. The mixture’s density and stresses enter as a single total stress-energy profile.</p>
 <ul>
   <li><strong>Stasis Core:</strong> a vacuum room of radius <i>L</i> = 5 m.</li>
   <li><strong>Room wall:</strong> a reflector shell (Israel wall), whose mass is the larger of the energy-condition minimum and the Strong-Wave mass (11).</li>
   <li><strong>Load-bearing Temporal Crystal:</strong> waves carry a fraction <i>f</i> = 0.8 of the energy at <i>p</i> = <i>ε</i>/3. The crystal and its holding machinery carry the rest, with stresses 10% inside the dominant energy condition, |<i>p<sub>i</sub></i>| ≤ 0.9<i>ε</i>.</li>
   <li><strong>Outer wall:</strong> the same pricing as the room wall.</li>
-  <li><strong>No horizon:</strong> 2<i>Gm</i>/(<i>rc</i>²) ≤ 0.9 everywhere.</li>
+  <li><strong>Compactness criterion:</strong> the static solutions screened here satisfy 2<i>Gm</i>/(<i>rc</i>²) ≤ 0.9 everywhere.</li>
 </ul>
 
 <h3>10.2 Why the crystal bears load</h3>
@@ -345,58 +345,43 @@
   <tr><td><b>3.28 GHz (outer wall at 50 MHz)</b></td><td class="r"><b>2.28 m</b></td><td class="r"><b>1.04 km</b></td><td class="r"><b>0.241 M<sub>☉</sub></b></td><td class="r"><b>522 M<sub>⊕</sub></b></td><td class="r"><b>9,500 M<sub>⊕</sub></b></td></tr>
   <tr><td>5 GHz</td><td class="r">1.5 m</td><td class="r">0.98 km</td><td class="r">0.218 M<sub>☉</sub></td><td class="r">343 M<sub>⊕</sub></td><td class="r">6,440 M<sub>⊕</sub></td></tr>
 </table></div>
-<p>The 3.28 GHz row is the one where the outer wall and lasers are full-size 50 MHz base chambers, and the room wall is the same design scaled down 66× (breathing radius ≈ 2.7 cm).</p>
+<p>The outer reflector uses 3.00 m units at 50 MHz. Starting with a 4.61 m Time Chamber gives a scale of 0.651 and a 0.163 m stroke. The room face has a 4.57 cm half-wavelength cell at 3.28 GHz. Packing a chamber into that cell gives scale 0.0099 and a nominal orbit radius of 1.74 cm. The population and mass in the table use the continuum shielding budget.</p>
 
-<h3>10.4 The finished chamber</h3>
+<h3>10.4 How quickly the tuning changes</h3>
+<p>For the static profile, the local wavenumber is <i>k</i>(<i>r</i>) = 2π<i>f</i><sub>∞</sub>/(<i>cα</i>). The gradient check estimates <i>η</i> = |<i>dk</i>/<i>dℓ</i>|/<i>k</i>² along proper radial distance <i>ℓ</i>; the largest sampled value is about 0.00168 near 8.3 m. This includes <i>dr</i>/<i>dℓ</i> = √(1 − 2<i>Gm</i>/<i>rc</i>²). Differentiating with respect to areal radius would give 0.00329. The fractional wavelength change over one half-wave cell, measured in proper radial distance, is of order π<i>η</i>, about 0.53% there. The local WKB proxy <i>η</i>² is about 3 × 10⁻⁶. A coherent scattering calculation with the finite units, wall boundary conditions and curved geometry is still needed.</p>
+
+<h3>10.5 The assembled chamber</h3>
 <div class="table-scroll"><table>
   <tr><th>part</th><th>extent</th><th>contents</th><th class="r">mass-energy</th></tr>
-  <tr><td>Stasis Core</td><td>0–5 m</td><td>vacuum (air for the passenger); flat, zero force and tide</td><td class="r">—</td></tr>
-  <tr><td>Room wall</td><td>5–7.28 m</td><td>reflector, ~50 layers, 3.19 × 10⁵ face chambers at 3.28 GHz; swing 9.4 × 10⁻⁶ → 10⁻¹⁶ (25.3 e-folds)</td><td class="r">522 M<sub>⊕</sub></td></tr>
+  <tr><td>Stasis Core</td><td>0–5 m</td><td>ideal vacuum cavity; flat in the spherical solution</td><td class="r">—</td></tr>
+  <tr><td>Room wall</td><td>5–7.28 m</td><td>reflector, ~50 layers, 3.19 × 10⁵ face chambers at 3.28 GHz; attenuation target 9.4 × 10⁻⁶ → 10⁻¹⁶ (25.3 e-folds)</td><td class="r">522 M<sub>⊕</sub></td></tr>
   <tr><td>Load-bearing crystal</td><td>7.28 m – 1.04 km</td><td>≈ 8.7 × 10⁸ chambers sized to the local wave, stress at 90% of the limit</td><td class="r">14,041 M<sub>⊕</sub></td></tr>
-  <tr><td>Stored temporal waves</td><td>same</td><td>3.0 × 10⁴⁶ J in Temporal Balance</td><td class="r">56,164 M<sub>⊕</sub></td></tr>
+  <tr><td>Stored temporal waves</td><td>same</td><td>3.0 × 10⁴⁶ J in the prescribed static profile</td><td class="r">56,164 M<sub>⊕</sub></td></tr>
   <tr><td>Outer wall</td><td>1,042.6 m</td><td>1.52 × 10⁶ base chambers at 50 MHz, 3 m spacing</td><td class="r">9,498 M<sub>⊕</sub></td></tr>
-  <tr><td>Eight Mirror Lasers</td><td>on the outer wall</td><td>4 × 10⁴⁵ W during fill</td><td class="r">small</td></tr>
+  <tr><td>Eight Temporal Lasers</td><td>on the outer wall</td><td>4 × 10⁴⁵ W of assumed useful input</td><td class="r">drive mass unmodeled</td></tr>
   <tr><td><b>Total</b></td><td><b>radius 1.04 km</b></td><td><b>max 2<i>Gm</i>/<i>rc</i>² = 0.74</b></td><td class="r"><b>80,225 M<sub>⊕</sub> = 0.241 M<sub>☉</sub></b></td></tr>
 </table></div>
 <p>Results: the room clock is <strong>0.00859 s/s</strong> with the waves in and 0.5517 s/s with them released. The far-field frequency of the outer wall’s waves is 28.17 MHz (50 MHz × <i>α</i><sub>outer</sub>, <i>α</i><sub>outer</sub> = 0.5635). The room clock was cross-checked between the solver and the lab’s exported model to five digits.</p>
 
-<h3>10.5 Filling</h3>
-<p>The fill time is <i>E</i>/<i>P</i> = 3.0 × 10⁴⁶ J / 4 × 10⁴⁵ W = 7.5 s. The generalised Birkhoff theorem holds during the fill as long as energy enters isotropically, so the room stays flat and the passenger’s clock simply slows from 0.55 to 0.0086 s/s.</p>
+<h3>10.6 Filling</h3>
+<p>The four mass rows sum to about 80,225 Earth masses. The walls and crystal contribute about 24,061 and the stored waves contribute about 56,164. The export computes the wave term by taking its assigned fraction of the envelope’s increase in spherical mass and multiplying by <i>c</i>² for the energy budget. This uses the static model’s mass accounting. A physical loading calculation must track the injected energy and time in a specified reference frame.</p>
+<p>Using that energy budget with a total ideal useful input of 4 × 10⁴⁵ W gives <i>E</i>/<i>P</i> ≈ 7.54 s, or 5 × 10⁴⁴ W per laser for equal shares. In a simple time-averaged loss model the top-up power at equilibrium would be <i>E</i>/<i>τ</i>, where <i>τ</i> is the energy residence time. The full geometry has no derived residence time or drive efficiency. The toolkit interpolates static profiles at prescribed fill fractions. The fill transient and response of the room require a time-dependent solve.</p>
 
-<h3>10.6 Holding it steady <span class="tag assumed">assumed</span></h3>
-<p>Past the turning point of §9.4, drifts must be corrected by the crystal’s machinery within roughly the light-crossing time <i>R</i>/<i>c</i> = 3.48 µs. Roundness to a few parts in 10¹⁵ keeps the tide (9) survivable.</p>
+<h3>10.7 Holding it steady <span class="tag assumed">assumed</span></h3>
+<p>The flat-space travel time from the outer radius to the center is roughly <i>R</i>/<i>c</i> = 3.48 µs. This is a scale for comparing any proposed control law with the growth of an instability. It is not a demonstrated correction rate. The roundness estimate from (9) applies to the modeled static perturbation and does not establish passenger safety.</p>
 
-<h3>10.7 What it does</h3>
+<h3>10.8 What the clocks read</h3>
 <div class="eq"><span class="m">1 h outside → 3600 × 0.00859 = 30.9 s inside;&nbsp;&nbsp; 1 day inside → 1/0.00859 = 116 days outside</span><span class="n">(24)</span></div>
-<p>The same construction at 0.001 s/s gives 2.40 M<sub>☉</sub> and an outer radius of 11.4 km, with the room wall tuned to 30.8 GHz.</p>
+<p>Another static solution at 0.001 s/s gives 2.40 M<sub>☉</sub> and an outer radius of 11.4 km, with the room wall tuned to 30.8 GHz.</p>
 
-<h2 id="s11">11 · What is exact and what is assumed</h2>
-<div class="table-scroll"><table>
-  <tr><th>Result</th><th>Status</th></tr>
-  <tr><td>Clock rates from proper time; two dials; static lapse identity (1)–(4)</td><td><span class="tag exact">exact GR</span></td></tr>
-  <tr><td>Rectification and cancellation of swings (5)</td><td><span class="tag exact">exact</span></td></tr>
-  <tr><td>Stress-tensor pull of held vs moving scalar fields; no horizon for static scalar solutions</td><td><span class="tag exact">exact, given a scalar</span></td></tr>
-  <tr><td>Birkhoff calm room (8); Tolman balance (22); Three-Sevenths Ceiling (23); structure solves (20)–(21)</td><td><span class="tag exact">exact GR</span></td></tr>
-  <tr><td>Phased-array timing (15); Foldy–Lax scattering (16)–(17); sheet reflection (18)</td><td><span class="tag exact">exact wave math</span></td></tr>
-  <tr><td>Free temporal waves (scalar breathing mode) with <i>ω</i><sub>BD</sub> &gt; 4 × 10⁴</td><td><span class="tag assumed">hypothesis within measured bounds</span></td></tr>
-  <tr><td>Temporal charge with <i>Q</i>/<i>m</i> ≈ 3–2,000 (1,700–10⁶ × the Cassini bound for ordinary matter)</td><td><span class="tag assumed">new physics</span></td></tr>
-  <tr><td>Strong-Wave Law (10)–(11)</td><td><span class="tag exact">exact consequence of positive energy</span></td></tr>
-  <tr><td>Spring loss &lt; 3 × 10⁻⁸ per breath; pure-tone strokes</td><td><span class="tag assumed">engineering</span></td></tr>
-  <tr><td>Chamber densities (units hundreds of millions of times heavier than their size suggests)</td><td><span class="tag assumed">engineering</span></td></tr>
-  <tr><td>Holding mechanism: crystal at 90% of the stress limit, roundness ~10⁻¹⁵, steering within 3.5 µs</td><td><span class="tag assumed">engineering</span></td></tr>
-  <tr><td>4 × 10⁴⁵ W for 7.5 s</td><td><span class="tag assumed">engineering</span></td></tr>
-  <tr><td>Negative energy, superluminal anything, horizons</td><td>not used</td></tr>
-</table></div>
+<h2 id="s11">11 · Where the models meet</h2>
+<p>Three geometry and clock results can be checked independently. The dish packing follows from minimum center separation. Pulse focusing follows from (15) once the sources are given. The room rate follows from (20)–(21) once the static stress-energy is given. A physical design joins those calculations by deriving the source strength and scattering from matter, and by showing that loading produces the chosen static profile without creating trapped surfaces.</p>
+<p>The full static solution has max 2<i>Gm</i>/(<i>rc</i>²) = 0.740 and a positive lapse. These are checks on that equilibrium. Begin a stability test by perturbing the material and radiation with causal supports and tracking leakage, shape and trapped surfaces throughout the evolution. A stationary radius or a roundness estimate supplies no stability spectrum.</p>
 
-<h2 id="s12">12 · Open problems</h2>
-<ol>
-  <li><strong>Wave optics inside its own gravity.</strong> The crystal and reflector designs (§7) were optimised in flat space. A study of the 40 m energy store showed that its chambers’ own weight (index <i>n</i> = 1 + 2<i>U</i>) detunes a flat-space design by ×1.7 × 10⁻⁵ at full power. In the finished chamber the structure is solved exactly as a continuum (§9–10), but the joint problem, multiple scattering on the curved background with the chambers’ positions designed <em>in</em> that geometry, is unsolved.</li>
-  <li><strong>The shaking criterion at GHz</strong> (§8.1): acceleration versus strain, and whether the room wall needs about 4 more e-folds.</li>
-  <li><strong>Second-order mean clock rate.</strong> Rectification (∝ <i>δD</i>²) and the gravity of the wave energy appear at the same order and have not been computed together.</li>
-  <li><strong>Stability beyond the spherical model:</strong> angular modes of the walls and crystal, and an explicit causal control law for the steering.</li>
-  <li><strong>Gravitational-wave emission</strong> (not temporal) from the chamber’s machinery and imperfections.</li>
-  <li><strong>A physical temporal charge.</strong> Is there any field-theoretic realisation consistent with all existing tests?</li>
-</ol>
+<h2 id="s12">12 · Could matter acquire Temporal Charge?</h2>
+<p>In the scalar–tensor theory of Damour and Esposito-Farèse, a quadratic matter coupling <i>A</i>(<i>φ</i>) = exp(<i>βφ</i>²/2) gives <i>α</i>(<i>φ</i>) = <i>d</i> ln <i>A</i>/<i>dφ</i> = <i>βφ</i>. In the normalization tested here, the effective <i>Q</i>/<i>m</i> is <i>α</i>/2. Matter’s stress-energy trace participates in the field equation. At sufficient compactness the scalar can develop a growing mode for some choices of the coupling. That gives a mechanism to test where the charge might come from. <a href="https://doi.org/10.1103/PhysRevLett.70.2220">Damour and Esposito-Farèse</a>.</p>
+<p>The explored weak-coupling uncharged configurations stayed stable against the tested scalar perturbations. Stronger negative couplings yielded compact charged branches at roughly 22–30 m radius and 0.0036–0.0067 solar masses after including the wall jumps. The mode counts in this scan concern the scalar sector. They leave bulk motion and control open. The passenger and wall checks ruled out treating these trial branches as replacements for the spherical room design. Binary-pulsar and gravitational-wave data constrain the range of the scalar interaction and the coupling, with the ranges depending on the theory. <a href="https://arxiv.org/abs/2201.03771">Binary-pulsar constraints</a> · <a href="https://arxiv.org/abs/2309.01709">Massive scalarization constraints</a>.</p>
+<p>The useful next calculation is a coupled evolution with a finite wall and a specified matter action. It has to supply the source and scattering rates at the required frequency and track the same stress-energy from the first pulse through equilibrium. That is what would turn the drawing of a machine into a test of one.</p>
 
 <h2 id="refs">References</h2>
 <ol class="refs">
@@ -408,7 +393,7 @@
   <li>E. T. Whittaker, “On Gauss’ theorem and the concept of mass in general relativity”, <i>Proc. R. Soc. A</i> 149, 384 (1935).</li>
   <li>W. Israel, “Singular hypersurfaces and thin shells in general relativity”, <i>Nuovo Cimento B</i> 44, 1 (1966).</li>
   <li>L. L. Foldy, <i>Phys. Rev.</i> 67, 107 (1945); M. Lax, <i>Rev. Mod. Phys.</i> 23, 287 (1951).</li>
-  <li>A. I. Janis, E. T. Newman and J. Winicour, “Reality of the Schwarzschild singularity”, <i>Phys. Rev. Lett.</i> 20, 878 (1968). See also <a href="https://arxiv.org/abs/gr-qc/9512030">steady scalar fields and horizons</a> and <a href="https://ar5iv.arxiv.org/html/1303.0746">scalar no-hair results</a>.</li>
+  <li>A. I. Janis, E. T. Newman and J. Winicour, “Reality of the Schwarzschild singularity”, <i>Phys. Rev. Lett.</i> 20, 878 (1968). See also <a href="https://arxiv.org/abs/gr-qc/9512030">the static Einstein–scalar exterior and its singularity</a> and <a href="https://ar5iv.arxiv.org/html/1303.0746">scalar no-hair results</a>.</li>
   <li>M. W. Choptuik, “Universality and scaling in gravitational collapse of a massless scalar field”, <i>Phys. Rev. Lett.</i> 70, 9 (1993). Review: <a href="https://www.arxiv.org/pdf/gr-qc/9604019">critical collapse</a>.</li>
   <li>R. D. Sorkin, R. M. Wald and Z. J. Zhang, “Entropy of self-gravitating radiation”, <i>Gen. Relativ. Gravit.</i> 13, 1127 (1981). <a href="https://doi.org/10.1007/BF00759862">doi</a>. Deep-focus solution: <a href="https://ar5iv.arxiv.org/html/1103.3898">ar5iv</a>. Stability: <a href="https://arxiv.org/abs/math/9901147">arXiv</a>.</li>
   <li>R. Schoen and S.-T. Yau, <i>Commun. Math. Phys.</i> 65, 45 (1979); E. Witten, <i>Commun. Math. Phys.</i> 80, 381 (1981).</li>

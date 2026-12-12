@@ -23,15 +23,15 @@ const chamberBeam = (() => {
 
   function frame(lab,study,selection,time) {
     const {lengthScale,mass,control,channel,selected}=selection;
-    const radius=study.radiusM*lengthScale;
+    const radius=(selection.radiusM??study.radiusM)*lengthScale;
     const angle=tau*selected.frequencyHz*time;
     const sign=channel==='extraLagPerHour'?1:-1;
     const [cosine,sine]=study.coefficientsM;
-    // pattern 'sync': Level 15's Hyper Time Cube is built from the new base chamber (all sphere pairs breathing in sync).
-    const local=lab.chamberLocal(time,lab.research.s,selection.pattern);
+    const geometryTime=selection.stationary?0:time;
+    const local=lab.chamberLocal(geometryTime,lab.research.s,selection.pattern);
     const chambers=directions.map((vertex,j)=>{
-      const direction=directionAt(vertex,time,!control);
-      const stroke=sign*lengthScale*(cosine[j]*Math.cos(angle)+sine[j]*Math.sin(angle));
+      const direction=directionAt(vertex,geometryTime,!control);
+      const stroke=selection.stationary?0:sign*lengthScale*(cosine[j]*Math.cos(angle)+sine[j]*Math.sin(angle));
       const center=direction.map(v=>v*(radius+stroke));
       const sources=local.map(part=>{
         const p=part.p.map((v,axis)=>v*lengthScale+radius*direction[axis]);

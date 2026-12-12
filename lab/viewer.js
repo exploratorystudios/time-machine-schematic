@@ -1041,7 +1041,7 @@ function renderBeamMap(ctx,w,h) {
   if(beamView.crystal){renderCrystalMap(ctx,w,h);return;}
   if(beamView.pulse){renderPulseMap(ctx,w,h);return;}
   const study=clockRateSweepData, view=element('view').value;
-  const signed=element('beam-layer').value==='change';
+  const signed=!beamView.stationary&&element('beam-layer').value==='change';
   const geometry=chamberBeam.frame(lab,study,beamView,phase*study.periodSeconds);
   const {chambers,probes,sample,differenceScale}=geometry;
   const focus=chambers.find((_,i)=>focusedPart==='beam-chamber-'+i);
@@ -1090,18 +1090,18 @@ function renderBeamMap(ctx,w,h) {
     disk(ctx,p[0],p[1],probe===beamView.probe?6:4,color,'#050b13');
     labelPoint(ctx,label,p,color,w);
   }
-  legend(ctx,w,h,norm,view,{signed,tint,title:signed?'Lag change (s/h)':'Total lag (s/h)'});
+  legend(ctx,w,h,norm,view,{signed,tint,title:signed?'Temporal drag change (s/h)':'Total temporal drag (s/h)'});
   projector={project,hits,plane:view==='slices'&&element('slice').value!=='all'?element('slice').value:'xy'};
   updateNavigation(hits);
   element('scope-note').textContent=sceneTag('Level 12 · ')+(focus?'Inside chamber '+(chambers.indexOf(focus)+1):'Chamber icosahedron: 12 chambers on its vertices, 30 edges')
-    +' · '+beamView.selected.frequencyHz+' Hz drive';
+    +(beamView.stationary?' · assembly at rest':' · '+beamView.selected.frequencyHz+' Hz drive');
   element('map-note').textContent=(signed
     ?'Drive on minus drive off. Gold shows increased lag and blue shows decreased lag. The signed color scale stays fixed during playback. '
     :'Total instantaneous weak-field lag from the moving masses. ')+
     (view==='well'?'The surface height shows clock lag in the equatorial plane. The chamber markers show their physical positions. ':'')+
     (focus?'Fit 3D view returns to the array.':'Select a chamber to look inside or a probe to select its clock.')+
     ' Drag to rotate and scroll to zoom. Playback slows high frequencies so you can see the motion.';
-  renderBeamProbes(probes.map(probe=>({...probe,label:probe.key==='inside'?'Inside clock':'Outside clock',rate:sample(probe.p)})));
+  renderBeamProbes(probes.map(probe=>({...probe,label:probe.key==='inside'?'Inside clock':'Outside clock',rate:sample(probe.p,!beamView.stationary)})));
 }
 
 // ---- Sustained beam: the shape of the beam itself ------------------------
@@ -1120,9 +1120,9 @@ function sustainedBeam(model) {
     }
     return {nu,nv,cells,at:(i,j)=>cells[i*(nv+1)+j]};
   };
-  const axial=plane(-32,52,-18,18,.5,(x,y)=>[x,y,0]);
+  const dish=model.geometry==='dish', axial=dish?plane(-30,52,-50,50,.6,(x,y)=>[x,y,0]):plane(-32,52,-18,18,.5,(x,y)=>[x,y,0]);
   const cross=plane(-12,12,-12,12,.5,(y,z)=>[model.focus[0],y,z]);
-  const A=Math.sqrt(If), behind=model.steady([-model.focus[0],0,0]);
+  const A=Math.sqrt(If), behind=model.steady(model.probes.find(p=>p.key==='behind').p);
   let width=0;for(let y=0;y<20;y+=.05)if(model.steady([model.focus[0],y,0])**2<If/2){width=2*y;break;}
   // Temporal-wave energy: how much energy a swing of amplitude A carries is unknown; we borrow the gravitational-wave
   // rate c³ω²A²/(32πG) as a stand-in. Energy flux through the half-power spot,
@@ -1144,8 +1144,8 @@ function contour(list,grid,level,project,rgb,alpha,width) {
   }
 }
 function renderSustainedBeam(ctx,w,h) {
-  const {model}=beamRunState, beam=sustainedBeam(model);
-  const project=spaceCamera.projector(w,h,Math.min(w/92,h/62),[10,0,0]), list=displayList();
+  const {model}=beamRunState, beam=sustainedBeam(model), dish=model.geometry==='dish';
+  const project=dish?spaceCamera.projector(w,h,Math.min(w/124,h/112),[6,0,0]):spaceCamera.projector(w,h,Math.min(w/92,h/62),[10,0,0]), list=displayList();
   const crest=lab.TAU*phase*48, stops=[[12,26,64],[40,110,220],[120,230,255],[255,226,150]],
     color=n=>{const x=Math.max(0,Math.min(1,n))*3,i=Math.min(2,Math.floor(x)),f=x-i;return stops[i].map((v,k)=>Math.round(v+(stops[i+1][k]-v)*f));};
   const paint=(grid,alpha)=>{
@@ -1197,7 +1197,7 @@ function renderSustainedBeam(ctx,w,h) {
     :beamField==='crests'?'Colour is the wave field ψ at this instant: orange crests, blue troughs, streaming toward the focus. '
     :'Every emitter fires continuously. Brightness is the beam’s intensity relative to the focus; the gold outline is half power (−3 dB), the blue one a tenth (−10 dB). ')
     +'Width at the focus: '+distanceText(beam.width)+'. Behind the array the beam is '+(beam.back<.001?'under 0.1%':rounded(100*beam.back)+'%')+' of the focus intensity'
-    +(model.cancel==='endfire'?' — the rear layer (violet) cancels the backward wave.':beam.back>.5?': a flat array fires both ways equally. Try the back-wave canceller.':'.')
+    +(model.cancel==='endfire'?' — the rear layer (violet) cancels the backward wave.':beam.back>.5?': a flat array fires both ways equally. Try the back-wave canceller.':dish?': behind a dish the emitters’ waves never meet in step, so there is no backward focus.':'.')
     +' At the focus a clock under the '+(model.coupling==='linear'?'linear coupling loses nothing on average (the wave averages out).':'assumed square-root coupling loses '+lag(3600*beam.lag)+'.')
     +' The emitter strength is assumed. '+temporalEnergyNote(beam.A)+'At this swing the beam carries ≈ '+sci(beam.power*temporalEnergyFactor())+' W ('+sci(beam.power*temporalEnergyFactor()/starlight)+'× all starlight)'
     +(1.5*beam.power*temporalEnergyFactor()*lab.G/lab.C**5<.8?', and the gravity of that energy would slow the focus clock by '+lag(3600*beam.grLag*temporalEnergyFactor())+'.':', far past the holding limit: it could not exist.');
@@ -1208,7 +1208,7 @@ function renderSustainedBeam(ctx,w,h) {
 function renderPulseMap(ctx,w,h) {
   if(element('pulse-display').value==='beam'){renderSustainedBeam(ctx,w,h);return;}
   const {model,paths}=beamRunState;
-  const t=phase*model.period, project=spaceCamera.projector(w,h,Math.min(w/62,h/58),[16,0,0]);
+  const dish=model.geometry==='dish', t=phase*model.period, project=dish?spaceCamera.projector(w,h,Math.min(w/124,h/112),[6,0,0]):spaceCamera.projector(w,h,Math.min(w/62,h/58),[16,0,0]);
   const list=displayList(), pointColor=n=>mix([[32,85,121],[76,194,255],[255,220,132]],n);
   if(!beamRunState.grid){
     beamRunState.grid=[];
@@ -1685,11 +1685,12 @@ function paint3DBeamLayer(list,state,src,center,side,project) {
   const norm=view==='well'?paintWell(list,f):view==='slices'?paintSlices(list,f):paintLattice(list,f);
   return {norm,view,tint:tintFn,f,mode};
 }
-// Each crystal site is a 12-chamber icosahedron (chambers at 0.28 × spacing from its centre): draw it as one.
+// Each crystal site is a Hyper Time Cube shrunk to fit its cell: the real-size cube (7 m radius, 18.6 m across) at
+// spacing/18.6 scale puts its chambers at 7/18.62 = 0.376 × spacing from its centre. Draw it as one.
 const ICO_UNIT=(()=>{const g=(1+Math.sqrt(5))/2, v=[[0,1,g],[0,1,-g],[0,-1,g],[0,-1,-g],[1,g,0],[1,-g,0],[-1,g,0],[-1,-g,0],[g,0,1],[-g,0,1],[g,0,-1],[-g,0,-1]].map(p=>{const n=Math.hypot(...p);return p.map(x=>x/n);});
   const edges=[];for(let i=0;i<12;i++)for(let j=i+1;j<12;j++)if(Math.hypot(v[i][0]-v[j][0],v[i][1]-v[j][1],v[i][2]-v[j][2])<1.1)edges.push([i,j]);return {v,edges};})();
 function drawSites(list,project,sites,spacing,unit,rgb=[230,242,255]) {
-  const units=unit==='point'&&sites.length<=600, r=.28*spacing, dim=rgb.map(v=>Math.round(v*.78));
+  const units=unit==='point'&&sites.length<=600, r=.376*spacing, dim=rgb.map(v=>Math.round(v*.78));
   for(const p of sites){
     const near=Math.abs(p[2])<.3;
     if(!units){const q=project(p);q[2]+=1e-3;list.dot(q,near?2.2:1.3,near?'rgb('+rgb+')':'rgba('+dim+',.45)');continue;}
@@ -1725,8 +1726,9 @@ function syncBeamFieldChips() {
   if(beamView)element('field-view-control').hidden=Boolean(beamView.shell||beamView.calm)||!(chips||(!beamView.pulse&&!beamView.crystal));
 }
 // ---- Temporal mechanics: the energy of a temporal wave ---------------------
-// In general relativity the clock-rate field is a constraint (it follows energy; no free waves), so a swing δD
-// travelling on its own needs an extra field: the scalar "breathing" mode of scalar–tensor gravity. With matter
+// In general relativity the squeeze kind of temporal wave travels freely, but the breathing kind (every clock around a
+// point slowing together) is tied to energy: ⟨δD⟩ = −(4πGr²/6c⁴)(ε+Σp). A breathing swing δD
+// travelling on its own through empty space needs an extra field: the scalar "breathing" mode of scalar–tensor gravity. With matter
 // coupling α² = 1/(2ω+3), a swing of amplitude A at angular frequency w carries u = (2ω+3)c²w²A²/(8πG).
 // Cassini (Bertotti, Iess & Tortora 2003) gives ω > 40,000. The old stand-in was the gravitational-wave rate c²w²A²/(32πG).
 const BRANS_DICKE_OMEGA=40000;
@@ -2144,7 +2146,7 @@ function renderCalmTrace(){
   const fill=model.fillAt(phase*T);
   element('wave-note').textContent='Passenger clock '+model.rateAt(0,fill).toPrecision(4)+' s/s'+(sel.key==='room'?'':' · '+sel.label+' '+model.rateAt(sel.r,fill).toPrecision(4)+' s/s')+(model.part==='calm-all'?' · fill '+Math.round(100*fill)+'%':'')+'. Log scale.';
   element('radiation-note').textContent=model.part==='calm-all'
-    ?'The Mirror Lasers fill the crystal in '+model.inv.fill_seconds.toPrecision(3)+' s at 4 × 10⁴⁵ W. Each frame is an exact static solve; while it fills, the room stays calm (energy changing evenly all round a hollow does not reach inside it).'
+    ?'The ideal laser energy budget is '+model.inv.fill_seconds.toPrecision(3)+' s at 4 × 10⁴⁵ W. These frames interpolate static profiles. The transient and the room’s response during loading still need a coupled solve.'
     :'This part does not change in time, so its clocks hold steady.';
 }
 
@@ -2193,7 +2195,7 @@ function renderBeamProbes(probes) {
     const offset=offsets[i], accumulated=offset===null?'Accumulating samples…':offset===0?'No accumulated offset'
       :duration(Math.abs(offset))+(offset<0?' ahead':' behind');
     card.querySelector('strong').textContent=now;
-    card.querySelector('p').textContent=accumulated+(arrival===null?'':arrival===undefined?' vs drive off':' · first arrival '+beamTime(arrival));
+    card.querySelector('p').textContent=accumulated+(arrival===null||beamView.stationary?'':arrival===undefined?' vs drive off':' · first arrival '+beamTime(arrival));
   }
   const selected=probes.findIndex(probe=>probe.key===beamView.probe), offset=offsets[selected];
   const {ctx,w,h}=canvasContext('beam-clocks'), r=Math.min(48,w*.175);
@@ -2212,7 +2214,7 @@ function renderBeamProbes(probes) {
     ?'Each clock sits in the steady beam and runs at its mean rate under the selected coupling; hands stretch 200 carrier cycles to a sweep.'
     :beamView.pulse
     ?'Hands stretch the shot to a visible sweep. Each clock integrates its own rate under the selected coupling.'
-    :'Hands stretch the 50-second run to a visible sweep. The comparison integrates the lag relative to drive off.';
+    :beamView.stationary?'The clock comparison uses the held geometry’s steady weak-field lag.':'Hands stretch the 50-second run to a visible sweep. The comparison integrates the lag relative to drive off.';
 }
 
 // Level 15's new base Time Chamber: the Core Magnet's volume spring (coils to every sphere), the spheres glowing
@@ -2315,7 +2317,7 @@ function renderBeamTrace() {
     const values=probes.map((_,j)=>timeline.read(j,t)?.rate);
     if(values[0]===undefined&&!model){
       const frame=chamberBeam.frame(lab,study,beamView,t);
-      for(const [j,probe] of frame.probes.entries())values[j]=frame.sample(probe.p);
+      for(const [j,probe] of frame.probes.entries())values[j]=frame.sample(probe.p,!beamView.stationary);
     }
     for(const [j,value] of values.entries())tracks[j].push(value??0);
   }
@@ -2339,7 +2341,7 @@ function renderBeamTrace() {
   element('wave-note').textContent='Instantaneous fractional lag · shared scale ± '+sci(max)+' · '+beamTime(start)+' to '+beamTime(start+span)+'.';
   element('radiation-note').textContent=model
     ?'Receiver traces use the same retarded field as the 3D view. The cursor follows the shot and the clocks integrate the trace.'
-    :'The trace shows the drive-on minus drive-off clock rate from the same moving masses used for the 3D field.';
+    :beamView.stationary?'Held clock lag in the stationary geometry.':'The trace shows the drive-on minus drive-off clock rate from the same moving masses used for the 3D field.';
 }
 
 function renderWave() {
@@ -2570,7 +2572,7 @@ function prepareBeam(selection) {
       if(beamRunState!==state)return;
       const complete=timeline.advance(t=>{
         const frame=chamberBeam.frame(lab,study,selection,t);
-        return frame.probes.map(probe=>frame.sample(probe.p));
+        return frame.probes.map(probe=>frame.sample(probe.p,!selection.stationary));
       },120);
       if(complete)paint();
       else setTimeout(fill,0);
@@ -2587,6 +2589,15 @@ function setBeamScene(selection) {
   const reset=opening&&selection.key!==beamView?.key;
   const view=element('view');
   if(opening&&toggled)beamReturnState={view:view.value,phase,focusedPart,space:{...spaceCamera.state},trace:{...traceCamera.state}};
+  const previousLayer=element('beam-layer');
+  if(selection?.stationary&&!beamView?.stationary){
+    previousLayer.dataset.beforeRest=previousLayer.value;
+    previousLayer.value='full';
+  }else if(beamView?.stationary&&!selection?.stationary){
+    previousLayer.value=previousLayer.dataset.beforeRest;
+  }
+  previousLayer.disabled=Boolean(selection?.stationary);
+  if(selection&&mode(selection)==='near')element('beam-inputs').hidden=Boolean(selection.stationary);
   beamView=selection;
   if(reset||!opening){
     beamRunState?.cancel?.();
@@ -2608,7 +2619,7 @@ function setBeamScene(selection) {
     element('pulse-probe-control').hidden=!pulse;
     element('beam-probe-control').hidden=!near;
     element('crystal-probe-control').hidden=!crystal;
-    element('beam-inputs').hidden=!near;
+    element('beam-inputs').hidden=!near||Boolean(selection?.stationary);
     // Lower levels always show the View picker; beam scenes show it where the 3D views apply.
     element('field-view-control').hidden=Boolean(selection)&&!(near||crystal);
     element('component').hidden=opening&&!near;
