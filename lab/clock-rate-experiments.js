@@ -22,7 +22,7 @@ const crystalLevel=13, stasisLevel=14, chargeLevel=15;
 const CHARGE_COMPONENTS=['chamber','hyper','emitter','laser'];
 const CHARGE_NOTES={
   chamber:'The new base Time Chamber: the research Time Chamber rebuilt for temporal waves. Same Core Magnet, three Orbit Magnets and three sphere pairs, but the spheres carry temporal charge and all three pairs breathe in sync. The research chamber’s pairs breathe a third of a cycle apart, so their breathing cancels and it sends out no wave; in sync, it sends out a round breathing wave (the rings leaving it). The Core Magnet now resists any change in total volume (the coils), which puts 99% of the re-thrown wave into the round mode, and the Orbit Magnets levitate and spring the spheres. Breathing ±0.25 m at 1.75 m (98% of the strongest wave amplitude, 96% in power), 50 MHz, peaking at 0.26c. Shown at research size and the research weight of 5,050 t; in the stasis structures each chamber is sized to its gap (stroke up to 0.5 m) and weighs 0.04–11 Earths. Temporal charge is an assumption: it needs 1,700–1,000,000× the coupling Cassini allows ordinary matter.',
-  hyper:'The Hyper Time Cube at rest, with twelve Time Chambers at a 7 m radius. The emitter’s drive makes the chambers slide in step. Level 12 has a separate frequency study for a different set of driven corner phases.',
+  hyper:'The Hyper Time Cube breathing: twelve Time Chambers on an icosahedron 7 m from the centre. Two motions at once: the spheres inside every chamber swell and shrink in sync, and the twelve chambers themselves slide ±0.25 m toward and away from the centre, all in step (the same 0.26c peak as the spheres). At full stroke neighbours are still 7.1 m apart, so the 4.61 m chambers never touch. The drive is slowed to a visible pace; the field shown is the gravity of the moving masses.',
   emitter:'The Temporal Emitter drives all twelve chamber centers inward and outward in step, with a separate sphere motion inside each chamber. This scene follows the outgoing wave using a single point source at 50 MHz. The 4.47× RMS amplitude comes from the separate fixed-center calculation.',
   laser:'Temporal Laser at real size: 48 Temporal Emitters (18.6 m across each) packed edge to edge on a hemispherical dish, 48.1 m from the focus. Every emitter is the same distance from the focus, so they all fire together and their waves arrive in step: 0.86× the focus of the old compact model (48 points on 3 m and 6 m rings, which can’t fit real emitters); 66 emitters on a wider dish match it fully. Two flat rings of real emitters would manage only 0.50×. Same beam scene and controls as Level 12 (studies/laser-real-size.cjs). Emitter strength rests on the assumed temporal charge.',
 };
@@ -203,7 +203,10 @@ function beamSceneSelection() {
   if(element('beam-mode').value==='near'){
     const selection=beamSelection();
     const {bench,control,channel,selected}=selection;
-    if(chargePart)return {...selection,stationary:true,pattern:'fixed',radiusM:7,key:['charge-hyper-rest',bench].join('/')};
+    // The Hyper Time Cube breathes two ways at once: the spheres inside every chamber (pattern 'sync'), and the twelve
+    // chambers themselves sliding ±0.25 m toward and away from the centre in step (the same 0.26c peak as the spheres;
+    // at full stroke neighbours are still 7.1 m apart, so the 4.61 m chambers never touch).
+    if(chargePart)return {...selection,pattern:'sync',radiusM:7,cornerStroke:.25,key:[bench,control,channel,selected.frequencyHz,'sync',7].join('/')};
     return {...selection,key:[bench,control,channel,selected.frequencyHz].join('/')};
   }
   const pulse={

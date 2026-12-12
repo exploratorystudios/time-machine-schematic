@@ -30,23 +30,23 @@
         numbers:[['Across','4.61 m'],['Mass (research size)','5,050 t'],['Frequency','50 MHz'],['Share of the best round wave','98%'],['Wave at 10 m','±2.5 × 10⁻¹²']]},
     ]},
     {title:'2 · Making temporal waves',items:[
-      {id:'hyper-cube',see:'The assembled cube at rest. Drag to see all twelve Time Chambers on the vertices.',name:'Hyper Time Cube',line:'12 chambers on an icosahedron',kind:'assembly',
+      {id:'hyper-cube',see:'Twelve Time Chambers on the corners of an icosahedron, 7 m from the centre. Press Play: the spheres in every chamber breathe, and the chambers themselves slide in and out together. Drag to turn it.',name:'Hyper Time Cube',line:'12 chambers on an icosahedron',kind:'assembly',
         view:{charge:'hyper'},read:'hyper-time-cube',madeOf:['base-chamber'],
         what:'Twelve new base Time Chambers on the corners of an icosahedron (a D20 die), 7 m from its centre, in six opposite pairs.',
-        how:'The basic layout holds all twelve chambers at their vertices. The drive begins in the Temporal Emitter, where all twelve centers slide radially in step.',
+        how:'It breathes two ways at once: the spheres inside every chamber swell and shrink in sync, and the twelve chambers slide ±0.25 m toward and away from the centre, all in step. At full stroke neighbours are still 7.1 m apart, so nothing touches.',
         numbers:[['Chambers','12'],['Opposite pairs','6'],['Radius','7 m'],['Across','18.6 m']]},
       {id:'emitter',see:'One modeled Temporal Emitter. The rings show a burst of the assumed wave.',name:'Temporal Emitter',line:'A Hyper Time Cube breathing as one',kind:'part',
-        view:{charge:'emitter'},read:'one-emitter',madeOf:['hyper-cube'],assumed:true,
+        view:{charge:'emitter',display:'pulse'},read:'one-emitter',madeOf:['hyper-cube'],assumed:true,
         what:'A Hyper Time Cube whose twelve chambers slide inward and outward in step. The spheres inside each chamber have their own breathing motion.',
         how:'The 4.47× RMS amplitude comes from the fixed-center approximation. This view shows the whole emitter as one point source to follow the outgoing wave.',
         numbers:[['Wave-model frequency','50 MHz'],['Nominal span','18.6 m'],['Fixed-center wave vs one chamber','4.47× RMS'],['Drive','prescribed Temporal Charge']]},
       {id:'temporal-laser',see:'48 emitters packed edge to edge on a hemispherical dish, all 48.1 m from the focus at its centre, drawn to scale. Brighter means stronger.',name:'Temporal Laser',line:'48 emitters on a dish',kind:'assembly',
-        view:{charge:'laser'},read:'temporal-laser',madeOf:['emitter'],
+        view:{charge:'laser',display:'beam'},read:'temporal-laser',madeOf:['emitter'],
         what:'48 Temporal Emitters, each 18.6 m across at nominal size, packed on a hemispherical dish 48.1 m in radius, with the focus at the dish’s centre.',
         how:'All 48 emitters pulse together, and equal path lengths bring the wave peaks together at the focus. Real emitters are too big for flat rings (those keep only 0.50× the focus); the dish keeps 0.86× of the compact point-source benchmark, and 66 emitters on a 57 m dish match it fully.',
         numbers:[['Emitters','48'],['Dish radius','48.1 m'],['Focus vs compact laser','0.86×'],['Full match','66 emitters']]},
       {id:'temporal-beam',see:'The dish firing. Press Fire pulse to watch the waves close in on the focus and travel on.',name:'Temporal Beam',line:'The laser firing',kind:'part',
-        view:{level:12,beam:'pulse'},read:'temporal-beam',madeOf:['temporal-laser'],
+        view:{level:12,beam:'pulse',display:'pulse'},read:'temporal-beam',madeOf:['temporal-laser'],
         what:'The stream of ripples a Temporal Laser sends out, squeezing into a 2.6 m spot at the focus and travelling on.',
         how:'The dish gives a localized focus. The sampled region behind it averages about 2% of focal intensity. Far away, about half the total power goes into the forward hemisphere.',
         numbers:[['Focus spot','2.6 m (half power)'],['Behind dish','2% of focal peak, sampled region'],['Frequency','50 MHz']]},
@@ -202,6 +202,8 @@
       const b=document.querySelector(`[data-beammode="${view.beam}"]`);if(b&&b.ariaPressed!=='true')b.click();
     }
     else setLevel(view.level);
+    // Wave steps open on the display their caption describes: the moving pulse, or the steady sustained beam.
+    if(view.display){const e=$('pulse-display');if(e.value!==view.display){e.value=view.display;fire('pulse-display');}}
     window.KIT_HIGHLIGHT=view.light||'';dispatchEvent(new Event('resize'));
     // The finished chamber's parts open full: waves in, room at its slowest.
     if(view.charge?.startsWith('calm-')){const id=current?.id;setTimeout(()=>{if(current?.id!==id)return;const r=$('phase');r.value=r.max;fire('phase','input');},400);}

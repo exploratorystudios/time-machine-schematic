@@ -31,7 +31,9 @@ const chamberBeam = (() => {
     const local=lab.chamberLocal(geometryTime,lab.research.s,selection.pattern);
     const chambers=directions.map((vertex,j)=>{
       const direction=directionAt(vertex,geometryTime,!control);
-      const stroke=selection.stationary?0:sign*lengthScale*(cosine[j]*Math.cos(angle)+sine[j]*Math.sin(angle));
+      // cornerStroke: every chamber slides toward and away from the centre in step (Level 15's breathing Hyper Time Cube).
+      const stroke=selection.stationary?0:selection.cornerStroke!=null?lengthScale*selection.cornerStroke*Math.sin(angle)
+        :sign*lengthScale*(cosine[j]*Math.cos(angle)+sine[j]*Math.sin(angle));
       const center=direction.map(v=>v*(radius+stroke));
       const sources=local.map(part=>{
         const p=part.p.map((v,axis)=>v*lengthScale+radius*direction[axis]);
@@ -55,7 +57,7 @@ const chamberBeam = (() => {
       }
       return loss;
     }
-    const differenceScale=lab.coefficient*mass/directions.length*study.maxStrokeM*lengthScale/radius**2;
+    const differenceScale=lab.coefficient*mass/directions.length*(selection.cornerStroke??study.maxStrokeM)*lengthScale/radius**2;
     return {chambers,probes,sample,radius,differenceScale};
   }
 
