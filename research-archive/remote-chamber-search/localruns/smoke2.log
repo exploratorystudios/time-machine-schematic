@@ -1,0 +1,6 @@
+pool: 598 symmetric sets (24766 positions); start design 5094 chambers in 124 sets; device cuda, phase dtype torch.float32
+resumed from ../../tests/temporal-field-lab/studies/gsculpt-g3-resume.json at gamma=7.68e-04 (x0.855 of flat), 5496 chambers
+flat start: ratio x0.0288 of the JS flat design [0.0 min]
+    remove 48 at 38.6 m -> ratio x1.042
+== gamma=8.83e-04: on arrival x0.481 -> adapted x1.11 of flat; lag/W 4.448e-48, power 1.072e+46 W, 5448 chambers, mass 700 Earths, core U 3.22e-04, largest shift 3.61 mm [7.1 min]
+done

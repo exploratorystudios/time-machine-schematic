@@ -1,0 +1,25 @@
+.experiment-controls { display:grid; grid-template-columns:minmax(13rem,.8fr) minmax(18rem,1.2fr) minmax(14rem,1fr); align-items:start; gap:1rem; margin-bottom:1rem; }
+.experiment-controls select,.experiment-controls input { width:100%; margin-top:.22rem; }
+.control-label { color:var(--muted); font-size:.86rem; margin-bottom:.22rem; }
+.study-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; }
+.study-options.drive-tools { grid-column:1/-1; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.modes { justify-content:start; }
+#orbit-scene { height:clamp(21rem,42vw,35rem); }
+#orbit-trace { height:clamp(12rem,22vw,18rem); margin-top:.75rem; }
+.drill-tools { margin:.6rem 0; }
+.orbit-readout dl { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:.55rem .85rem; margin:.8rem 0; }
+.orbit-readout :is(dt,dd) { border-top:1px solid var(--line); padding-top:.38rem; }
+.orbit-readout dt { color:var(--muted); font-size:.88rem; }
+.orbit-readout dd { margin:0; font-variant-numeric:tabular-nums; text-align:right; overflow-wrap:anywhere; }
+#status { color:var(--gold); }
+#status[data-passed=true] { color:#a8ebd1; }
+.rates { margin-top:1rem; }
+#results caption { text-align:left; color:var(--muted); margin:.2rem 0 .55rem; }
+#results tbody tr[data-current=true] { background:#21374a; }
+#results button { padding:.24rem .4rem; min-height:1.65rem; }
+@media(max-width:72rem) { .experiment-controls { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:41rem) {
+  .experiment-controls { grid-template-columns:1fr; }
+  .study-options.drive-tools { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #orbit-scene { height:20rem; }
+}

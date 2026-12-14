@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue]{hyperref}
+% Symbol key colors, the same palette the app uses (src/symbols/contract.ts).
+\definecolor{tmpal0}{HTML}{1D9E75}
+\definecolor{tmpal1}{HTML}{D85A30}
+\definecolor{tmpal2}{HTML}{378ADD}
+\definecolor{tmpal3}{HTML}{D4537E}
+\definecolor{tmpal4}{HTML}{BA7517}
+\definecolor{tmpal5}{HTML}{639922}
+\definecolor{tmpal6}{HTML}{7F77DD}
+\definecolor{tmpal7}{HTML}{E24B4A}
+\definecolor{tmgrey}{HTML}{888780}
+% \tmsymbol{<symbol id>}{<color>} binds a symbol; \sym{<symbol id>}{<tex>} colors it.
+\newcommand{\tmsymbol}[2]{\expandafter\def\csname tmsym@#1\endcsname{#2}}
+\newcommand{\sym}[2]{\ifcsname tmsym@#1\endcsname\textcolor{\csname tmsym@#1\endcsname}{#2}\else\textcolor{tmgrey}{#2}\fi}
+\InputIfFileExists{tmsymbols.tex}{}{}
+
+\title{Fixture paper}
+\author{A. Author}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A note in the temporal mechanics framework. Formulas transcribed from the research keep their symbol key colors through \texttt{\textbackslash{}sym}.
+\end{abstract}
+
+\section{Setup}
+
+Quantities computed from Austin's model are marked as computed; measured values are marked as measured. The two are never mixed.
+
+\section{Model}
+
+Paste formulas from the Research pages here. Each symbol is wrapped as \texttt{\textbackslash{}sym\{id\}\{tex\}} so it keeps its key color, as in this placeholder:
+
+\begin{equation}
+\sym{x}{x} = \sym{y}{y}
+\end{equation}
+
+\section{Plots}
+
+Insert stored plots from the plot library with Insert plot.
+
+\section{Discussion}
+
+What the model predicts and where it was checked.
+
+\bibliographystyle{plain}
+
+\bibliography{refs}
+
+\end{document}

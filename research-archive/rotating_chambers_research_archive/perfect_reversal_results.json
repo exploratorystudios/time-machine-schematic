@@ -1,0 +1,167 @@
+{
+  "model": "four-qubit driven finite closed system; prescribed piecewise constant Hamiltonians; all couplings illustrative",
+  "dt": 0.01,
+  "steps_each_way": 300,
+  "forward_clock_excitation": 0.12772130418866223,
+  "bath_reset_restoration_fidelity": 0.05832464215033882,
+  "protocols": {
+    "clock_only": {
+      "final_process_fidelity": 0.0019620983057722697,
+      "min_path_process_fidelity": 1.8378064651047093e-07,
+      "initial_state_fidelity": 0.009150356629220239,
+      "final_clock_excitation": 0.11409594921273528
+    },
+    "clock_and_bath": {
+      "final_process_fidelity": 0.00016254559872701645,
+      "min_path_process_fidelity": 0.00016254559872701645,
+      "initial_state_fidelity": 0.22885056489894867,
+      "final_clock_excitation": 0.48682810219596373
+    },
+    "all_terms": {
+      "final_process_fidelity": 0.9999999999999991,
+      "min_path_process_fidelity": 0.9999999999999982,
+      "initial_state_fidelity": 0.9999999999999938,
+      "final_clock_excitation": 0.9999999999999938
+    }
+  },
+  "trace": [
+    {
+      "t": 0.0,
+      "clock_excitation": 1.0
+    },
+    {
+      "t": 0.5,
+      "clock_excitation": 0.5327812114668872
+    },
+    {
+      "t": 1.0,
+      "clock_excitation": 0.3886150929044111
+    },
+    {
+      "t": 1.5,
+      "clock_excitation": 0.36632504886553685
+    },
+    {
+      "t": 2.0,
+      "clock_excitation": 0.1697369652659788
+    },
+    {
+      "t": 2.5,
+      "clock_excitation": 0.12216237257463908
+    },
+    {
+      "t": 3.0,
+      "clock_excitation": 0.12772130418866223
+    },
+    {
+      "t": 3.5,
+      "clock_only": 0.03794735919304962,
+      "clock_and_bath": 0.01039224152496616,
+      "all_terms": 0.12216237257463897
+    },
+    {
+      "t": 4.0,
+      "clock_only": 0.07823245524999642,
+      "clock_and_bath": 0.20544862063770591,
+      "all_terms": 0.16973696526597884
+    },
+    {
+      "t": 4.5,
+      "clock_only": 0.2573745903759978,
+      "clock_and_bath": 0.33985964976332866,
+      "all_terms": 0.36632504886553596
+    },
+    {
+      "t": 5.0,
+      "clock_only": 0.05607623929502459,
+      "clock_and_bath": 0.3515641275644937,
+      "all_terms": 0.3886150929044103
+    },
+    {
+      "t": 5.5,
+      "clock_only": 0.16983716238878246,
+      "clock_and_bath": 0.37893363705539745,
+      "all_terms": 0.532781211466883
+    },
+    {
+      "t": 6.0,
+      "clock_only": 0.11409594921273528,
+      "clock_and_bath": 0.48682810219596373,
+      "all_terms": 0.9999999999999938
+    }
+  ],
+  "messages": [
+    {
+      "bit": 0,
+      "restoration_fidelity": 0.9999999999999896,
+      "clock_excitation": 0.9999999999999896
+    },
+    {
+      "bit": 1,
+      "restoration_fidelity": 0.31813316649318524,
+      "clock_excitation": 0.6898139722233485
+    }
+  ],
+  "message_final_trace_distance": 0.8257522833797182,
+  "earlier_records": [
+    {
+      "bit": 0,
+      "earlier_record_probs": [
+        0.6113849070955782,
+        0.3886150929044089
+      ]
+    },
+    {
+      "bit": 1,
+      "earlier_record_probs": [
+        0.6113849070955814,
+        0.3886150929044089
+      ]
+    }
+  ],
+  "inversion_errors": [
+    {
+      "error": 0,
+      "final_process_fidelity": 0.9999999999999991,
+      "min_path_process_fidelity": 0.9999999999999982,
+      "initial_state_fidelity": 0.9999999999999938,
+      "final_clock_excitation": 0.9999999999999938
+    },
+    {
+      "error": 0.001,
+      "final_process_fidelity": 0.9999980164870385,
+      "min_path_process_fidelity": 0.9999980164870385,
+      "initial_state_fidelity": 0.9999979227239665,
+      "final_clock_excitation": 0.9999982325149598
+    },
+    {
+      "error": 0.01,
+      "final_process_fidelity": 0.9998015958834097,
+      "min_path_process_fidelity": 0.9998015958834097,
+      "initial_state_fidelity": 0.9997924090692771,
+      "final_clock_excitation": 0.9998235759338766
+    },
+    {
+      "error": 0.05,
+      "final_process_fidelity": 0.9950431084113655,
+      "min_path_process_fidelity": 0.9950431084113655,
+      "initial_state_fidelity": 0.9948332041866326,
+      "final_clock_excitation": 0.9956315812574718
+    },
+    {
+      "error": 0.1,
+      "final_process_fidelity": 0.9802716628137634,
+      "min_path_process_fidelity": 0.9802716628137634,
+      "initial_state_fidelity": 0.9795184276002821,
+      "final_clock_excitation": 0.9827919506702246
+    },
+    {
+      "error": 0.2,
+      "final_process_fidelity": 0.9229595416937529,
+      "min_path_process_fidelity": 0.9229595416937529,
+      "initial_state_fidelity": 0.9204687115715441,
+      "final_clock_excitation": 0.9339745986156962
+    }
+  ],
+  "unitarity_error": 7.508050344465273e-15
+}

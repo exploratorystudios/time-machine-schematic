@@ -1,0 +1,80 @@
+/* Time Machine Toolkit: the lab's engine with one component library instead of levels and a settings rail. */
+body.toolkit main.lab { grid-template-columns:17.5rem minmax(0,1fr) 20.5rem; grid-template-areas:"lib stage read" "rail stage read"; }
+body.toolkit .rail { display:none; }
+body.toolkit.kit-advanced .rail { display:grid; position:static; max-height:none; }
+body.toolkit .topbar .level-picker,
+body.toolkit #lab-analyses,
+body.toolkit #scope,
+body.toolkit #component,
+body.toolkit #navigation-path { display:none !important; }
+
+.kit-library { grid-area:lib; position:sticky; top:4.6rem; max-height:calc(100vh - 5.4rem); overflow:auto; padding:.75rem .7rem; }
+.kit-library h2 { font-size:.74rem; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:.9rem .3rem .35rem; }
+.kit-library h2:first-child { margin-top:.1rem; }
+.kit-library ol { list-style:none; margin:0; padding:0; display:grid; gap:.2rem; }
+.kit-item { width:100%; text-align:left; display:grid; grid-template-columns:1.35rem minmax(0,1fr); gap:.15rem .45rem; align-items:start;
+  background:transparent; border:1px solid transparent; border-radius:.6rem; padding:.42rem .5rem; color:var(--text); cursor:pointer; font:inherit; }
+.kit-item:hover { background:var(--raised); }
+.kit-item[aria-current="true"] { background:#1d3550; border-color:#4f86b8; }
+.kit-item .kit-icon { grid-row:span 2; width:1.35rem; height:1.35rem; border-radius:50%; display:grid; place-items:center; font-size:.7rem; font-weight:700;
+  background:#22384f; color:var(--blue); margin-top:.05rem; }
+.kit-item.assembly .kit-icon { background:#3a2f17; color:var(--gold); }
+.kit-item.final .kit-icon { background:#173a30; color:#99edc8; }
+.kit-item .kit-name { font-weight:650; font-size:.9rem; line-height:1.25; }
+.kit-item .kit-line { color:var(--muted); font-size:.76rem; line-height:1.3; }
+.kit-item.sub { margin-left:.9rem; width:calc(100% - .9rem); }
+.kit-library .kit-advanced-toggle { margin:1rem .3rem .2rem; width:calc(100% - .6rem); }
+
+.kit-info h2 { font-size:1.25rem; }
+.kit-info .kit-badges { display:flex; flex-wrap:wrap; gap:.35rem; margin:.45rem 0 .2rem; }
+.kit-badge { font-size:.72rem; padding:.12rem .5rem; border-radius:1rem; background:#22384f; color:var(--blue); }
+.kit-badge.assembly { background:#3a2f17; color:var(--gold); }
+.kit-badge.final { background:#173a30; color:#99edc8; }
+.kit-badge.assumed { background:#3b2233; color:#ffb3cf; }
+.kit-info p { font-size:.88rem; }
+.kit-info dl { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.25rem .8rem; margin:.7rem 0 .2rem; font-size:.84rem; }
+.kit-info dt { color:var(--muted); }
+.kit-info dd { margin:0; text-align:right; font-weight:650; font-variant-numeric:tabular-nums; }
+.kit-info h3 { font-size:.74rem; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:.85rem 0 .3rem; }
+.kit-chips { display:flex; flex-wrap:wrap; gap:.3rem; }
+.kit-chip { font:inherit; font-size:.78rem; padding:.18rem .55rem; border-radius:1rem; border:1px solid var(--line); background:var(--raised); color:var(--text); cursor:pointer; }
+.kit-chip:hover { border-color:#4f86b8; }
+.kit-info .kit-more { font-size:.8rem; margin-top:.7rem; }
+
+#kit-scene canvas { width:100%; aspect-ratio:16/10; display:block; border-radius:.7rem; background:#0a1420; }
+.kit-scene-controls { display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; margin-top:.6rem; }
+.kit-scene-controls label { display:flex; align-items:center; gap:.45rem; font-size:.85rem; color:var(--muted); }
+.kit-scene-controls output { color:var(--text); font-variant-numeric:tabular-nums; min-width:3.2rem; }
+body.toolkit.kit-own-scene #field,
+body.toolkit.kit-own-scene .phase-controls,
+body.toolkit.kit-own-scene .stage-tools,
+body.toolkit.kit-own-scene #map-note,
+body.toolkit.kit-own-scene .readouts > aside { display:none !important; }
+
+@media(max-width:80rem) { body.toolkit main.lab { grid-template-columns:15.5rem minmax(0,1fr); grid-template-areas:"lib stage" "rail read"; } }
+@media(max-width:56rem) { body.toolkit main.lab { grid-template-columns:1fr; grid-template-areas:"lib" "stage" "read" "rail"; }
+  .kit-library { position:static; max-height:none; } }
+
+/* One look for every step: the toolkit's header, the picture, play bar, a short caption, and Previous / Next.
+   The lab's own titles, layer switches, long notes and clock panels appear only with "Show lab details". */
+.kit-stage-head { margin-bottom:.7rem; }
+.kit-stage-head .kit-step { margin:0; font-size:.74rem; text-transform:uppercase; letter-spacing:.09em; color:var(--gold); }
+.kit-stage-head h2 { font-size:1.45rem; margin:.1rem 0 .1rem; }
+.kit-stage-head p { margin:0; }
+.kit-caption { margin:.7rem 0 0; font-size:.92rem; color:var(--text); line-height:1.45; }
+.kit-steps { display:flex; justify-content:space-between; gap:.8rem; margin-top:.8rem; }
+.kit-steps button { font:inherit; font-size:.88rem; padding:.5rem .85rem; border-radius:.6rem; border:1px solid var(--line); background:var(--raised); color:var(--text); cursor:pointer; max-width:48%; }
+.kit-steps button:hover:not(:disabled) { border-color:#4f86b8; }
+.kit-steps button:disabled { visibility:hidden; }
+.kit-steps #kit-next { margin-left:auto; background:#1d3550; border-color:#4f86b8; }
+body.toolkit:not(.kit-advanced) .stage > .panel-heading,
+body.toolkit:not(.kit-advanced) #map-note,
+body.toolkit:not(.kit-advanced) #stasis-ranking,
+body.toolkit:not(.kit-advanced) .readouts > aside { display:none !important; }
+.kit-item .kit-icon { font-size:.72rem; }
+
+/* The view switches stay with the picture: the lab's own layer buttons, View menu, and mirrored display menus. */
+body.toolkit .stage-tools { flex-wrap:wrap; row-gap:.5rem; }
+.kit-display { display:flex; flex-wrap:wrap; gap:.4rem .8rem; align-items:center; }
+.kit-display label { display:flex; align-items:center; gap:.4rem; font-size:.85rem; color:var(--muted); }
+.kit-display label[hidden] { display:none; }

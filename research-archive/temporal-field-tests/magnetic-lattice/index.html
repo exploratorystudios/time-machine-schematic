@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Magnetic lattice test</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0b1420;
+    --panel: #121f2e;
+    --line: #304353;
+    --text: #edf4ff;
+    --muted: #b5c7da;
+    --accent: #88dccb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(80rem 40rem at 20% -22rem, #3a5268, var(--bg));
+    color: var(--text);
+    font: 1rem/1.55 system-ui, sans-serif;
+  }
+  main { max-width: 82rem; margin: auto; padding: clamp(1rem, 4vw, 3.5rem); }
+  h1, h2, h3 { margin: 0; line-height: 1.16; letter-spacing: -.025em; }
+  h1 { font-size: clamp(2.35rem, 6vw, 4.5rem); }
+  h2 { font-size: clamp(1.45rem, 3vw, 2rem); }
+  h3 { font-size: 1.1rem; }
+  p { margin: .55rem 0 0; }
+  header > p { max-width: 62ch; color: var(--muted); }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  .setup { display: flex; flex-wrap: wrap; gap: .65rem 1.7rem; margin: 1.35rem 0 1.6rem; }
+  dt { font-size: .87rem; color: var(--muted); }
+  dd { margin: .08rem 0 0; font-variant-numeric: tabular-nums; font-weight: 650; }
+  .transport {
+    display: grid; grid-template-columns: auto minmax(7rem,1fr) auto; gap: .8rem;
+    align-items: center; padding: .85rem; background: var(--panel);
+    border: 1px solid var(--line); border-radius: .8rem;
+  }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+  button, select {
+    font: inherit; font-weight: 650; color: var(--text); background: #203249;
+    border: 1px solid #536d84; border-radius: .5rem; cursor: pointer;
+    min-height: 2.5rem; padding: .38rem .73rem;
+  }
+  #play { min-width: 5.2rem; background: var(--accent); color: #10231f; border-color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .timeline { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: .6rem; }
+  input[type=range] { width: 100%; accent-color: var(--accent); min-width: 0; }
+  output { min-width: 6.5rem; font-size: .9rem; text-align: right; font-variant-numeric: tabular-nums; }
+  .cases { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-top: 1rem; }
+  .case { border: 1px solid var(--line); border-top: 3px solid var(--case-color); border-radius: .8rem; background: var(--panel); overflow: hidden; }
+  .case header { padding: .95rem .95rem .65rem; }
+  .case header p, .note { color: var(--muted); font-size: .9rem; }
+  .ring { display: block; width: 100%; height: clamp(14rem, 23vw, 20rem); background: #0a141f; }
+  .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; padding: .85rem .95rem 1rem; margin: 0; }
+  .case-state { padding: 0 .95rem .9rem; min-height: 2.42rem; color: var(--case-color); font-size: .87rem; }
+  .wide { border: 1px solid var(--line); border-radius: .8rem; background: var(--panel); margin: 1.25rem 0; padding: clamp(.85rem, 2.2vw, 1.45rem); }
+  #chart { width: 100%; height: 16rem; display: block; margin-top: .75rem; }
+  .legend { display: flex; flex-wrap: wrap; gap: .45rem 1.15rem; margin-top: .7rem; font-size: .88rem; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: .45rem; }
+  .legend i { display: inline-block; width: 1.65rem; border-top: 2px solid var(--case-color); }
+  .legend i.dotted { border-top-style: dashed; }
+  .findings { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25rem; margin-top: .85rem; }
+  .findings p { font-size: .94rem; color: var(--muted); }
+  summary { font-weight: 700; cursor: pointer; }
+  details p { max-width: 83ch; color: var(--muted); margin-top: .85rem; }
+  footer { display: flex; flex-wrap: wrap; gap: .35rem 1rem; font-size: .89rem; padding-bottom: 1rem; }
+  @media (max-width: 56rem) { .transport { grid-template-columns: 1fr auto; } .timeline { grid-column: 1/-1; grid-row: 2; } }
+  @media (max-width: 37rem) { .transport { grid-template-columns: 1fr; } .timeline { grid-row: auto; } }
+  @media (max-width: 44rem) {
+    .cases, .findings { grid-template-columns: 1fr; }
+    .ring { height: min(65vw, 20rem); }
+    .findings { gap: .9rem; }
+  }
+</style>
+<script src="simulation-data.js" defer></script>
+<script src="animation.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Magnetic lattice test</h1>
+    <p>Seven planet-sized lattices share an orbit. One starts <span id="start-nudge">300</span> km farther out. Watch what happens to the gaps in three versions of the same experiment.</p>
+    <p><a href="outside-field.html">Explore the exterior clock-rate field</a></p>
+    <dl class="setup">
+      <div><dt>Orbital radius</dt><dd id="radius"></dd></div>
+      <div><dt>Center mass / lattice mass</dt><dd id="mass-ratio"></dd></div>
+      <div><dt>Gravity-only orbit</dt><dd id="period"></dd></div>
+      <div><dt>Undisturbed neighbor distance</dt><dd id="spacing"></dd></div>
+    </dl>
+  </header>
+
+  <section aria-label="Synchronized orbit animations">
+    <div class="transport">
+      <div class="controls">
+        <button id="play" type="button">Play</button>
+        <button id="reset" type="button">Restart</button>
+      </div>
+      <div class="timeline">
+        <input id="time" type="range" min="0" max="18" value="0" step="any" aria-label="Time in reference orbits">
+        <output id="time-readout" for="time"></output>
+      </div>
+      <div class="controls">
+        <select id="nudge" aria-label="Starting outward nudge">
+          <option value="large">300 km nudge</option>
+          <option value="small">30 km nudge</option>
+        </select>
+        <select id="frame" aria-label="Camera reference frame">
+          <option value="rotating">Rotating view</option>
+          <option value="inertial">Inertial view</option>
+        </select>
+      </div>
+    </div>
+    <div class="cases" id="cases"></div>
+    <p class="note">The diamond marks a clock held in a gap. The rotating view holds the original slots in place so changes in spacing are easy to see.</p>
+  </section>
+
+  <section class="wide" aria-labelledby="error-heading">
+    <h2 id="error-heading">How far the spacing drifts</h2>
+    <p class="note">Largest error between original neighbors, as a percentage of the target separation. Log scale.</p>
+    <canvas id="chart" aria-label="Logarithmic spacing error curves for the three cases" role="img"></canvas>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section class="wide" aria-labelledby="findings-heading">
+    <h2 id="findings-heading">What happened</h2>
+    <div class="findings" id="findings"></div>
+  </section>
+
+  <details class="wide">
+    <summary>Model and numerical checks</summary>
+    <p>I set the central mass to 136 times one lattice mass. That puts this equal-mass, planar ring just below the gravity-only stability threshold of about 140. The circular speed accounts for the inward pull of all the bodies, including the neighboring lattices. The center body is free to recoil. The integrations stop at the first overlap of two body envelopes.</p>
+    <p>The magnetic feedback requests repulsion equal to 3.5% of each neighbor pair’s mutual gravity. Each link is capped at the best-case axial force of two aligned dipoles, which falls as the inverse fourth power of separation. The idealized run gives each link an independent actuator. Coil geometry, power, magnetic torques, interactions across other links, and out-of-plane motion are outside this test.</p>
+    <p>The gap clock follows a specified circular path at the ring radius, halfway between two nominal slots. The readout combines gravitational potential and speed relative to a clock at rest far away, using the weak-field approximation. Following that path would require support. The accumulated lag is integrated over the simulated trip.</p>
+    <p id="convergence"></p>
+  </details>
+
+  <footer>
+    <a href="simulate.py">Simulation source</a>
+    <a href="https://arxiv.org/html/astro-ph/0606510v2#S9">Maxwell ring stability</a>
+    <a href="https://www.niac.usra.edu/files/studies/final_report/793Miller.pdf#page=22">Dipole force model</a>
+    <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html">Jupiter field benchmark</a>
+  </footer>
+</main>
+<template id="case-template">
+  <article class="case">
+    <header><h3></h3><p></p></header>
+    <canvas class="ring" role="img"></canvas>
+    <dl class="metrics">
+      <div><dt>Spacing error</dt><dd data-metric="error"></dd></div>
+      <div><dt>Closest linked gap</dt><dd data-metric="gap"></dd></div>
+      <div><dt>Clock lag per hour</dt><dd data-metric="rate"></dd></div>
+      <div><dt>Accumulated clock lag</dt><dd data-metric="lag"></dd></div>
+    </dl>
+    <div class="case-state"></div>
+  </article>
+</template>
+</body>
+</html>

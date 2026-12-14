@@ -1,0 +1,9 @@
+2403 candidate sets (grid 1.4 m to 40 m), budget 1000000000000 Earths; precomputing...
+lag samples: 5656 in one wedge
+precompute 75 s
+calibrated on the earlier design (123 Earths). Cross-check on one set: lag proxy/exact = 1.033, mass proxy/exact = 1.023
+bare lasers: ratio 1.00
+step 1: add 48 at 25.3 m → 48 chambers, lag per watt 1.131e-52 (today 1.209e-47), mass ≈ 0.000565 Earths [1.5 min]
+step 2: remove 48 at 25.3 m → 0 chambers, lag per watt 1.130e-52 (today 1.209e-47), mass ≈ 0.00 Earths [1.5 min]
+step 3: nothing improves within budget; stopping
+done

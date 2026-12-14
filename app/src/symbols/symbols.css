@@ -1,0 +1,35 @@
+/* Operators gray in formulas, matching the code view's operators. */
+.tm-tex .katex .mbin,
+.tm-tex .katex .mrel,
+.tm-tex .katex .mop,
+.tm-tex .katex .mpunct,
+.tm-code .tm-op {
+  color: #888780;
+}
+.tm-tex [data-sym] .mbin,
+.tm-tex [data-sym] .mrel,
+.tm-tex [data-sym] .mop {
+  color: inherit;
+}
+.tm-tex [data-sym] {
+  cursor: default;
+  border-radius: 3px;
+}
+.tm-hot {
+  outline: 1.5px solid currentColor;
+  outline-offset: 1px;
+  border-radius: 3px;
+}
+.tm-code .tm-kw {
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+.tm-code .tm-str,
+.tm-code .tm-num {
+  color: color-mix(in oklch, var(--ink-muted) 80%, transparent);
+}
+.tm-code .tm-cm {
+  color: var(--ink-muted);
+  font-style: italic;
+  opacity: 0.8;
+}

@@ -1,0 +1,1058 @@
+{
+  "bits": [
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "off": 3.5,
+  "kappa": 0.15,
+  "model": "Original chamber Hamiltonian plus illustrative damped coherent signal port and weak-readout Bloch operation probe.",
+  "runs": [
+    {
+      "target": 0,
+      "dt": 0.0005,
+      "firstNegative": null,
+      "peak": 19.999639573466624,
+      "phaseOff": 3.5760339775667505,
+      "phaseEnd": 19.999639573466624,
+      "probeDifferenceOff": 0.6035809355628107,
+      "probeDifferenceEnd": 1.7807959979901054,
+      "modeDifferenceEnd": 0.006825278215340414,
+      "inputEnergy": 0.07031249999999997,
+      "postOffResidualEnergy": 0.0005069405475349264,
+      "bestReverseWaveformOverlap": {
+        "fidelity": 0.031175528360868576,
+        "start": 10.8
+      },
+      "returnRows": [
+        {
+          "original": 0.8,
+          "later": 3.5,
+          "phaseError": 2.750611348191644,
+          "modeDistance": 0.8836986090270795,
+          "probeDistance": 0.6793929878575132,
+          "probeDistanceFromNoTransmission": 0.6035809355628107
+        },
+        {
+          "original": 1.4,
+          "later": 3.5,
+          "phaseError": 2.1070210505955043,
+          "modeDistance": 0.4091779700305425,
+          "probeDistance": 1.1629310996333815,
+          "probeDistanceFromNoTransmission": 0.6035809355628107
+        },
+        {
+          "original": 2,
+          "later": 3.5,
+          "phaseError": 1.574715588899096,
+          "modeDistance": 1.1581478528836835,
+          "probeDistance": 1.9221736006122891,
+          "probeDistanceFromNoTransmission": 0.6035809355628107
+        },
+        {
+          "original": 2.6,
+          "later": 3.5,
+          "phaseError": 0.9074978237610858,
+          "modeDistance": 0.3451200550592,
+          "probeDistance": 0.39048441938332784,
+          "probeDistanceFromNoTransmission": 0.6035809355628107
+        },
+        {
+          "original": 3.2,
+          "later": 3.5,
+          "phaseError": 0.3511207718917344,
+          "modeDistance": 1.0368949991251553,
+          "probeDistance": 1.5787797176853333,
+          "probeDistanceFromNoTransmission": 0.6035809355628107
+        }
+      ],
+      "trace": [
+        {
+          "t": 0,
+          "phase": 0,
+          "controlPhase": 0,
+          "outputResidual": 0,
+          "memoryDifference": 0
+        },
+        {
+          "t": 0.5,
+          "phase": 0.5763944041000468,
+          "controlPhase": 0.5763944041000468,
+          "outputResidual": 0,
+          "memoryDifference": 0
+        },
+        {
+          "t": 1,
+          "phase": 0.9988152285249919,
+          "controlPhase": 0.9999999999999964,
+          "outputResidual": 0.052052029247684,
+          "memoryDifference": 0.05540248474436096
+        },
+        {
+          "t": 1.5,
+          "phase": 1.5772904424221372,
+          "controlPhase": 1.5763944041000386,
+          "outputResidual": 0.18875450737252158,
+          "memoryDifference": 0.14091359152544142
+        },
+        {
+          "t": 2,
+          "phase": 2.0013183886676544,
+          "controlPhase": 1.9999999999999896,
+          "outputResidual": 0.2442973887061857,
+          "memoryDifference": 0.15135220524740212
+        },
+        {
+          "t": 2.5,
+          "phase": 2.5768436820352307,
+          "controlPhase": 2.576394404100041,
+          "outputResidual": 0.17649093109077255,
+          "memoryDifference": 0.2480099721435777
+        },
+        {
+          "t": 3,
+          "phase": 2.998288607763437,
+          "controlPhase": 2.99999999999999,
+          "outputResidual": 0.0827967426071903,
+          "memoryDifference": 0.46542248914408646
+        },
+        {
+          "t": 3.5,
+          "phase": 3.5760339775667505,
+          "controlPhase": 3.5763944041000397,
+          "outputResidual": 0.009111825833145645,
+          "memoryDifference": 0.6035809355628107
+        },
+        {
+          "t": 4,
+          "phase": 3.9996395734666987,
+          "controlPhase": 3.9999999999999853,
+          "outputResidual": 0.008776459777728982,
+          "memoryDifference": 0.7003074525848756
+        },
+        {
+          "t": 4.5,
+          "phase": 4.576033977566746,
+          "controlPhase": 4.576394404100033,
+          "outputResidual": 0.008453437065258874,
+          "memoryDifference": 0.7838305534005973
+        },
+        {
+          "t": 5,
+          "phase": 4.999639573466688,
+          "controlPhase": 4.99999999999998,
+          "outputResidual": 0.008142303391810853,
+          "memoryDifference": 0.8663357735043867
+        },
+        {
+          "t": 5.5,
+          "phase": 5.576033977566728,
+          "controlPhase": 5.576394404100026,
+          "outputResidual": 0.007842621174379913,
+          "memoryDifference": 0.9433347008289804
+        },
+        {
+          "t": 6,
+          "phase": 5.999639573466669,
+          "controlPhase": 5.999999999999965,
+          "outputResidual": 0.007553968935461387,
+          "memoryDifference": 1.0110555962211745
+        },
+        {
+          "t": 6.5,
+          "phase": 6.576033977566715,
+          "controlPhase": 6.576394404100015,
+          "outputResidual": 0.007275940710272298,
+          "memoryDifference": 1.0810096864575598
+        },
+        {
+          "t": 7,
+          "phase": 6.999639573466663,
+          "controlPhase": 6.999999999999958,
+          "outputResidual": 0.00700814547579965,
+          "memoryDifference": 1.1370252242320993
+        },
+        {
+          "t": 7.5,
+          "phase": 7.576033977566707,
+          "controlPhase": 7.576394404100001,
+          "outputResidual": 0.00675020660086413,
+          "memoryDifference": 1.1964420221711347
+        },
+        {
+          "t": 8,
+          "phase": 7.999639573466653,
+          "controlPhase": 7.9999999999999485,
+          "outputResidual": 0.006501761316413827,
+          "memoryDifference": 1.2477429223724936
+        },
+        {
+          "t": 8.5,
+          "phase": 8.576033977566693,
+          "controlPhase": 8.576394404099984,
+          "outputResidual": 0.006262460205322395,
+          "memoryDifference": 1.293978970270532
+        },
+        {
+          "t": 9,
+          "phase": 8.999639573466647,
+          "controlPhase": 8.999999999999929,
+          "outputResidual": 0.006031966710965052,
+          "memoryDifference": 1.3425593262689717
+        },
+        {
+          "t": 9.5,
+          "phase": 9.576033977566697,
+          "controlPhase": 9.576394404099965,
+          "outputResidual": 0.005809956663879074,
+          "memoryDifference": 1.3806347135881525
+        },
+        {
+          "t": 10,
+          "phase": 9.999639573466656,
+          "controlPhase": 9.999999999999915,
+          "outputResidual": 0.0055961178258485235,
+          "memoryDifference": 1.419957549018068
+        },
+        {
+          "t": 10.5,
+          "phase": 10.576033977566688,
+          "controlPhase": 10.576394404099956,
+          "outputResidual": 0.005390149450764725,
+          "memoryDifference": 1.4579227281928504
+        },
+        {
+          "t": 11,
+          "phase": 10.999639573466643,
+          "controlPhase": 10.99999999999991,
+          "outputResidual": 0.005191761861657075,
+          "memoryDifference": 1.4869570909124872
+        },
+        {
+          "t": 11.5,
+          "phase": 11.576033977566688,
+          "controlPhase": 11.576394404099954,
+          "outputResidual": 0.005000676043284422,
+          "memoryDifference": 1.5182654677416685
+        },
+        {
+          "t": 12,
+          "phase": 11.99963957346664,
+          "controlPhase": 11.999999999999908,
+          "outputResidual": 0.004816623249722308,
+          "memoryDifference": 1.5479372647987522
+        },
+        {
+          "t": 12.5,
+          "phase": 12.576033977566675,
+          "controlPhase": 12.57639440409995,
+          "outputResidual": 0.004639344626396114,
+          "memoryDifference": 1.5701863259815174
+        },
+        {
+          "t": 13,
+          "phase": 12.999639573466629,
+          "controlPhase": 12.999999999999906,
+          "outputResidual": 0.004468590846027355,
+          "memoryDifference": 1.594652544347764
+        },
+        {
+          "t": 13.5,
+          "phase": 13.57603397756667,
+          "controlPhase": 13.576394404099942,
+          "outputResidual": 0.004304121757971872,
+          "memoryDifference": 1.6186843376263673
+        },
+        {
+          "t": 14,
+          "phase": 13.999639573466613,
+          "controlPhase": 13.999999999999893,
+          "outputResidual": 0.004145706050468416,
+          "memoryDifference": 1.6360529460327826
+        },
+        {
+          "t": 14.5,
+          "phase": 14.576033977566643,
+          "controlPhase": 14.576394404099931,
+          "outputResidual": 0.003993120925322313,
+          "memoryDifference": 1.6536784627275112
+        },
+        {
+          "t": 15,
+          "phase": 14.9996395734666,
+          "controlPhase": 14.99999999999989,
+          "outputResidual": 0.003846151784553978,
+          "memoryDifference": 1.6731751877216845
+        },
+        {
+          "t": 15.5,
+          "phase": 15.576033977566643,
+          "controlPhase": 15.576394404099936,
+          "outputResidual": 0.0037045919285890656,
+          "memoryDifference": 1.6879189389982887
+        },
+        {
+          "t": 16,
+          "phase": 15.999639573466613,
+          "controlPhase": 15.999999999999895,
+          "outputResidual": 0.0035682422655501722,
+          "memoryDifference": 1.6999436170299924
+        },
+        {
+          "t": 16.5,
+          "phase": 16.576033977566667,
+          "controlPhase": 16.576394404099943,
+          "outputResidual": 0.003436911031252887,
+          "memoryDifference": 1.7149290744054255
+        },
+        {
+          "t": 17,
+          "phase": 16.999639573466634,
+          "controlPhase": 16.999999999999908,
+          "outputResidual": 0.003310413519505792,
+          "memoryDifference": 1.728215212082788
+        },
+        {
+          "t": 17.5,
+          "phase": 17.576033977566684,
+          "controlPhase": 17.57639440409995,
+          "outputResidual": 0.003188571822335317,
+          "memoryDifference": 1.7370380337410627
+        },
+        {
+          "t": 18,
+          "phase": 17.99963957346663,
+          "controlPhase": 17.999999999999893,
+          "outputResidual": 0.0030712145797752075,
+          "memoryDifference": 1.7468961898466502
+        },
+        {
+          "t": 18.5,
+          "phase": 18.57603397756668,
+          "controlPhase": 18.576394404099936,
+          "outputResidual": 0.0029581767388617815,
+          "memoryDifference": 1.7584766061337487
+        },
+        {
+          "t": 19,
+          "phase": 18.99963957346663,
+          "controlPhase": 18.999999999999897,
+          "outputResidual": 0.002849299321503171,
+          "memoryDifference": 1.7670245641798308
+        },
+        {
+          "t": 19.5,
+          "phase": 19.576033977566677,
+          "controlPhase": 19.576394404099943,
+          "outputResidual": 0.002744429200887356,
+          "memoryDifference": 1.7727846233519575
+        },
+        {
+          "t": 20,
+          "phase": 19.999639573466624,
+          "controlPhase": 19.999999999999883,
+          "outputResidual": 0.0026434188861245637,
+          "memoryDifference": 1.7807959979901054
+        }
+      ]
+    },
+    {
+      "target": 8,
+      "dt": 0.0005,
+      "firstNegative": 5.6225000000000005,
+      "peak": 5.341690982957653,
+      "phaseOff": 3.5760339775667505,
+      "phaseEnd": -7.842733756517881,
+      "probeDifferenceOff": 0.6035809355628107,
+      "probeDifferenceEnd": 0.9315251734043865,
+      "modeDifferenceEnd": 0.00743948180445952,
+      "inputEnergy": 0.07031249999999997,
+      "postOffResidualEnergy": 0.0004981791307616469,
+      "bestReverseWaveformOverlap": {
+        "fidelity": 0.3259828975515129,
+        "start": 4.0600000000000005
+      },
+      "returnRows": [
+        {
+          "original": 0.8,
+          "later": 12.9105,
+          "phaseError": 0.0002487522448948454,
+          "modeDistance": 0.40972436270892487,
+          "probeDistance": 1.3084210929305422,
+          "probeDistanceFromNoTransmission": 0.9245933924420732
+        },
+        {
+          "original": 1.4,
+          "later": 12.317,
+          "phaseError": 0.00020824891352710928,
+          "modeDistance": 0.37787937304033425,
+          "probeDistance": 0.1072570298856691,
+          "probeDistanceFromNoTransmission": 0.9231329452630104
+        },
+        {
+          "original": 2,
+          "later": 11.7365,
+          "phaseError": 0.00029854700888476415,
+          "modeDistance": 0.3335194406156402,
+          "probeDistance": 0.5577462878561179,
+          "probeDistanceFromNoTransmission": 0.9201630799634599
+        },
+        {
+          "original": 2.6,
+          "later": 11.0315,
+          "phaseError": 0.00016307216400379687,
+          "modeDistance": 0.33023526141288284,
+          "probeDistance": 1.5676846900353707,
+          "probeDistanceFromNoTransmission": 0.9197566861404303
+        },
+        {
+          "original": 3.2,
+          "later": 10.5815,
+          "phaseError": 0.000019526207977627053,
+          "modeDistance": 0.2834186228296645,
+          "probeDistance": 1.4618517822468886,
+          "probeDistanceFromNoTransmission": 0.9152567446903521
+        }
+      ],
+      "trace": [
+        {
+          "t": 0,
+          "phase": 0,
+          "controlPhase": 0,
+          "outputResidual": 0,
+          "memoryDifference": 0
+        },
+        {
+          "t": 0.5,
+          "phase": 0.5763944041000468,
+          "controlPhase": 0.5763944041000468,
+          "outputResidual": 0,
+          "memoryDifference": 0
+        },
+        {
+          "t": 1,
+          "phase": 0.9988152285249919,
+          "controlPhase": 0.9999999999999964,
+          "outputResidual": 0.052052029247684,
+          "memoryDifference": 0.05540248474436096
+        },
+        {
+          "t": 1.5,
+          "phase": 1.5772904424221372,
+          "controlPhase": 1.5763944041000386,
+          "outputResidual": 0.18875450737252158,
+          "memoryDifference": 0.14091359152544142
+        },
+        {
+          "t": 2,
+          "phase": 2.0013183886676544,
+          "controlPhase": 1.9999999999999896,
+          "outputResidual": 0.2442973887061857,
+          "memoryDifference": 0.15135220524740212
+        },
+        {
+          "t": 2.5,
+          "phase": 2.5768436820352307,
+          "controlPhase": 2.576394404100041,
+          "outputResidual": 0.17649093109077255,
+          "memoryDifference": 0.2480099721435777
+        },
+        {
+          "t": 3,
+          "phase": 2.998288607763437,
+          "controlPhase": 2.99999999999999,
+          "outputResidual": 0.0827967426071903,
+          "memoryDifference": 0.46542248914408646
+        },
+        {
+          "t": 3.5,
+          "phase": 3.5760339775667505,
+          "controlPhase": 3.5763944041000397,
+          "outputResidual": 0.009111825833145645,
+          "memoryDifference": 0.6035809355628107
+        },
+        {
+          "t": 4,
+          "phase": 3.9886024834628753,
+          "controlPhase": 3.9889629099961654,
+          "outputResidual": 0.008755033239761102,
+          "memoryDifference": 0.700271536734076
+        },
+        {
+          "t": 4.5,
+          "phase": 4.501948098212473,
+          "controlPhase": 4.50230852474576,
+          "outputResidual": 0.00843078653630541,
+          "memoryDifference": 0.7860068954785456
+        },
+        {
+          "t": 5,
+          "phase": 4.777964874181986,
+          "controlPhase": 4.778325300715273,
+          "outputResidual": 0.008023816301130308,
+          "memoryDifference": 0.8474273653578606
+        },
+        {
+          "t": 5.5,
+          "phase": 5.109848129359286,
+          "controlPhase": 5.11020855589257,
+          "outputResidual": 0.007788094347450127,
+          "memoryDifference": 0.8438690100388009
+        },
+        {
+          "t": 6,
+          "phase": 5.19036757333777,
+          "controlPhase": 5.190727999871049,
+          "outputResidual": 0.007353758756673179,
+          "memoryDifference": 0.8767958479101439
+        },
+        {
+          "t": 6.5,
+          "phase": 5.324656275602125,
+          "controlPhase": 5.325016702135406,
+          "outputResidual": 0.007205353362139477,
+          "memoryDifference": 0.8704338176883949
+        },
+        {
+          "t": 7,
+          "phase": 5.2204637753598115,
+          "controlPhase": 5.220824201893095,
+          "outputResidual": 0.006766626820773544,
+          "memoryDifference": 0.8953045484595844
+        },
+        {
+          "t": 7.5,
+          "phase": 5.182329533563892,
+          "controlPhase": 5.1826899600971785,
+          "outputResidual": 0.006678242788323669,
+          "memoryDifference": 0.8959160672011529
+        },
+        {
+          "t": 8,
+          "phase": 4.9252710082067805,
+          "controlPhase": 4.925631434740066,
+          "outputResidual": 0.00625370076126966,
+          "memoryDifference": 0.9019689884803417
+        },
+        {
+          "t": 8.5,
+          "phase": 4.749455067305591,
+          "controlPhase": 4.749815493838874,
+          "outputResidual": 0.006202361727454547,
+          "memoryDifference": 0.9023818373904552
+        },
+        {
+          "t": 9,
+          "phase": 4.373228119335063,
+          "controlPhase": 4.373588545868342,
+          "outputResidual": 0.005794474716596757,
+          "memoryDifference": 0.9054917095622236
+        },
+        {
+          "t": 9.5,
+          "phase": 4.091878997309161,
+          "controlPhase": 4.0922394238424324,
+          "outputResidual": 0.005769837275670518,
+          "memoryDifference": 0.9101656139390798
+        },
+        {
+          "t": 10,
+          "phase": 3.6256275131891478,
+          "controlPhase": 3.6259879397224175,
+          "outputResidual": 0.0053776258482047005,
+          "memoryDifference": 0.9092105825739997
+        },
+        {
+          "t": 10.5,
+          "phase": 3.265595388023888,
+          "controlPhase": 3.26595581455716,
+          "outputResidual": 0.00537219556232695,
+          "memoryDifference": 0.9156218359534676
+        },
+        {
+          "t": 11,
+          "phase": 2.7325880712449173,
+          "controlPhase": 2.7329484977781897,
+          "outputResidual": 0.005002798091001348,
+          "memoryDifference": 0.9201495008499533
+        },
+        {
+          "t": 11.5,
+          "phase": 2.3144176125620572,
+          "controlPhase": 2.314778039095333,
+          "outputResidual": 0.005007683537858041,
+          "memoryDifference": 0.9184923778331401
+        },
+        {
+          "t": 12,
+          "phase": 1.732436755980233,
+          "controlPhase": 1.7327971825135062,
+          "outputResidual": 0.004659179495214829,
+          "memoryDifference": 0.9158412119150842
+        },
+        {
+          "t": 12.5,
+          "phase": 1.2718486638591935,
+          "controlPhase": 1.2722090903924679,
+          "outputResidual": 0.004669420948666179,
+          "memoryDifference": 0.9210297828027724
+        },
+        {
+          "t": 13,
+          "phase": 0.6541640162516076,
+          "controlPhase": 0.6545244427848823,
+          "outputResidual": 0.004342084670806488,
+          "memoryDifference": 0.9250785050487753
+        },
+        {
+          "t": 13.5,
+          "phase": 0.1627928502321709,
+          "controlPhase": 0.16315327676544517,
+          "outputResidual": 0.004356247258316031,
+          "memoryDifference": 0.924888075776073
+        },
+        {
+          "t": 14,
+          "phase": -0.4807240760778211,
+          "controlPhase": -0.4803636495445451,
+          "outputResidual": 0.004052466100818285,
+          "memoryDifference": 0.9246437057387858
+        },
+        {
+          "t": 14.5,
+          "phase": -0.9942906136717824,
+          "controlPhase": -0.9939301871385045,
+          "outputResidual": 0.0040682858374209725,
+          "memoryDifference": 0.9241601322768178
+        },
+        {
+          "t": 15,
+          "phase": -1.6562828540427843,
+          "controlPhase": -1.6559224275095072,
+          "outputResidual": 0.0037823200826268104,
+          "memoryDifference": 0.9245620569582171
+        },
+        {
+          "t": 15.5,
+          "phase": -2.1859590573037226,
+          "controlPhase": -2.1855986307704423,
+          "outputResidual": 0.003796642591558015,
+          "memoryDifference": 0.9271641310090046
+        },
+        {
+          "t": 16,
+          "phase": -2.8615881020852387,
+          "controlPhase": -2.8612276755519597,
+          "outputResidual": 0.003526931171334249,
+          "memoryDifference": 0.9288208137079778
+        },
+        {
+          "t": 16.5,
+          "phase": -3.402844026256749,
+          "controlPhase": -3.4024835997234666,
+          "outputResidual": 0.003544830032032768,
+          "memoryDifference": 0.9296001276253884
+        },
+        {
+          "t": 17,
+          "phase": -4.087973023446036,
+          "controlPhase": -4.0876125969127495,
+          "outputResidual": 0.003296971018818747,
+          "memoryDifference": 0.9298222193760481
+        },
+        {
+          "t": 17.5,
+          "phase": -4.6374356273749555,
+          "controlPhase": -4.637075200841669,
+          "outputResidual": 0.003311316719967129,
+          "memoryDifference": 0.9313727412199895
+        },
+        {
+          "t": 18,
+          "phase": -5.329629682495335,
+          "controlPhase": -5.329269255962043,
+          "outputResidual": 0.0030742650255238925,
+          "memoryDifference": 0.9321789301295751
+        },
+        {
+          "t": 18.5,
+          "phase": -5.885199748166852,
+          "controlPhase": -5.8848393216335655,
+          "outputResidual": 0.0030911777926929942,
+          "memoryDifference": 0.9314546767614279
+        },
+        {
+          "t": 19,
+          "phase": -6.582260248400388,
+          "controlPhase": -6.581899821867108,
+          "outputResidual": 0.002875195446655741,
+          "memoryDifference": 0.9328619863395846
+        },
+        {
+          "t": 19.5,
+          "phase": -7.141949042679905,
+          "controlPhase": -7.141588616146621,
+          "outputResidual": 0.0028883236173278845,
+          "memoryDifference": 0.9324353802918949
+        },
+        {
+          "t": 20,
+          "phase": -7.842733756517881,
+          "controlPhase": -7.8423733299846035,
+          "outputResidual": 0.0026810022597182214,
+          "memoryDifference": 0.9315251734043865
+        }
+      ]
+    },
+    {
+      "target": 8,
+      "dt": 0.00025,
+      "firstNegative": 5.6225000000000005,
+      "peak": 5.341690751705886,
+      "phaseOff": 3.576033956886445,
+      "phaseEnd": -7.842736954566795,
+      "probeDifferenceOff": 0.6035624177370802,
+      "probeDifferenceEnd": 0.9315431461971803,
+      "modeDifferenceEnd": 0.007439480332633139,
+      "inputEnergy": 0.07031250000000054,
+      "postOffResidualEnergy": 0.0004981676269028841,
+      "bestReverseWaveformOverlap": {
+        "fidelity": 0.32598281079212954,
+        "start": 4.0600000000000005
+      },
+      "returnRows": [
+        {
+          "original": 0.8,
+          "later": 12.91075,
+          "phaseError": 0.00003920336379681366,
+          "modeDistance": 0.40977980213827064,
+          "probeDistance": 1.3079305049686558,
+          "probeDistanceFromNoTransmission": 0.9246140537725274
+        },
+        {
+          "original": 1.4,
+          "later": 12.31675,
+          "phaseError": 0.00019146597925145947,
+          "modeDistance": 0.377862763071702,
+          "probeDistance": 0.10866301111391315,
+          "probeDistanceFromNoTransmission": 0.9231590389948887
+        },
+        {
+          "original": 2,
+          "later": 11.73625,
+          "phaseError": 0.00001054551302503981,
+          "modeDistance": 0.3335537431366612,
+          "probeDistance": 0.5561373618683251,
+          "probeDistanceFromNoTransmission": 0.9201807486096188
+        },
+        {
+          "original": 2.6,
+          "later": 11.0315,
+          "phaseError": 0.00016408120269950643,
+          "modeDistance": 0.33023529685892833,
+          "probeDistance": 1.5669399382585016,
+          "probeDistanceFromNoTransmission": 0.91977736508322
+        },
+        {
+          "original": 3.2,
+          "later": 10.5815,
+          "phaseError": 0.00002049720660401988,
+          "modeDistance": 0.28341865523303483,
+          "probeDistance": 1.4614985630651005,
+          "probeDistanceFromNoTransmission": 0.915276358083696
+        }
+      ],
+      "trace": [
+        {
+          "t": 0,
+          "phase": 0,
+          "controlPhase": 0,
+          "outputResidual": 0,
+          "memoryDifference": 0
+        },
+        {
+          "t": 0.5,
+          "phase": 0.5763943805380957,
+          "controlPhase": 0.5763943805380957,
+          "outputResidual": 0,
+          "memoryDifference": 0
+        },
+        {
+          "t": 1,
+          "phase": 0.9988152286028956,
+          "controlPhase": 0.9999999999999978,
+          "outputResidual": 0.052052023986054144,
+          "memoryDifference": 0.05537042794475576
+        },
+        {
+          "t": 1.5,
+          "phase": 1.5772904211282004,
+          "controlPhase": 1.576394380538091,
+          "outputResidual": 0.1887545039078612,
+          "memoryDifference": 0.1409074596880146
+        },
+        {
+          "t": 2,
+          "phase": 2.0013183924636797,
+          "controlPhase": 1.9999999999999933,
+          "outputResidual": 0.24429738959936323,
+          "memoryDifference": 0.15133039709605425
+        },
+        {
+          "t": 2.5,
+          "phase": 2.576843661457952,
+          "controlPhase": 2.576394380538085,
+          "outputResidual": 0.17649092467198757,
+          "memoryDifference": 0.24798002786102935
+        },
+        {
+          "t": 3,
+          "phase": 2.998288609631739,
+          "controlPhase": 2.9999999999999867,
+          "outputResidual": 0.08279675352516286,
+          "memoryDifference": 0.465365982162517
+        },
+        {
+          "t": 3.5,
+          "phase": 3.576033956886445,
+          "controlPhase": 3.576394380538084,
+          "outputResidual": 0.009111823784156536,
+          "memoryDifference": 0.6035624177370802
+        },
+        {
+          "t": 4,
+          "phase": 3.988602479423417,
+          "controlPhase": 3.988962903075059,
+          "outputResidual": 0.008755031310788697,
+          "memoryDifference": 0.7002514790213861
+        },
+        {
+          "t": 4.5,
+          "phase": 4.501948061349921,
+          "controlPhase": 4.502308485001563,
+          "outputResidual": 0.008430784787184635,
+          "memoryDifference": 0.7859912723610948
+        },
+        {
+          "t": 5,
+          "phase": 4.777964839104062,
+          "controlPhase": 4.778325262755701,
+          "outputResidual": 0.008023814314643515,
+          "memoryDifference": 0.8474332685366489
+        },
+        {
+          "t": 5.5,
+          "phase": 5.1098480259381995,
+          "controlPhase": 5.110208449589846,
+          "outputResidual": 0.0077880926302742685,
+          "memoryDifference": 0.8438768535269308
+        },
+        {
+          "t": 6,
+          "phase": 5.190367444757542,
+          "controlPhase": 5.1907278684091915,
+          "outputResidual": 0.007353756507117838,
+          "memoryDifference": 0.876820649837433
+        },
+        {
+          "t": 6.5,
+          "phase": 5.324656066746974,
+          "controlPhase": 5.3250164903986255,
+          "outputResidual": 0.007205351914981434,
+          "memoryDifference": 0.8704496465975133
+        },
+        {
+          "t": 7,
+          "phase": 5.220463514961802,
+          "controlPhase": 5.220823938613446,
+          "outputResidual": 0.006766624686630815,
+          "memoryDifference": 0.8953159331018765
+        },
+        {
+          "t": 7.5,
+          "phase": 5.18232916223671,
+          "controlPhase": 5.182689585888357,
+          "outputResidual": 0.006678241210454426,
+          "memoryDifference": 0.8959338131929272
+        },
+        {
+          "t": 8,
+          "phase": 4.9252705701693715,
+          "controlPhase": 4.9256309938210165,
+          "outputResidual": 0.006253699576256856,
+          "memoryDifference": 0.9019799414991527
+        },
+        {
+          "t": 8.5,
+          "phase": 4.749454520537196,
+          "controlPhase": 4.749814944188837,
+          "outputResidual": 0.006202360300521759,
+          "memoryDifference": 0.9024019050999216
+        },
+        {
+          "t": 9,
+          "phase": 4.37322749839069,
+          "controlPhase": 4.373587922042332,
+          "outputResidual": 0.0057944735978025155,
+          "memoryDifference": 0.9055095314567552
+        },
+        {
+          "t": 9.5,
+          "phase": 4.091878235308792,
+          "controlPhase": 4.092238658960435,
+          "outputResidual": 0.005769836185583075,
+          "memoryDifference": 0.9101820492947787
+        },
+        {
+          "t": 10,
+          "phase": 3.625626669413521,
+          "controlPhase": 3.6259870930651674,
+          "outputResidual": 0.005377623912424292,
+          "memoryDifference": 0.9092261245065454
+        },
+        {
+          "t": 10.5,
+          "phase": 3.2655944293436354,
+          "controlPhase": 3.265954852995278,
+          "outputResidual": 0.005372194358487617,
+          "memoryDifference": 0.9156394450081573
+        },
+        {
+          "t": 11,
+          "phase": 2.7325870297798214,
+          "controlPhase": 2.732947453431462,
+          "outputResidual": 0.005002796351691608,
+          "memoryDifference": 0.9201684586104797
+        },
+        {
+          "t": 11.5,
+          "phase": 2.314416435292067,
+          "controlPhase": 2.3147768589437128,
+          "outputResidual": 0.005007682604118552,
+          "memoryDifference": 0.918512688867064
+        },
+        {
+          "t": 12,
+          "phase": 1.7324354895110536,
+          "controlPhase": 1.7327959131627082,
+          "outputResidual": 0.004659177842454111,
+          "memoryDifference": 0.9158612902476271
+        },
+        {
+          "t": 12.5,
+          "phase": 1.2718472554251345,
+          "controlPhase": 1.2722076790767902,
+          "outputResidual": 0.004669419906173808,
+          "memoryDifference": 0.9210483928200853
+        },
+        {
+          "t": 13,
+          "phase": 0.6541625009614375,
+          "controlPhase": 0.6545229246130937,
+          "outputResidual": 0.004342082943185776,
+          "memoryDifference": 0.925097785340838
+        },
+        {
+          "t": 13.5,
+          "phase": 0.16279119168291828,
+          "controlPhase": 0.16315161533457415,
+          "outputResidual": 0.004356246218195817,
+          "memoryDifference": 0.9249076868476406
+        },
+        {
+          "t": 14,
+          "phase": -0.48072584335813223,
+          "controlPhase": -0.48036541970647656,
+          "outputResidual": 0.004052465188114898,
+          "memoryDifference": 0.9246602949513365
+        },
+        {
+          "t": 14.5,
+          "phase": -0.9942925094697012,
+          "controlPhase": -0.9939320858180452,
+          "outputResidual": 0.0040682854927137566,
+          "memoryDifference": 0.9241763157346339
+        },
+        {
+          "t": 15,
+          "phase": -1.6562848182534309,
+          "controlPhase": -1.6559243946017808,
+          "outputResidual": 0.0037823193860533513,
+          "memoryDifference": 0.9245846781409116
+        },
+        {
+          "t": 15.5,
+          "phase": -2.185961167896042,
+          "controlPhase": -2.1856007442443928,
+          "outputResidual": 0.003796641885415843,
+          "memoryDifference": 0.927184302045536
+        },
+        {
+          "t": 16,
+          "phase": -2.861590335630063,
+          "controlPhase": -2.861229911978407,
+          "outputResidual": 0.0035269297179695096,
+          "memoryDifference": 0.9288389367987254
+        },
+        {
+          "t": 16.5,
+          "phase": -3.4028464093338084,
+          "controlPhase": -3.4024859856821483,
+          "outputResidual": 0.003544829416796596,
+          "memoryDifference": 0.9296196366871713
+        },
+        {
+          "t": 17,
+          "phase": -4.087975483549578,
+          "controlPhase": -4.087615059897917,
+          "outputResidual": 0.0032969707014357036,
+          "memoryDifference": 0.9298401969869562
+        },
+        {
+          "t": 17.5,
+          "phase": -4.637438217414936,
+          "controlPhase": -4.637077793763282,
+          "outputResidual": 0.0033113163256856698,
+          "memoryDifference": 0.9313904480566099
+        },
+        {
+          "t": 18,
+          "phase": -5.329632389198016,
+          "controlPhase": -5.32927196554635,
+          "outputResidual": 0.0030742636575667253,
+          "memoryDifference": 0.9322002380884393
+        },
+        {
+          "t": 18.5,
+          "phase": -5.885202615887209,
+          "controlPhase": -5.8848421922355465,
+          "outputResidual": 0.0030911771896712137,
+          "memoryDifference": 0.9314724703281956
+        },
+        {
+          "t": 19,
+          "phase": -6.582263193338114,
+          "controlPhase": -6.581902769686454,
+          "outputResidual": 0.0028751952501647696,
+          "memoryDifference": 0.932881376485093
+        },
+        {
+          "t": 19.5,
+          "phase": -7.1419521143750435,
+          "controlPhase": -7.1415916907233825,
+          "outputResidual": 0.002888323270617914,
+          "memoryDifference": 0.9324559517594014
+        },
+        {
+          "t": 20,
+          "phase": -7.842736954566795,
+          "controlPhase": -7.8423765309151285,
+          "outputResidual": 0.002681001023480957,
+          "memoryDifference": 0.9315431461971803
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+pool: 598 symmetric sets (24766 positions); start design 5094 chambers in 124 sets
+1428 lag samples, 600 far points, 2696 emitters
+flat start: lag/W 4.008e-48, power 1.190e+46 W, mass 699.6 Earths [0.5 min]
+γ=0 tuned/sculpted: ratio ×1.000, lag/W 4.008e-48, mass 699.6 Earths [0.5 min]
+resumed from gsculpt-g3-resume.json at γ=7.68e-4 (×0.855 of flat), 5496 chambers
+  gravity phases rebuilt for this mass shape (210 s)
+    remove 48 at 38.6 m → ratio ×0.9321
+    add 48 at 38.9 m → ratio ×0.9415
+    add 48 at 37.7 m → ratio ×0.9513
+    remove 48 at 37.4 m → ratio ×0.9637
+    remove 48 at 39.4 m → ratio ×0.9686
+== γ=8.83e-4: on arrival ×0.481 → retuned ×0.991 of flat; lag/W 3.972e-48, power 1.201e+46 W, 5448 chambers, mass 700.3 Earths, core U 3.22e-4 [4.7 min]
+    add 24 at 38.9 m → ratio ×0.9305
+== γ=1.02e-3: on arrival ×0.426 → retuned ×0.950 of flat; lag/W 3.809e-48, power 1.252e+46 W, 5472 chambers, mass 700.4 Earths, core U 3.70e-4 [5.0 min]
+    remove 48 at 37.8 m → ratio ×0.8619
+== γ=1.17e-3: on arrival ×0.354 → retuned ×0.873 of flat; lag/W 3.498e-48, power 1.363e+46 W, 5424 chambers, mass 701.7 Earths, core U 4.26e-4 [5.2 min]
+    remove 48 at 35.6 m → ratio ×0.8268
+    remove 48 at 38.6 m → ratio ×0.8359
+== γ=1.34e-3: on arrival ×0.268 → retuned ×0.847 of flat; lag/W 3.395e-48, power 1.404e+46 W, 5328 chambers, mass 701.2 Earths, core U 4.89e-4 [5.6 min]
+    add 24 at 37.9 m → ratio ×0.7844
+    add 24 at 39.4 m → ratio ×0.7878
+    add 24 at 33.3 m → ratio ×0.7896
+    add 24 at 40.0 m → ratio ×0.8047
+    remove 48 at 37.2 m → ratio ×0.8079
+    remove 24 at 39.1 m → ratio ×0.8145
+    remove 24 at 39.4 m → ratio ×0.8388
+    remove 24 at 39.2 m → ratio ×0.8438
+== γ=1.54e-3: on arrival ×0.230 → retuned ×0.895 of flat; lag/W 3.586e-48, power 1.330e+46 W, 5304 chambers, mass 700.5 Earths, core U 5.62e-4 [6.4 min]
+    remove 24 at 36.6 m → ratio ×0.7809
+    add 48 at 38.6 m → ratio ×0.7893
+    remove 48 at 34.4 m → ratio ×0.7932
+    add 48 at 37.9 m → ratio ×0.8206
+    add 24 at 33.8 m → ratio ×0.8305
+    add 48 at 38.3 m → ratio ×0.8422
+    add 24 at 39.6 m → ratio ×0.8614
+    remove 48 at 37.6 m → ratio ×0.8686
+== γ=1.78e-3: on arrival ×0.196 → retuned ×0.912 of flat; lag/W 3.656e-48, power 1.304e+46 W, 5376 chambers, mass 701.0 Earths, core U 6.46e-4 [7.1 min]
+    add 48 at 39.9 m → ratio ×0.7720
+    add 24 at 39.6 m → ratio ×0.7738
+== γ=2.04e-3: on arrival ×0.185 → retuned ×0.804 of flat; lag/W 3.223e-48, power 1.479e+46 W, 5448 chambers, mass 702.0 Earths, core U 7.43e-4 [7.5 min]
+    add 48 at 30.6 m → ratio ×0.6977
+    add 48 at 35.3 m → ratio ×0.7110
+    add 48 at 39.8 m → ratio ×0.7237
+    add 48 at 38.1 m → ratio ×0.7656
+    add 24 at 31.3 m → ratio ×0.7716
+    add 6 at 37.8 m → ratio ×0.7750
+    remove 48 at 39.7 m → ratio ×0.7789
+    add 48 at 38.0 m → ratio ×0.7808
+== γ=2.35e-3: on arrival ×0.144 → retuned ×0.836 of flat; lag/W 3.349e-48, power 1.424e+46 W, 5670 chambers, mass 705.2 Earths, core U 8.55e-4 [8.2 min]
+    add 48 at 38.7 m → ratio ×0.7084
+    add 48 at 38.8 m → ratio ×0.7180
+    remove 48 at 36.2 m → ratio ×0.7224
+    remove 48 at 39.6 m → ratio ×0.7272
+    add 48 at 37.6 m → ratio ×0.7339
+    add 48 at 39.0 m → ratio ×0.7440
+    add 48 at 39.8 m → ratio ×0.7541
+    add 24 at 39.8 m → ratio ×0.7672
+== γ=2.70e-3: on arrival ×0.0866 → retuned ×0.782 of flat; lag/W 3.133e-48, power 1.522e+46 W, 5838 chambers, mass 709.1 Earths, core U 9.84e-4 [9.0 min]
+    add 48 at 38.3 m → ratio ×0.6303
+    add 48 at 38.6 m → ratio ×0.6378
+    add 24 at 37.8 m → ratio ×0.6437
+    remove 48 at 39.8 m → ratio ×0.6558
+    remove 24 at 38.6 m → ratio ×0.6589
+    add 48 at 37.2 m → ratio ×0.6616
+== γ=3.11e-3: on arrival ×0.0768 → retuned ×0.704 of flat; lag/W 2.824e-48, power 1.689e+46 W, 5934 chambers, mass 709.8 Earths, core U 1.13e-3 [9.8 min]
+    add 48 at 37.0 m → ratio ×0.5639
+    remove 24 at 39.6 m → ratio ×0.5672
+    remove 24 at 39.6 m → ratio ×0.5694
+    add 48 at 35.7 m → ratio ×0.5716
+    add 48 at 34.1 m → ratio ×0.5742
+    add 24 at 38.3 m → ratio ×0.5867
+    remove 24 at 32.6 m → ratio ×0.5906
+    add 48 at 38.7 m → ratio ×0.5920
+== γ=3.57e-3: on arrival ×0.0587 → retuned ×0.604 of flat; lag/W 2.422e-48, power 1.969e+46 W, 6078 chambers, mass 714.3 Earths, core U 1.30e-3 [10.8 min]
+    remove 48 at 37.9 m → ratio ×0.4858
+    add 48 at 36.8 m → ratio ×0.5066
+    add 48 at 38.9 m → ratio ×0.5109
+    add 48 at 38.4 m → ratio ×0.5192
+    remove 48 at 39.5 m → ratio ×0.5230
+== γ=4.11e-3: on arrival ×0.0481 → retuned ×0.525 of flat; lag/W 2.105e-48, power 2.266e+46 W, 6126 chambers, mass 716.9 Earths, core U 1.50e-3 [11.9 min]
+    add 48 at 37.1 m → ratio ×0.3943
+    remove 48 at 35.3 m → ratio ×0.3994
+    add 48 at 34.9 m → ratio ×0.4039
+    add 48 at 39.5 m → ratio ×0.4083
+    add 48 at 36.6 m → ratio ×0.4136
+    add 48 at 39.6 m → ratio ×0.4227
+    add 24 at 37.3 m → ratio ×0.4268
+    remove 48 at 38.8 m → ratio ×0.4289
+== γ=4.72e-3: on arrival ×0.0344 → retuned ×0.438 of flat; lag/W 1.756e-48, power 2.716e+46 W, 6294 chambers, mass 729.4 Earths, core U 1.73e-3 [13.4 min]
+    add 48 at 31.8 m → ratio ×0.3334
+    remove 48 at 39.8 m → ratio ×0.3475
+    add 48 at 38.1 m → ratio ×0.3537
+    add 48 at 34.0 m → ratio ×0.3629
+    remove 48 at 31.0 m → ratio ×0.3728
+    add 48 at 39.7 m → ratio ×0.3809
+    remove 48 at 38.7 m → ratio ×0.3875
+    remove 48 at 37.2 m → ratio ×0.3930
+== γ=5.43e-3: on arrival ×0.0272 → retuned ×0.405 of flat; lag/W 1.625e-48, power 2.934e+46 W, 6294 chambers, mass 738.1 Earths, core U 1.99e-3 [14.8 min]
+    add 48 at 35.0 m → ratio ×0.3066
+    add 48 at 37.3 m → ratio ×0.3131
+    add 48 at 37.5 m → ratio ×0.3192
+    add 24 at 30.9 m → ratio ×0.3260
+    remove 48 at 34.1 m → ratio ×0.3333
+    add 24 at 37.0 m → ratio ×0.3363
+    add 48 at 37.1 m → ratio ×0.3612
+    add 48 at 39.0 m → ratio ×0.3717
+== γ=6.25e-3: on arrival ×0.0166 → retuned ×0.374 of flat; lag/W 1.498e-48, power 3.183e+46 W, 6534 chambers, mass 741.7 Earths, core U 2.28e-3 [16.0 min]
+    remove 48 at 38.7 m → ratio ×0.2967
+    add 48 at 38.6 m → ratio ×0.3006
+    add 48 at 34.6 m → ratio ×0.3040
+    remove 48 at 39.7 m → ratio ×0.3066
+    remove 24 at 37.9 m → ratio ×0.3129
+    add 48 at 39.3 m → ratio ×0.3169
+    add 48 at 38.7 m → ratio ×0.3284
+    add 48 at 37.1 m → ratio ×0.3390
+== γ=7.18e-3: on arrival ×0.0126 → retuned ×0.337 of flat; lag/W 1.351e-48, power 3.528e+46 W, 6654 chambers, mass 766.4 Earths, core U 2.65e-3 [17.3 min]
+    remove 48 at 38.0 m → ratio ×0.2478
+    add 48 at 39.1 m → ratio ×0.2552
+    add 48 at 32.7 m → ratio ×0.2641
+    add 48 at 30.0 m → ratio ×0.2724
+    remove 24 at 37.4 m → ratio ×0.2767
+    add 48 at 38.2 m → ratio ×0.2804
+    remove 48 at 34.6 m → ratio ×0.2829
+    add 48 at 37.9 m → ratio ×0.2874
+== γ=8.26e-3: on arrival ×0.00755 → retuned ×0.305 of flat; lag/W 1.222e-48, power 3.901e+46 W, 6774 chambers, mass 772.6 Earths, core U 3.04e-3 [18.8 min]
+    remove 48 at 38.6 m → ratio ×0.2173
+    remove 48 at 39.7 m → ratio ×0.2186
+    remove 48 at 38.9 m → ratio ×0.2196
+    add 48 at 39.7 m → ratio ×0.2231
+    add 48 at 38.5 m → ratio ×0.2271
+    add 48 at 39.8 m → ratio ×0.2281
+    remove 48 at 39.3 m → ratio ×0.2307
+    add 48 at 31.5 m → ratio ×0.2315
+== γ=9.50e-3: on arrival ×0.00483 → retuned ×0.216 of flat; lag/W 8.648e-49, power 5.513e+46 W, 6774 chambers, mass 809.2 Earths, core U 3.52e-3 [20.6 min]
+    add 48 at 32.3 m → ratio ×0.1506
+    remove 48 at 37.9 m → ratio ×0.1553
+    remove 48 at 39.6 m → ratio ×0.1594
+    add 48 at 37.9 m → ratio ×0.1636
+    add 48 at 39.0 m → ratio ×0.1671
+    add 48 at 39.9 m → ratio ×0.1691
+    add 24 at 37.4 m → ratio ×0.1717
+    add 48 at 36.2 m → ratio ×0.1737
+== γ=1.09e-2: on arrival ×0.00413 → retuned ×0.158 of flat; lag/W 6.319e-49, power 7.545e+46 W, 6942 chambers, mass 895.1 Earths, core U 4.13e-3 [22.7 min]
+    remove 48 at 39.3 m → ratio ×0.1202
+    add 48 at 31.8 m → ratio ×0.1214
+    add 48 at 31.1 m → ratio ×0.1223
+    add 24 at 34.5 m → ratio ×0.1258
+    add 24 at 30.2 m → ratio ×0.1275
+    add 24 at 39.6 m → ratio ×0.1292
+    add 48 at 30.8 m → ratio ×0.1304
+    add 48 at 39.6 m → ratio ×0.1313
+== γ=1.26e-2: on arrival ×0.00379 → retuned ×0.0969 of flat; lag/W 3.884e-49, power 1.228e+47 W, 7158 chambers, mass 1101 Earths, core U 4.98e-3 [24.8 min]
+    remove 48 at 36.6 m → ratio ×0.06958
+    remove 24 at 38.9 m → ratio ×0.07147
+    remove 48 at 35.1 m → ratio ×0.07285
+    add 48 at 38.7 m → ratio ×0.07501
+    add 24 at 38.7 m → ratio ×0.07675
+    add 48 at 38.1 m → ratio ×0.07800
+    add 48 at 39.7 m → ratio ×0.07999
+    add 48 at 38.6 m → ratio ×0.08251
+== γ=1.44e-2: on arrival ×0.00176 → retuned ×0.0533 of flat; lag/W 2.136e-49, power 2.233e+47 W, 7254 chambers, mass 1611 Earths, core U 6.33e-3 [27.1 min]
+    add 48 at 38.3 m → ratio ×0.02998
+    remove 48 at 37.1 m → ratio ×0.03071
+    add 48 at 38.9 m → ratio ×0.03118
+    add 48 at 38.8 m → ratio ×0.03167
+    add 24 at 38.8 m → ratio ×0.03185
+    remove 24 at 39.6 m → ratio ×0.03225
+    remove 48 at 38.2 m → ratio ×0.03270
+    remove 48 at 39.8 m → ratio ×0.03342
+== γ=1.66e-2: on arrival ×0.000419 → retuned ×0.00148 of flat; lag/W 5.945e-51, power 8.020e+48 W, 7254 chambers, mass 2.240e+4 Earths, core U 4.82e-2 [30.1 min]
+== γ=1.91e-2: on arrival ×0.0000145 → retuned ×0.00118 of flat; lag/W 4.740e-51, power 1.006e+49 W, 7254 chambers, mass 1.370e+4 Earths, core U 3.71e-2 [31.8 min]
+    remove 48 at 38.3 m → ratio ×0.002507
+    remove 48 at 38.7 m → ratio ×0.002527

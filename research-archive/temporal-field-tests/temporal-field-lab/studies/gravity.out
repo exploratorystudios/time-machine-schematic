@@ -1,0 +1,20 @@
+charged-chamber-sites.json: 5094 chambers; flat lag/W 4.008e-48, power for 0.952 1.190e+46 W
+mass at that power: old stroke model 358.5 Earths → exact pure-tone strokes 699.6 Earths (inner 11 m: 400.4)
+potential at the core U = 0.3738 (heavy units 372); weight alone: lapse 0.7293 s/s (1PN; plain √(1−2U) would say 0.5025)
+2696 emitter points, 124 symmetric sets; precomputing gravity phases...
+  unit↔unit 18 s
+  lasers→units 27 s
+  far sphere 158 s
+  1423 lag samples 476 s
+potential at the lasers U = 0.1323
+flat check: reduced-solve lag/W 4.008e-48 (calibrated to the lab's 4.008e-48)
+power ×1 (1.19e+46 W, 700 Earths): weight 0.7293; waves in the chambers' gravity: lag/W 6.698e-53 (flat 4.008e-48, ×0.0000167), with blueshift 7.639e-53; wave lag 9.088e-7; BOTH 0.7293 s/s
+power ×0.5 (5.95e+45 W, 350 Earths): weight 0.8343; waves in the chambers' gravity: lag/W 8.430e-53 (flat 4.008e-48, ×0.0000210), with blueshift 9.236e-53; wave lag 5.494e-7; BOTH 0.8343 s/s
+power ×0.3 (3.57e+45 W, 210 Earths): weight 0.8949; waves in the chambers' gravity: lag/W 1.105e-52 (flat 4.008e-48, ×0.0000276), with blueshift 1.132e-52; wave lag 4.038e-7; BOTH 0.8949 s/s
+power ×0.2 (2.38e+45 W, 140 Earths): weight 0.9283; waves in the chambers' gravity: lag/W 1.534e-52 (flat 4.008e-48, ×0.0000383), with blueshift 1.583e-52; wave lag 3.766e-7; BOTH 0.9283 s/s
+power ×0.15 (1.78e+45 W, 105 Earths): weight 0.9456; waves in the chambers' gravity: lag/W 1.690e-52 (flat 4.008e-48, ×0.0000422), with blueshift 1.711e-52; wave lag 3.053e-7; BOTH 0.9456 s/s
+power ×0.1 (1.19e+45 W, 70.0 Earths): weight 0.9633; waves in the chambers' gravity: lag/W 4.684e-52 (flat 4.008e-48, ×0.000117), with blueshift 4.757e-52; wave lag 5.659e-7; BOTH 0.9633 s/s
+power ×0.05 (5.95e+44 W, 35.0 Earths): weight 0.9815; waves in the chambers' gravity: lag/W 2.018e-52 (flat 4.008e-48, ×0.0000504), with blueshift 2.035e-52; wave lag 1.210e-7; BOTH 0.9815 s/s
+power ×0.02 (2.38e+44 W, 14.0 Earths): weight 0.9926; waves in the chambers' gravity: lag/W 3.113e-52 (flat 4.008e-48, ×0.0000777), with blueshift 3.123e-52; wave lag 7.431e-8; BOTH 0.9926 s/s
+power ×0.01 (1.19e+44 W, 7.00 Earths): weight 0.9963; waves in the chambers' gravity: lag/W 6.403e-52 (flat 4.008e-48, ×0.000160), with blueshift 6.419e-52; wave lag 7.637e-8; BOTH 0.9963 s/s
+power ×0.001 (1.19e+43 W, 0.700 Earths): weight 0.9996; waves in the chambers' gravity: lag/W 6.791e-50 (flat 4.008e-48, ×0.0169), with blueshift 6.793e-50; wave lag 8.081e-7; BOTH 0.9996 s/s

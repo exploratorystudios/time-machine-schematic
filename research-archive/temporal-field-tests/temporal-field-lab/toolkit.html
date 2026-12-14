@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Machine Toolkit</title>
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="toolkit.css">
+<script src="model.js" defer></script>
+<script src="camera.js" defer></script>
+<script src="orbit-model.js" defer></script>
+<script src="level8-model.js" defer></script>
+<script src="clock-designs.js" defer></script>
+<script src="temporal-sources.js" defer></script>
+<script src="lab-readings.js" defer></script>
+<script src="temporal-research.js" defer></script>
+<script src="chamber-beam.js" defer></script>
+<script src="emitted-pulse.js" defer></script>
+<script src="temporal-crystal.js" defer></script>
+<script src="designed-structures.js" defer></script>
+<script src="stasis-wave.js" defer></script>
+<script src="stasis-shells.js" defer></script>
+<script src="stasis-focus.js" defer></script>
+<script src="stasis-search.js" defer></script>
+<script src="clock-rate-sweep-data.js" defer></script>
+<script src="calm-chamber-data.js" defer></script>
+<script src="calm-chamber.js" defer></script>
+<script src="viewer.js" defer></script>
+<script src="clock-rate-experiments.js" defer></script>
+<script src="layout.js" defer></script>
+<script src="toolkit.js" defer></script>
+<style>#crystal-controls[data-charge-hidden="1"]{display:none!important}</style>
+</head>
+<body class="toolkit">
+<header class="topbar">
+  <div class="brand"><h1>Time Machine Toolkit</h1><p>Every component of the Time Stasis Chamber, alone and assembled.</p></div>
+  <label class="level-picker">Level<select id="level">
+      <optgroup label="Chamber builds"><option value="1" selected>1 · Single chamber</option><option value="2">2 · Eight-chamber cube</option><option value="3">3 · Diamond network of cubes</option><option value="4">4 · Planet lattice</option></optgroup>
+      <optgroup label="Orbiting formations"><option value="5">5 · Orbiting binary</option><option value="6">6 · Seven-planet ring</option><option value="7">7 · Twelve-ring formation</option><option value="8">8 · Galactic formation</option></optgroup>
+      <optgroup label="Held structures"><option value="9">9 · Einstein cluster of cubes</option><option value="10">10 · Held well + ring stack</option><option value="11">11 · Held well + stability shell</option></optgroup>
+      <optgroup label="Beams and crystals"><option value="12">12 · Chamber icosahedron and beam</option><option value="13">13 · Temporal crystal</option><option value="14">14 · Time stasis chamber</option></optgroup>
+      <optgroup label="Temporal-charge chambers"><option value="15">15 · Temporal-charge Time Chamber</option></optgroup>
+    </select></label>
+  <nav class="links" aria-label="Toolkit links"><a href="../../interplanetary-explainer-absurd/index.html">Explainer</a><a href="index.html">Full lab</a><a href="#ticking-title" hidden>Clock race</a></nav>
+</header>
+<main class="lab">
+  <nav id="kit-library" class="panel kit-library" aria-label="Component library"></nav>
+  <aside class="rail" aria-label="Experiment settings">
+    <section class="panel settings rail-group" id="formation-settings" aria-label="Formation settings">
+      <h2 class="rail-title">Formation</h2>
+      <details class="group" open><summary>Chamber drive</summary>
+        <div class="speed-group">
+      <label for="speed">Chamber speed</label>
+      <div class="range"><input type="range" id="speed" min="0" max="75" step="0.1" value="0"><output id="speed-value" for="speed">Baseline</output></div>
+      <div class="speed-tools"><button type="button" id="speed-play">Ramp speed</button><select id="speed-limit" aria-label="Chamber speed ramp limit"><option value="75">To 0.75c</option><option value="99.9">Toward c · 0.999c stop</option></select></div>
+    </div>
+        <label>Apply speed to<select id="speed-source"><option value="all">Heavy spheres and orbiting magnets</option><option value="magnets">Orbiting magnets only</option><option value="spheres">Heavy spheres only</option></select></label>
+        <label>Magnet pole field (T)<input id="tesla" type="number" min="0" max="10" step="0.1" value="1"></label>
+        <label>Magnet precession (Hz)<input id="dipole-frequency" type="number" min="0" max="100000000" step="any"></label>
+        <label id="timescale-control" hidden>Animate on the timescale of<select id="timescale"><option value="orbit">The orbits</option><option value="spin">The chamber spin</option></select></label>
+      </details>
+      <details class="group"><summary>Probe clocks</summary>
+        <label>Nearby probe radius<div class="range"><input type="range" id="near" min="0" max="100" value="0" step="any"><output id="near-value" for="near"></output></div></label>
+        <div class="distance-group">
+      <label for="distance">Far probe in light-days</label>
+      <div class="distance-row"><input id="distance" type="number" min="0.000000001" max="36525000000" step="any" value="1"><select id="distance-preset" aria-label="Far probe distance presets"><option value="custom">Distance presets</option><option value="1">1 light-day</option><option value="30">1 light-month</option><option value="365.25">1 light-year</option><option value="10y">10 light-years</option><option value="earth">Below 1% of Earth</option></select></div>
+    </div>
+      </details>
+      <div class="group" data-levels="3"><label>Level 3 network<select id="network-layout"><option value="diamond/flipped" selected>Diamond lattice, flipped sublattices</option><option value="diamond/in step">Diamond lattice, cubes in step</option><option value="research/flipped">Research network (48 chambers)</option></select></label>
+        <label>Diamond cluster<select id="network-size"><option value="38">38 cubes</option><option value="56" selected>56 cubes</option><option value="116">116 cubes</option></select></label></div>
+      <div class="group" data-levels="4"><label>Planet lattice<select id="planet-pulse"><option value="0" selected>Steady diamond lattice</option><option value="0.01">Breathing ±1% each day</option></select></label></div>
+    </section>
+    <section id="design-controls" class="panel formation-tools" hidden aria-label="Formation design">
+    <label class="inline-label" id="inner-layout-control">Layout<select id="inner-layout"><option value="baseline">Baseline rings</option><option value="alternate">Tide-screened rings</option></select></label>
+    <label class="inline-label" id="primary-choice" hidden>Level 7 primary<select id="primary-design"><option value="compact">Same-mass white dwarf</option><option value="baseline">Original radius</option></select></label>
+    <label class="inline-label" id="galactic-choice" hidden>Level 8 model<select id="galactic-design"><option value="cluster">Hollow galaxy</option><option value="kerr">Black-hole comparison</option></select></label>
+    <div class="segments" id="einstein-controls" hidden>
+      <label class="inline-label">Orbiting unit<select id="einstein-unit"><option value="2" selected>Cube (8 chambers)</option><option value="3">Diamond network of cubes</option><option value="4">Planet lattice (a ball of cubes)</option></select></label>
+      <label class="inline-label">Outer radius<select id="einstein-size"><option value="1">Core only</option><option value="10" selected>10 × core</option><option value="100">100 × core</option><option value="1000">1,000 × core</option></select></label>
+    </div>
+    <div class="segments" id="stack-controls" hidden>
+      <label class="inline-label">Holding stress<select id="stack-hold"><option value="limit" selected>At relativity’s limit (stress = energy density)</option><option value="half">Half the limit</option></select></label>
+      <label class="inline-label">Well<select id="stack-size"><option value="1" selected>Held ball only</option><option value="10">Ball + held mantle to 10×</option></select></label>
+      <label class="inline-label">Rings per stack<input type="number" id="stack-layers" min="1" max="40" step="1" value="10"></label>
+      <label class="inline-label">Turn the stacks on two axes<select id="stack-turn"><option value="0" selected>Off</option><option value="0.1">0.1c</option><option value="0.3">0.3c</option><option value="0.6">0.6c</option><option value="0.9">0.9c</option><option value="0.99">0.99c</option></select></label>
+      <label class="inline-label">Map clocks<select id="stack-family"><option value="riding" selected>Riding the rings</option><option value="held">Held still</option></select></label>
+      <label class="inline-label">Frame<select id="stack-frame"><option value="cavity" selected>Cavity and ring stacks</option><option value="ball">Whole held ball</option></select></label>
+      <label class="inline-label">Each ring slides at<select id="stack-step"><option value="0.1">0.1c</option><option value="0.2">0.2c</option><option value="0.3" selected>0.3c</option><option value="0.5">0.5c</option></select></label>
+    </div>
+    <div class="segments" id="galactic-controls" hidden>
+      <label class="inline-label">Orbiting unit<select id="galactic-unit"><option value="1">Chamber</option><option value="4">Level 4 planet</option><option value="7" selected>Level 7 formation</option></select></label>
+      <label class="inline-label">Outer radius (pc)<input type="number" id="galactic-radius" min="0.01" max="1000000000" step="any" value="2639.728456"></label>
+      <button type="button" id="sparse-galaxy">Fit sparse radius</button>
+      <button type="button" id="planet-galaxy">Use the planet cluster</button>
+    </div>
+    <p id="design-note" class="muted"></p>
+  </section>
+    <section class="panel rail-group" id="temporal-energy-control" data-levels="12-15" aria-label="Temporal-wave energy">
+      <label>Temporal-wave energy<select id="temporal-energy-law">
+        <option value="scalar" selected>Free temporal wave (scalar breathing mode, Cassini limit)</option>
+        <option value="gw">Old stand-in: gravitational-wave rate</option>
+      </select></label>
+      <p class="muted">Energy per swing A: (2ω+3)c²ω²A²/8πG with ω = 40,000, which is 320,012× the gravitational-wave rate.</p>
+    </section>
+    <section id="beam-map-controls" class="panel rail-group" hidden aria-label="Beam experiment">
+        <h2 class="rail-title">Beam experiment</h2>
+        <div class="rate-controls">
+          <label id="beam-mode-control">Experiment<select id="beam-mode"><option value="pulse">Beam · emitter array firing temporal waves</option><option value="near">Chamber icosahedron · 12 chambers, gravitational near field</option></select></label>
+          <div class="rate-controls" id="pulse-controls">
+            <label>Aperture<select id="pulse-geometry"><option value="disk">Flat disk</option><option value="rings">Coplanar rings</option><option value="cylinder">Short cylinder</option><option value="single">One emitter</option><option value="dish">Hemispherical dish (real size)</option></select></label>
+            <label>Firing pattern<select id="pulse-timing"><option value="focus">Focus at 24 m</option><option value="flat">Fire together</option></select></label>
+            <label>Frequency<select id="pulse-frequency"><option value="25000000">25 MHz</option><option value="50000000" selected>50 MHz</option><option value="100000000">100 MHz</option></select></label>
+            <label>Show<select id="pulse-display"><option value="beam" selected>Sustained beam (continuous firing)</option><option value="pulse">Pulse in motion</option></select></label>
+            <label>Back-wave canceller<select id="pulse-cancel"><option value="off" selected>Off</option><option value="endfire">Rear layer ¼ wavelength behind, ¼ cycle earlier</option></select></label>
+            <label>Clock coupling<select id="pulse-coupling"><option value="square">Square-root response</option><option value="linear">Linear response</option></select></label>
+          </div>
+          <div class="rate-controls" id="beam-inputs" hidden>
+            <label>Array<select id="beam-array"><option value="research">Research array · 60,600 tonnes</option><option value="bench">Bench-scale equivalent · 484.8 kg</option></select></label>
+            <label>Frequency<select id="beam-frequency"></select></label>
+            <label>Drive phase<select id="beam-phase"><option value="original">Original</option><option value="reversed" selected>Reversed</option></select></label>
+            <label>Array rocking<select id="beam-rocking"><option value="full">Both axes</option><option value="control">0.16 Hz axis off</option></select></label>
+            <label>Field<select id="beam-layer"><option value="change">Change with drive on</option><option value="full">Total modeled clock lag</option></select></label>
+          </div>
+        </section>
+    <section class="panel rail-group" data-levels="14" aria-label="Time stasis model" hidden>
+      <h2 class="rail-title">Time stasis chamber</h2>
+      <label>Model<select id="stasis-model"><option value="wave">Beam-fed crystal</option><option value="shells">Concentric shells · exact GR</option><option value="focus">Hyper-focused temporal waves · steering lattice</option></select></label>
+      <div class="group" id="stasis-shell-controls" hidden>
+        <label>Shell arrangement<select id="stasis-shell-preset"><option value="nested">16 stationary shells</option><option value="compact">63 closer-spaced shells</option><option value="breathing">16 shells · breathing exterior</option><option value="radiation">16 shells · 70% trapped radiation</option><option value="light">8 radiation-only shells · unstable</option></select></label>
+        <label>Innermost shell radius (m)<input id="stasis-inner-radius" type="number" min="1" max="10000" value="1"></label>
+        <label>Drawing scale<select id="stasis-shell-scale"><option value="log">All shells visible</option><option value="physical">Physical spacing</option></select></label>
+        <label>Field coloring<select id="stasis-shell-field"><option value="rate">Clock rate</option><option value="swing">Clock-rate swing</option></select></label>
+      </div>
+      <div class="group" id="stasis-focus-controls" hidden>
+        <label>Focus (log₁₀ core-to-lattice wave energy)<input id="stasis-focus" type="number" min="0" max="14" step="0.01" value="7.78"></label>
+        <label>Being’s uniform zone radius (m)<input id="stasis-focus-zone" type="number" min="0.1" max="100" step="0.1" value="1"></label>
+        <label>Lattice storage time (ms)<input id="stasis-focus-storage" type="number" min="0.01" max="100000" step="0.01" value="5.15"></label>
+      </div>
+    </section>
+    <section class="panel rail-group" data-levels="15" aria-label="Temporal-charge Time Chamber" hidden>
+      <h2 class="rail-title">Temporal-charge Time Chamber · the parts</h2>
+      <label>Component<select id="charge-geometry">
+        <option value="chamber" selected>1 · New base Time Chamber · charged sphere pairs breathing in sync</option>
+        <option value="hyper">2 · Hyper Time Cube · 12 chambers on an icosahedron</option>
+        <option value="emitter">3 · Temporal Emitter · the Hyper Time Cube breathing</option>
+        <option value="laser">4 · Temporal Laser · 48 emitters on a 47.9 m dish</option>
+        <option value="charge-crystal">5 · Temporal Crystal · best design’s 36 inner chambers</option>
+        <option value="charge-reflectors">6 · Temporal Reflectors · best design’s 5,058 outer chambers</option>
+        <option value="charge-shifted">7 · Time Stasis Chamber · retuned + shifted at 1/1000 of its own gravity</option>
+        <optgroup label="Calm-room Time Stasis Chamber · exact general relativity">
+          <option value="calm-core">8 · Stasis Core · the calm 5 m room</option>
+          <option value="calm-wall">9 · Room wall · blocking Temporal Reflector</option>
+          <option value="calm-crystal">10 · Load-bearing Temporal Crystal</option>
+          <option value="calm-waves">11 · Stored temporal waves</option>
+          <option value="calm-outer">12 · Outer wall · 50 MHz Temporal Reflector</option>
+          <option value="calm-lasers">13 · Temporal Lasers · eight inward drives</option>
+          <option value="calm-all">14 · Time Stasis Chamber · all parts (best: 0.0086 s/s)</option>
+        </optgroup>
+      </select></label>
+      <label id="charge-gravity-control">Wave solve<select id="charge-gravity"><option value="search" selected>Gravity at 1/1000 of full strength (search result)</option><option value="flat">Gravity off (the lab’s flat-space solve)</option></select></label>
+      <p id="charge-geometry-note" class="muted"></p>
+      <div id="calm-controls" hidden><label>Radius scale<select id="calm-scale"><option value="log" selected>Logarithmic (room and chamber both visible)</option><option value="physical">To scale</option></select></label></div>
+    </section>
+    <section id="crystal-controls" class="panel rail-group" hidden aria-label="Temporal crystal">
+      <h2 class="rail-title"><span data-levels="13-14">Temporal crystal</span><span data-levels="15" hidden>Operating point</span></h2>
+      <div class="group" data-levels="13-14">
+        <label>Crystal pattern<select id="crystal-pattern"><option value="sc" selected>Simple cubic</option><option value="bcc">Body-centred cubic</option><option value="fcc">Face-centred cubic</option><option value="diamond">Diamond</option><option value="mackay">Icosahedral cluster (Mackay shells)</option></select></label>
+        <label>Each site holds<select id="crystal-unit"><option value="point" selected>One chamber icosahedron (as a point)</option><option value="icosahedron">Twelve chambers (full icosahedron)</option></select></label>
+        <label>Site spacing (m)<input type="number" id="crystal-spacing" min="1" max="12" step="0.001" value="3.16"></label>
+        <button type="button" id="crystal-bragg">Match spacing to the beam (Bragg)</button>
+        <label>Crystal radius (m)<input type="number" id="crystal-radius" min="3" max="16" step="0.5" value="11"></label>
+        <label>Hollow core radius (m)<input type="number" id="crystal-cavity" min="0" max="8" step="0.01" value="1.24"></label>
+        <label>Scattering strength per site<select id="crystal-strength"><option value="real">Real gravity (≈ 5 × 10⁻²⁰)</option><option value="0.1">Weak · 0.1</option><option value="0.5">0.5</option><option value="1">1</option><option value="2">2</option><option value="5" selected>Strong · 5</option><option value="50">Near the maximum · 50</option></select></label>
+      </div>
+      <div class="group" data-levels="13-14">
+        <label>Beam frequency (MHz)<input type="number" id="crystal-frequency" min="10" max="150" step="0.01" value="50"></label>
+        <label>Beam aperture<select id="crystal-geometry"><option value="disk" selected>Flat disk</option><option value="rings">Coplanar rings</option><option value="cylinder">Short cylinder</option></select></label>
+        <label>Back-wave canceller<select id="crystal-cancel"><option value="off" selected>Off</option><option value="endfire">Rear layer ¼ wavelength behind</option></select></label>
+        <label data-levels="13">Clock coupling<select id="crystal-coupling"><option value="square" selected>Square-root response</option><option value="linear">Linear response</option></select></label>
+      </div>
+      <div class="group" data-levels="14">
+        <label>Structure preset<select id="stasis-preset">
+          <optgroup label="Designed by search"><option value="best">★ Compact reflector test · symmetric sources, 25 rings</option><option value="R">Temporal reflectors · core alone, no rings</option><option value="S">Matched shell · 712 cubes, standard lasers</option><option value="P">Plain crystal A pushed to the same depth</option><option value="M">Compact symmetric sources · plain Crystal A</option></optgroup>
+          <optgroup label="Focusing lattice"><option value="focus">★ Hyper-focused temporal waves · 0.0086 s/s, being held still</option><option value="focus-stable">Radiation-only focus · radial stability screen</option><option value="focus-deep">Deeper focus · 0.00076 s/s</option></optgroup>
+          <optgroup label="Earlier structures"><option value="A" selected>A · eight ring apertures, no arms</option><option value="T">T · cylinders and arms at 49.94 MHz</option><option value="B">B · twelve beams, steady phasing</option><option value="C">C · eight beams, dark core</option><option value="L">Original six-axis geometry</option></optgroup>
+          <option value="custom">Custom</option></select></label>
+        <label>Designed structure<select id="stasis-design"><option value="none" selected>None · the crystal set above</option><option value="shell">Matched shell · 712 cubes</option><option value="reflector">Temporal reflectors · 4,738 cubes</option></select></label>
+        <label>Laser emitter discs<select id="stasis-lasers"><option value="standard" selected>Standard square grid</option><option value="mirror">Mirror-symmetric (matches the beam line’s symmetry)</option></select></label>
+        <label>Beam arrangement<select id="stasis-set"><option value="axes6">6 · along the axes</option><option value="cube8" selected>8 · cube corners</option><option value="ico12">12 · icosahedron</option><option value="dodeca20">20 · dodecahedron</option></select></label>
+        <label>Phasing<select id="stasis-phasing"><option value="bright" selected>All beams in phase</option><option value="steady">Opposed beams out of phase</option><option value="dark">Dark-core phasing</option></select></label>
+        <label>Crystal arms toward each beam array<select id="stasis-arms"><option value="on">On: three joined crystals along each beam (14–21 m)</option><option value="off" selected>Off</option></select></label>
+        <label>Outer crystals<select id="stasis-outer"><option value="none" selected>None</option><option value="four">Four, in a tetrahedron between the beams</option><option value="all">One in every gap between the beams</option></select></label>
+        <label>Outer crystal distance from the core (m)<input type="number" id="stasis-outer-distance" min="14" max="24" step="0.5" value="20.5"></label>
+        <p class="muted">Search uses held-clock lag from the modeled scalar stress. Ring motion is shown separately.</p>
+      </div>
+      <div class="group" data-levels="14-15">
+        <label>Laser power drawn (log₁₀ W)<input id="stasis-power" type="number" min="30" max="52" step="0.1" value="47"></label>
+        <label>Center tide limit (log₁₀ s⁻²)<input id="stasis-tide-limit" type="number" min="0" max="18" step="0.01" value="12.12"></label>
+        <label>Core clock rides sliding rings<input type="number" id="stasis-rings" min="0" max="25" step="1" value="0"></label>
+      </div>
+      <div class="group" data-levels="13-14">
+        <button type="button" id="crystal-optimize">Find the best spacing and core</button>
+        <p id="crystal-progress" class="muted" role="status"></p>
+      </div>
+    </section>
+  </aside>
+
+  <section class="panel stage spatial" aria-labelledby="map-title">
+    <header id="kit-stage-head" class="kit-stage-head"><p id="kit-step" class="kit-step"></p><h2 id="kit-title"></h2><p id="kit-line" class="muted"></p></header>
+    <div class="panel-heading">
+      <div><h2 id="map-title">Temporal field in 3D</h2><p id="scope-note" class="muted"></p></div>
+      <label class="inline-label" id="field-view-control">View<select id="view"><option value="lattice" selected>Warped lattice</option><option value="well">Clock-rate well</option><option value="slices">Contour slices</option><option value="lines">Magnetic field lines</option></select></label>
+    </div>
+    <div class="toolbar stage-tools">
+        <div class="segments" id="level-field-controls" aria-label="Field layer">
+          <button type="button" data-field="both" id="field-both" aria-pressed="true">Temporal field</button>
+          <button type="button" data-field="gravity" aria-pressed="false">Gravity</button>
+          <button type="button" data-field="magnetic" aria-pressed="false">Magnetic energy</button>
+          <button type="button" data-field="overlap" aria-pressed="false">Magnetic interference</button>
+          <button type="button" data-field="stacks" id="stacks-field" aria-pressed="false" hidden>Ring stacks’ own field</button>
+        </div>
+        <div class="segments" id="beam-mode-tabs" data-levels="12" aria-label="Level 12 view" hidden>
+          <button type="button" data-beammode="near" aria-pressed="false">Chamber icosahedron</button>
+          <button type="button" data-beammode="pulse" aria-pressed="true">Beam</button>
+        </div>
+        <div class="segments" id="beam-field-controls" aria-label="Beam field layer" hidden>
+          <button type="button" data-beamfield="energy" aria-pressed="true">Wave energy</button>
+          <button type="button" data-beamfield="crests" aria-pressed="false">Wave crests</button>
+          <button type="button" data-beamfield="temporal" aria-pressed="false">Temporal field</button>
+          <button type="button" data-beamfield="gravity" aria-pressed="false">Gravity</button>
+          <label class="inline-label" id="beam-time-control">Time<select id="beam-time"><option value="inst" selected>Instantaneous (fluctuating)</option><option value="avg">Average over a cycle</option></select></label>
+          <button type="button" data-beamfield="magnetic" aria-pressed="false" disabled title="These beams are clock-rate waves, and the chamber arrays’ mirrored cubes cancel their magnetism: there is no magnetic field here to show.">Magnetic (none here)</button>
+        </div>
+        <div class="segments camera-tools">
+          <label class="inline-label" id="slice-control" hidden>Slice<select id="slice"><option value="all">Three planes</option><option value="xy">Orbital plane</option><option value="xz">Vertical X–Z</option><option value="yz">Vertical Y–Z</option></select></label>
+          <select id="component" aria-label="Open a nested component"></select>
+          <button type="button" id="scope">Open one chamber</button>
+          <button type="button" id="field-reset">Fit view</button>
+          <button type="button" id="field-face">Look down</button>
+        </div>
+      </div>
+      <nav id="navigation-path" aria-label="Formation navigation"></nav>
+      <canvas id="field" tabindex="0" aria-label="Interactive 3D temporal field. Drag or use arrow keys to rotate. Scroll or use plus and minus to zoom."></canvas>
+      <div id="kit-scene" hidden><canvas id="kit-canvas" role="img" aria-label="Toolkit scene"></canvas><div id="kit-scene-controls" class="toolbar kit-scene-controls"></div></div>
+      <div class="phase-controls">
+        <button type="button" id="play">Play</button>
+        <input type="range" id="phase" min="0" max="1000" value="0" aria-label="Simulation time">
+        <output id="phase-value" for="phase"></output>
+      </div>
+      <p id="kit-caption" class="kit-caption"></p>
+      <nav id="kit-steps" class="kit-steps" aria-label="Build steps"><button type="button" id="kit-prev"></button><button type="button" id="kit-next"></button></nav>
+      <p id="map-note" class="muted"></p>
+      <details class="rate-details" id="stasis-ranking" hidden>
+        <summary>Compare tested chamber designs</summary>
+        <p id="stasis-ranking-note" class="muted"></p>
+        <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Design</th><th scope="col">Lag per hour at budget</th><th scope="col">Center tide (s⁻²)</th><th scope="col">Result</th></tr></thead><tbody id="stasis-ranking-rows"></tbody></table></div>
+      </details>
+    </section>
+
+  <div class="readouts">
+    <section id="kit-info" class="panel kit-info" aria-live="polite"></section>
+    <aside aria-label="Clock readings" class="clock-stack" id="level-clock-readings">
+      <section class="panel traveler">
+        <div><h2 id="rider-title">Clock riding a heavy sphere</h2><p id="rider-frequency"></p></div>
+        <strong id="rider-lag"></strong>
+      </section>
+      <section class="panel clocks">
+        <div class="panel-heading"><h2>Three clock readings</h2><span class="muted">Lag per distant hour</span></div>
+        <label class="inline-label" id="window-control">Accumulation window<select id="clock-window"><option value="1">1 distant hour</option><option value="24">1 distant day</option><option value="8766">1 distant year</option></select></label>
+        <label id="core-choice" hidden>Binary reference<select id="core-mode"><option value="surface">Stand on lattice A</option><option value="center">Hold at barycenter</option></select></label>
+        <div id="clock-cards"></div>
+      </section>
+    </aside>
+    <aside aria-labelledby="beam-3d-clock-title" class="panel clocks" id="beam-3d-readings" hidden>
+      <h2 id="beam-3d-clock-title">Receiver clocks</h2>
+      <label class="rate-control" id="beam-probe-control">Clock<select id="beam-probe"><option value="inside" selected>Inside clock</option><option value="target">Outside clock</option></select></label>
+      <label class="rate-control" id="crystal-probe-control" hidden>Clock<select id="crystal-probe"><option value="core" selected>Crystal core</option><option value="front">Between beam and crystal</option><option value="past">Past the crystal</option><option value="side">Beside the crystal</option><option value="behind">Behind the beam array</option></select></label>
+      <label class="rate-control" id="pulse-probe-control">Clock<select id="pulse-probe"><option value="near">Near axis</option><option value="focus" selected>Focus</option><option value="off">Off axis</option><option value="far">Far axis</option><option value="behind">Behind the array</option></select></label>
+      <canvas id="beam-clocks" role="img" aria-label="Reference and selected receiver clock sharing the experiment timeline"></canvas>
+      <p id="beam-clock-note" class="muted"></p>
+      <div id="beam-3d-probes"></div>
+    </aside>
+  </div>
+</main>
+
+<section class="dock" id="lab-analyses" aria-label="Analyses">
+  <nav class="tabs" role="tablist" aria-label="Analyses">
+    <button type="button" role="tab" data-tab="tab-trace" aria-selected="true">Wave trace</button>
+    <button type="button" role="tab" data-tab="tab-clocks" aria-selected="false">Clock race</button>
+    <button type="button" role="tab" data-tab="tab-build" aria-selected="false">Build-up &amp; tuning</button>
+    <button type="button" role="tab" data-tab="tab-experiments" aria-selected="false">Experiments</button>
+    <button type="button" role="tab" data-tab="tab-notes" aria-selected="false">Notes</button>
+  </nav>
+  <div class="tab-panel" id="tab-trace" role="tabpanel">
+  <section class="panel waves" aria-labelledby="waves-title">
+    <div class="panel-heading"><div><h2 id="waves-title">Temporal wave trace</h2><p id="wave-note" class="muted"></p></div>
+      <div class="segments" id="level-trace-controls"><label class="inline-label">Trace<select id="trace"><option value="wave">Clock-rate trace</option><option value="speed">Chamber speed sweep</option></select></label>
+      <label class="inline-label" id="wave-probe-control">Probe<select id="wave-probe"><option value="core">Surface / center</option><option value="near" selected>Nearby clock</option><option value="far">Distant clock</option></select></label>
+      <button type="button" id="wave-reset">Fit trace</button></div>
+    </div>
+    <canvas id="waves" tabindex="0" aria-label="Interactive 3D waterfall of clock-rate changes. Drag or use arrow keys to rotate. Scroll or use plus and minus to zoom."></canvas>
+    <p class="muted" id="radiation-note"></p>
+  </section>
+  </div>
+  <div class="tab-panel" id="tab-clocks" role="tabpanel" hidden>
+  <section class="panel comparison ticking" aria-labelledby="ticking-title">
+    <div class="panel-heading"><div><h2 id="ticking-title">Ticking clocks at each level’s highest time dilation</h2><p class="muted" id="ticking-note">Each level’s clock runs at its average rate at the slowest site found, relative to a distant clock.</p></div>
+      <div class="segments"><label class="inline-label">Clock sites<select id="peak-region"><option value="surface">Surfaces, cavities and carried clocks</option><option value="core">Include dense core centers</option></select></label><button type="button" id="clock-start">Start clocks</button><button type="button" id="clock-reset">Reset clocks</button>
+      <label class="inline-label">Compare<select id="clock-focus"><option value="all">All levels</option><option value="watched">Selected experiment</option></select></label>
+      <label class="inline-label">Hands<select id="clock-display"><option value="rate">True relative rates</option><option value="magnified">Magnify selected clock’s lag</option></select></label>
+      <label class="inline-label">Playback<select id="clock-speed"><option value="1">Real time</option><option value="7.5" selected>1 reference minute in 8 s</option><option value="30">1 reference minute in 2 s</option></select></label></div>
+    </div>
+    <div class="toolbar"><p id="reference-clock">Reference elapsed <output id="reference-elapsed">0.000 s</output></p>
+      <label class="inline-label">Jump by<select id="clock-jump"><option value="3600">1 hour</option><option value="86400">1 day</option><option value="31557600">1 year</option><option value="3155760000">100 years</option></select></label><button id="clock-advance" type="button">Advance clocks</button></div>
+    <p id="clock-hand-note" class="muted"></p>
+    <p id="clock-experiment-selection" class="muted"></p>
+    <canvas id="clock-faces" aria-label="Clock faces for the reference, the selected experiment and each level’s slowest clock"></canvas>
+    <div class="table-scroll" tabindex="0" aria-label="Ticking comparison of clocks">
+      <table><thead><tr><th scope="col">Level and site</th><th scope="col">Elapsed on this clock</th><th scope="col">Behind the reference</th><th scope="col">Lag per distant hour</th><th scope="col">Steadiness (wobble over its cycle)</th><th scope="col">What slows it</th></tr></thead><tbody id="ticking-rows"></tbody></table>
+    </div>
+  </section>
+  <section class="panel comparison" aria-labelledby="comparison-title">
+    <h2 id="comparison-title">Compare all eleven levels</h2>
+    <p class="muted">Mean lag at each level’s three reference probes, including magnetic field energy, magnetic interference, and any motion of the probe. The distant column uses the selected distance or the nearest valid exterior reference.</p>
+    <div class="table-scroll" tabindex="0" aria-label="Clock comparison across eleven levels">
+      <table><thead><tr><th scope="col">Level</th><th scope="col">Surface / center</th><th scope="col">Nearby</th><th scope="col">Distant</th></tr></thead><tbody id="comparison-rows"></tbody></table>
+    </div>
+  </section>
+  </div>
+  <div class="tab-panel" id="tab-build" role="tabpanel" hidden>
+  <section class="panel comparison" aria-labelledby="ledger-title">
+    <div class="panel-heading"><div><h2 id="ledger-title">One clock, from the chamber up</h2><p class="muted">The same clock, carried through every level that contains it. Each row is what that level adds. Uses the layout and galaxy selected above.</p></div>
+      <label class="inline-label">Clock location<select id="ledger-placement"><option value="site">Held on a chamber’s magnet inside a planet</option><option value="rider">Carried on a heavy sphere inside a planet</option><option value="cavity">Held at a planet’s hollow center</option></select></label></div>
+    <div class="table-scroll" tabindex="0" aria-label="Cumulative clock contributions"><table><thead><tr><th scope="col">What it sits inside</th><th scope="col">Added lag / hour</th><th scope="col">Running total / hour</th><th scope="col">Included</th></tr></thead><tbody id="ledger-rows"></tbody></table></div>
+    <p id="ledger-total"></p>
+  </section>
+  <section class="panel comparison" aria-labelledby="tuner-title">
+    <div class="panel-heading"><div><h2 id="tuner-title">Tune clock rates at every level</h2><p class="muted">Same kind of clock, different arrangements. The highlighted row is the slowest clock at that level. Only the tide-screened rings and Level 8 widths have stability checks; the closer arrangements are clock-rate candidates.</p></div>
+      <label class="inline-label">Clock<select id="tuner-role"><option value="held">Held surface or center</option><option value="near">Held just outside</option><option value="driven">Driven clock at the selected speed</option></select></label></div>
+    <div class="table-scroll" tabindex="0" aria-label="Clock tuning across levels"><table><thead><tr><th scope="col">Level</th><th scope="col">Arrangement</th><th scope="col">Lag / hour</th><th scope="col">vs baseline</th><th scope="col">Clock location</th></tr></thead><tbody id="tuner-rows"></tbody></table></div>
+  </section>
+  <section class="panel comparison" aria-labelledby="findings-title">
+    <div class="panel-heading"><h2 id="findings-title">What changes the planet clock?</h2><button type="button" id="open-findings">Try the tide-screened rings</button></div>
+    <p class="muted">A chamber-site clock carried by a planet at baseline chamber speed. The rates include the parent orbits of each design.</p>
+    <div class="table-scroll" tabindex="0" aria-label="Planet clock across the alternate layouts"><table><thead><tr><th scope="col">Level</th><th scope="col">Baseline planet clock</th><th scope="col">Tide-screened planet clock</th><th scope="col">Alternate core surface</th><th scope="col">Idealized core center</th><th scope="col">Spacing check</th></tr></thead><tbody id="findings-rows"></tbody></table></div>
+  </section>
+  </div>
+  <div class="tab-panel" id="tab-experiments" role="tabpanel" hidden>
+  <section class="panel comparison rate-experiments" aria-labelledby="rate-experiments-title">
+    <h2 id="rate-experiments-title">Clock-rate experiments</h2>
+    <div class="rate-study">
+      <h3>Level 12 chamber beam frequency sweep</h3>
+      <p id="beam-setup" class="muted"></p>
+      <div class="rate-result"><div><strong id="beam-rate"></strong><span id="beam-effect"></span></div></div>
+      <canvas id="beam-chart" role="img" aria-label="Signed clock lag by frequency. The frequency menu and readings table provide the same values."></canvas>
+      <p class="muted">The chart shows seconds of lag per hour. Above zero the clock loses time. Below zero it gains time. Frequencies use a logarithmic scale.</p>
+      <p class="muted">The sweep calculates the change in weak-field gravitational lag, ΔD ≈ GΣmᵢ(1/rᵢ,drive − 1/rᵢ,off)/c², at each held probe. It uses the moving chamber masses and their prescribed strokes.</p>
+      <details class="rate-details"><summary>All frequency readings</summary>
+        <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Frequency</th><th scope="col">Lag per hour</th><th scope="col">Reverse phase</th><th scope="col">Wobble at drive frequency (original phase)</th></tr></thead><tbody id="beam-table"></tbody></table></div>
+      </details>
+      <details class="rate-details"><summary>Freely propagating temporal-wave hypothesis</summary><p id="beam-hypothesis" class="muted"></p></details>
+    </div>
+    <div class="rate-study" id="slow-clock-designs">
+      <div class="panel-heading"><div><h3>One second on your clock per 100 reference seconds</h3><p class="muted">Elapsed time is 36 seconds per reference hour. The gravitational models use the lab’s distant reference clock.</p></div>
+        <label class="inline-label">Level 10 holding stress<select id="rate-target-hold"><option value="limit">At the modeled limit</option><option value="half">Half the limit</option></select></label>
+      </div>
+      <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Clock</th><th scope="col">Elapsed s/s</th><th scope="col">Model requirements</th><th scope="col">Open in lab</th></tr></thead><tbody id="rate-designs"></tbody></table></div>
+      <p class="muted">The held-well results assume a supported spherical equilibrium. Stability of the support remains untested. The rider uses the model’s prescribed ring motion. The muon ring is an ideal orbit for microscopic clocks. <a href="https://www.nature.com/articles/268301a0">CERN muon clock experiment</a> · <a href="https://pdgprod.lbl.gov/pdgprod/pdgLive/Particle.action?node=S004">Muon data</a></p>
+    </div>
+  </section>
+  <section class="panel comparison research" aria-labelledby="research-title">
+    <div class="panel-heading"><div><h2 id="research-title">Temporal waves v2: what makes them, and what they do to clocks</h2><p class="muted">Definitions from <i>A Mathematical Guide to Temporal Mechanics</i>, then four experiments on this lab’s own structures.</p></div><button type="button" id="run-research">Run the experiments</button></div>
+    <div class="table-scroll" tabindex="0" aria-label="Definitions"><table class="definitions"><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">What it means here</th></tr></thead><tbody>
+      <tr><th scope="row">Clock rate</th><td>q = dτ/dt = √(−g₀₀ − 2g₀ᵢvⁱ/c − gᵢⱼvⁱvʲ/c²)</td><td>Ticks of a clock per tick of the reference clock at rest far away.</td></tr>
+      <tr><th scope="row">Temporal field</th><td>D(x, v, t) = 1 − q ≈ U + v²/2c²,&nbsp; U = G Σ mⱼ/(c² rⱼ)</td><td>The fraction of time a clock loses. It depends on the clock’s place <em>and</em> its speed, so a map needs a chosen family of clocks. The 3D views show held clocks (v = 0). Here U also counts magnetic field energy as 2u/c².</td></tr>
+      <tr><th scope="row">Lag</th><td>𝓛 = ∫ D dt,&nbsp; 3600·D = seconds lost per hour</td><td>What the ticking clocks accumulate.</td></tr>
+      <tr><th scope="row">Temporal wave</th><td>δD = D − D̄</td><td>How the clock rate rises and falls about its mean. A zero-mean wave adds nothing to 𝓛 over whole cycles.</td></tr>
+      <tr><th scope="row">Temporal well</th><td>W = −D; in empty space ∇²D = 0</td><td>Empty space cannot hold a local minimum of clock rate. Wells need matter inside them.</td></tr>
+      <tr><th scope="row">Temporal gradient</th><td>∇D = a/c²,&nbsp; ∇∇D = T/c²</td><td>The gravitational pull and tides, in clock-rate units.</td></tr>
+      <tr><th scope="row">Rectification</th><td>R = R₀ − A cos ωt ⇒ D̄ = GM/(c²√(R₀² − A²)) &lt; D_peak = GM/(c²(R₀ − A))</td><td>An oscillating distance raises the mean a little, but always less than holding the mass at its closest point.</td></tr>
+      <tr><th scope="row">Free orbits</th><td>⟨1/r⟩ = 1/a,&nbsp; ⟨v²⟩ = GM/a</td><td>For any Kepler orbit the mean lag depends only on the semimajor axis. Eccentricity changes the swing, not the total.</td></tr>
+    </tbody></table></div>
+    <div id="research-results" hidden>
+      <h3>1 · The Level 3 network: does the field flip?</h3>
+      <p class="muted">Held clocks at the network center and at every cube’s empty center, over 10 s (two breathing cycles and one full cube turn). “Flip” is the correlation between the temporal waves of the two central, bonded cubes: +1 means they rise together, −1 means one rises as the other falls.</p>
+      <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Network</th><th scope="col">Mass</th><th scope="col">Center clock</th><th scope="col">Center wave (± per hour)</th><th scope="col">Cube-center clocks</th><th scope="col">Spread between cubes</th><th scope="col">Cube wave (±)</th><th scope="col">Flip</th></tr></thead><tbody id="research-network"></tbody></table></div>
+      <canvas id="research-flip" aria-label="Temporal waves of the two central cubes in each network"></canvas>
+      <h3>2 · A planet of breathing cubes: is a steady model hiding waves?</h3>
+      <p class="muted">Hollow spherical diamond lattices of cubes (cavity at a quarter of the radius). Every cube breathes and turns in place. The clock is held at the cavity center.</p>
+      <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Lattice</th><th scope="col">Radius</th><th scope="col">Cubes</th><th scope="col">Cavity clock</th><th scope="col">Cavity wave (±)</th><th scope="col">Wave ÷ clock</th></tr></thead><tbody id="research-planet"></tbody></table></div>
+      <h3>3 · Moving the mass itself: a breathing planet</h3>
+      <p class="muted">The whole Level 4 lattice expands and contracts by ±1% once a day. Mass is unchanged; only distances change. ±1% fits inside the bonds’ 0.2 m clearance margin.</p>
+      <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Planet</th><th scope="col">Cavity clock (mean)</th><th scope="col">Cavity wave (±)</th><th scope="col">Change in mean</th><th scope="col">Peak wall speed</th></tr></thead><tbody id="research-pulse"></tbody></table></div>
+      <h3>4 · Orbits: the largest waves</h3>
+      <p class="muted">A clock in free orbit around the Level 7 primary, semimajor axis six primary radii.</p>
+      <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Orbit</th><th scope="col">Closest / farthest</th><th scope="col">Mean lag</th><th scope="col">Wave (±)</th><th scope="col">Peak rate</th><th scope="col">Held at the closest point</th></tr></thead><tbody id="research-orbit"></tbody></table></div>
+      <div id="research-findings" class="findings-text"></div>
+    </div>
+  </section>
+  <p class="links"><a href="orbits.html">Orbit experiments</a></p>
+  </div>
+  <div class="tab-panel" id="tab-notes" role="tabpanel" hidden>
+  <section class="panel assumptions" aria-labelledby="notes-title">
+    <h2 id="notes-title">Model assumptions and references</h2>
+    <p><b>Level 13: temporal crystal.</b> The Level 12 sustained beam fires at a crystal whose centre sits at the beam’s focus. Each lattice site is a chamber icosahedron acting as a point scatterer of the hypothetical field ψ (or, optionally, twelve chamber scatterers). The model solves exact multiple scattering (Foldy–Lax): every scatterer is driven by the beam plus every other scatterer’s outgoing wave. Each scatterer is lossless, 1/α = 1/α₀ + ik/4π for the outgoing convention e<sup>−ikr</sup>, so the crystal redirects and stores the wave but never creates energy. This is the physics of photonic crystals. Planes spaced by half a wavelength reflect the beam (Bragg reflection), and a hollow core inside the mirror becomes a resonator in which the wave builds up by roughly its quality factor Q. The strength dial sets each site’s scattering. “Real gravity” uses k·GM/c² (about 5 × 10⁻²⁰ for an icosahedron at 50 MHz): mass scatters these waves so weakly that the crystal is effectively invisible. A real resonator would also have to carry the stress of the stored wave.</p>
+    <p><b>Level 14 uses two models.</b> The concentric shells use exact spherical junctions, with Schwarzschild vacuum between the shells. At each stationary interface the rate inside is multiplied by √[(1 − 2GM<sub>out</sub>/Rc²)/(1 − 2GM<sub>in</sub>/Rc²)]. A single empty shell saturating the surface energy condition yields 0.2 s/s. With 16 nested shells, the stationary center ticks 0.009511 s per distant second. A prescribed breathing motion of the exterior shell gives 0.008645 s/s averaged over a cycle. The calculation checks compactness and shell stresses. The stationary presets also pass a local radial check for dp/dσ = 0.8. Angular stability and the material needed to hold or drive the shells remain open.</p>
+    <p><b>Temporal mechanics: the energy of a temporal wave.</b> A temporal wave is a swing δD = D − D̄ of the clock rate. In general relativity temporal waves come in two kinds. The squeeze kind (clocks speeding up one way and slowing at right angles) travels freely at the speed of light; pulsar timing arrays report evidence of exactly these swings. The breathing kind, where every clock around a point slows together, is tied to energy: averaged over a small sphere, ⟨δD⟩ = −(4πGr²/6c⁴)(ε + Σp), which is zero in empty space. So the breathing part of a swing stays bound to the masses and energy that make it, and the steady part follows the lapse equation ∇²D = −(4πG/c⁴)(ρc² + 3p). A bound swing stores field energy E<sub>T</sub> = −(c⁴/8πG)∫⟨|∇δD|²⟩dV = ⟨U⟩ − U[ρ̄], which is negative and binding-like, and it radiates nothing in the clock-rate sector. For the base chamber this is about −360 J, against 1.7 GJ of kinetic energy in its balls, with a swing of 4 × 10⁻²³ 4 m out. A breathing temporal wave that crosses empty space on its own needs an extra field: the scalar “breathing” mode of scalar–tensor gravity, which changes clock rates directly. Its coupling to matter is α² = 1/(2ω+3), and the Cassini radio test (Bertotti, Iess &amp; Tortora 2003) gives ω &gt; 40,000. A free swing of amplitude A at angular frequency w then carries u = (2ω+3)c²w²A²/8πG, which is 320,012× the gravitational-wave rate used before. A wavelength of such a wave collapses once (2ω+3)(2π)²A²/3 reaches 1, so no free temporal wave can swing a clock by more than about 0.001 (3.5 s/h), and its rectified lag is under 1 ms/h. Free temporal waves therefore slow time through the gravity of the energy they bring, not through their swings. The steady well in Level 14 depends only on the power stored, so it is unchanged, but the swings for the same power are 566× smaller.</p>
+    <p><b>Level 14 radiation shells.</b> A distribution of massless rays circulating tangentially in a shell gives pressure equal to half its surface energy density. With radiation supplying 70% of the surface energy, the modeled supports match the total pressure of the 16 stationary shells. This preserves the exact 0.009511 s/s center rate. The supports are under tension and pass a local radial check with an assumed material response. The all-radiation equilibrium passes the compactness check and fails the radial stability check. Both use an idealized surface stress tensor for the trapped rays. Angular stability and confinement by a finite-thickness resonator are open.</p>
+    <p><b>Level 14 beam search.</b> The assumed massless scalar field follows coherent multiple scattering. In the weak-field clock calculation the active source is the cycle average of T<sub>00</sub> + ΣT<sub>ii</sub>, which for a canonical scalar follows the squared time derivative of the field. The search normalizes all geometries to the same incident forward power, computes their center lag and largest principal tide, and applies the highest-lag eligible design to the 3D view. The integral samples a 31 m radius with 600 Fibonacci directions and 36 radial nodes, skipping 0.5 m around point scatterers. The driver, scatterer material and supports are outside that calculation. The beam model reports a weak-field estimate while its predicted center lag is at most 0.05. A case beyond that screen needs a full spacetime calculation to check for collapse.</p>
+    <p><b>Choosing a beam geometry.</b> Preset A uses eight in-phase ring apertures aimed at a simple cubic crystal. Preset T uses cylindrical apertures, crystal arms and a 49.94 MHz carrier. The ranking compares both with disk apertures, alternate phasings and other lattices. The resonance trace shows energy at a point. The clock lag depends on the stress integrated around that point. The 3D field display uses a smoothed spatial integral for legibility. Clock readouts use the unsmoothed integral.</p>
+    <p><b>Hyper-focused temporal waves.</b> A lattice of crystals steers temporal waves inward from every direction, so their energy piles up toward the central chamber. In this mode the chamber and all its controls stay as they are; the steering lattice is drawn just outside it (its true radius is in the note), and every clock reads the focused well at its own distance times the chamber's own slowing. Waves crossing in every direction push equally every way (pressure one third of their energy density), and the lattice reflects them at its own radius. Their energy slows clocks at the usual fixed exchange rate, solved exactly in one dimension with no weak-field cap. (The beam-fed chamber presets stop near 0.95 s/s only because the lab's weak-field formula is trusted to 5%.) Holding the waves in balance makes the energy density times the fourth power of the clock rate the same everywhere, so the core's clock slows as one over the fourth root of the focus. Focusing harder never forms a horizon: the compactness settles at 3/7. Up to a focus of about 22 the balance holds itself (core 0.33 s/s). Beyond that it is unstable, and the lattice must keep re-steering the waves within the light-crossing time. The waves must be much shorter than the being's zone; the carrier shown gives a wavelength a tenth of the zone. Power is the stored energy divided by how long the lattice holds its waves (5.15 ms for today's best chamber). The least-focused case reproduces the known limit for radiation held in a box (Sorkin, Wald and Zhang, 1981).</p>
+    <p><b>Designed structures.</b> No shape was assumed. Starting from crystal A, a search added whichever mirror-symmetric set of Hyper Time Cubes most raised the core’s wave energy per watt the lasers actually draw, checked each step by an exact solve, and stopped when nothing helped. The <i>matched shell</i> (712 cubes, 13–19 m out) gives 38× the clock lag per watt of plain crystal A. The <i>temporal reflectors</i> (4,738 cubes out to 40 m, 1,824 of them packed behind and around the lasers to catch their backward-firing half) give about 12,500× with mirror-symmetric lasers. With the standard square-grid discs the same reflectors give about 3,100×, which is why the lasers were redesigned. A mirror-symmetric disc lays out its emitters with the symmetry of its beam line (three-fold rotation and three mirror planes for a cube corner). On its own it changes nothing (preset M); it matters only to a structure tuned to it. The cubes must be held within about 1 mm: 1 mm of random error keeps 82% of the gain, and 1 cm keeps 5%. Power on Level 14 is now the power the lasers actually deliver, measured as the net flux leaving a sphere around everything (the structures absorb nothing). For plain structures that is about 1.6–1.7× the old forward-beam figure, because it counts the backward half. Tide per unit of clock lag is about 8 × 10¹⁵ s⁻² for every structure, so any chamber reaching 0.95 s/s has a center tide near 4 × 10¹⁴ s⁻². The designed presets set the tide limit to 10¹⁵ s⁻²; at the default limit every structure is held to under a second per hour.</p>
+    <p><b>Level 12 sustained beam.</b> The beam view runs every emitter of the hypothetical scalar field continuously, using its firing delay as a phase, and maps the time-averaged intensity relative to the focus on the axial plane and on a cross-section through the focus. Gold outlines mark half power (−3 dB) and blue a tenth (−10 dB). A flat array is mirror-symmetric, so it fires equally in front and behind. The back-wave canceller is an end-fire pair: a copy of each emitter a quarter wavelength behind, fired a quarter cycle earlier. Forward, its wave arrives in step and adds; backward, it arrives half a cycle late and cancels, leaving 0.1–0.6% behind at the same total emitter strength. Ordinary wave physics allows this canceller even though no mirror for gravitational or temporal waves exists. The emitter strength is assumed. For scale, the readout gives the energy flux a metric wave of the same amplitude would carry through the focal spot, c³ω²A²/(32πG) × spot area, and the general-relativity clock lag that energy would cause, D ≈ 1.5·P/(c⁵/G), independent of frequency.</p>
+    <p>All lags compare with a stationary clock at infinity. Level 1 is the research record’s large chamber (scale s = 5, 4.61 m across) with the 1,000× mass multiplier: 5,050 t. Levels 2–8 are built from the same chamber.</p>
+    <p><b>Chamber motion (research record §6–7).</b> A tilted central magnet precesses about Z at 2 Hz. Three outer magnets orbit at 2 Hz on 0.65, 0.45 and 0.85 m tracks in initially perpendicular planes, and each plane turns about two axes (0.4 Hz, then 0.26–0.34 Hz). Six spheres in three opposed pairs turn about the (1,1,1) diagonal at 2 Hz and precess about Z at 0.4 Hz. Their radii breathe 1.75 ± 0.25 m in a traveling 120° pattern, with bounded tilts. Each sphere spins at 20 Hz. The whole chamber turns about Z, then X, at 2 Hz each. Positions match all_axis_chamber.py to rounding error.</p>
+    <p><b>Level 11: held well + stability shell.</b> The same held ball, with the stacks rebuilt on the chamber’s pattern: three mirrored pairs in the X–Y, Y–Z and Z–X planes, 120° apart in phase, each stack in its own band of radii. Its center has no tide from the stacks (cubic symmetry) and no net spin about any axis. <b>Turning (Levels 10–11):</b> the stacks’ frames can turn on two perpendicular axes, like the chamber’s whole-chamber rotation. Riders then combine the frame’s velocity u with the ring’s velocity w by relativistic addition, γ = γ_u·γ_w·(1 + u·w/c²): the speeds add where they line up and subtract where they oppose.</p>
+    <p><b>Level 10: held well + ring stack.</b> From here on every structure is assumed held and driven by a mechanism, as the cube and chamber already are. The only limits are relativity’s: no stress larger than the energy density, and stresses and energy gravitate. The well is a ball of the Level 4 diamond lattice with a cavity a tenth of its radius, held by tangential stress only. Equilibrium needs stress ÷ energy density = m/(2(r − 2m)), so the limit allows 2GM/rc² = 0.8 at its edge (about 1 AU across) and half the limit allows 2/3. An optional held mantle keeps that value out to ten times the radius. In the cavity sit two mirrored stacks of coaxial rings, the base chamber’s logic made continuous. Each ring slides at a fixed speed on the one inside it, so rapidities add: the top ring has γ = cosh(N·artanh(step)). Unlike the chamber’s four rotations, the speeds stay lined up all the time. The twin stack turns the other way, so the net spin is zero. The rider’s clock runs at α(cavity)/γ: the well and the speed multiply. Not modelled: the rings’ own gravity and energy (small for light rings), and how the stack is assembled while moving.</p>
+    <p><b>Level 9: Einstein cluster of cubes.</b> A separate branch built straight from Level 2 cubes (or diamond networks, or whole planet lattices). Every unit is on its own circular orbit and nothing else holds it up. Circular orbits at one radius are great circles, and any two great circles cross; a layer also can’t be filled with a smooth flow of orbits (a tangent flow on a sphere must stop somewhere: the hairy-ball theorem). So each radius carries one ring of units nose to tail, rings sit one unit width apart, and each is tilted on two axes from the one inside it. Rings at different radii never touch, so nothing collides. The deepest profile fills every lane until 2GM(r)/rc² reaches the lab’s orbit-stability screen of 1/3, then keeps every orbit at the screen (0.5c) out to the edge. The clock rate is integrated exactly in general relativity: d ln α/dr = m/(r(r − 2m)). Not modelled: each ring keeping its exact spacing over many laps (assumed, like the planet lattice’s spacing), and collective radial stability of the whole cluster.</p>
+    <p><b>Level 3 v2: diamond network.</b> Cubes sit on a diamond lattice: each has four bonded neighbours, all on the other sublattice. The cluster is a closed shell around a bond midpoint (38, 56 or 116 cubes), so it is inversion symmetric with equal numbers on each sublattice. Each cube breathes and turns about its own center. “Flipped” runs the second sublattice half a breathing cycle later, so bonded cubes breathe in antiphase and can sit closer: 16.94 m bonds against 18.01 m in step, each with 0.2 m clearance.</p>
+    <p><b>Planets v2.</b> Each planet is a hollow spherical cut-out of the same diamond lattice: eight 5,050 t chambers per site and 3√3/(8d³) sites per m³. That gives 5,402 kg/m³ flipped (0.964 Earth masses) or 4,494 kg/m³ in step. The cavity is a quarter of the radius. Levels 5–8 scale with this planet mass.</p>
+    <p><b>Archived research network (§12–13).</b> The cube is eight mirror-image chambers at (±A, ±A, ±B). The network is six such cubes placed by the 24 signed cyclic permutations around (L ± B, A, A). A = 3.5 ± 0.7 m, B (120° later) and L = 16 ± 2 m (240° later) breathe at 0.2 Hz. The whole formation turns at 0.5 Hz about Z and 0.4 Hz about X. The network’s mean center rate matches the published 1.124623 × 10⁻²⁰.</p>
+    <p><b>Temporal field.</b> Clock rate is set by all the energy present: the mass of the bodies, the energy in each magnet’s own field, and the magnetic interference energy where two fields cross, B<sub>1</sub>·B<sub>2</sub>/μ<sub>0</sub>. Interference adds energy where fields line up and removes it where they oppose. Outside two magnets it totals −⅓ m<sub>2</sub>·B<sub>1</sub>(r<sub>2</sub>), which a direct 3D integration reproduces to 0.4%. Electromagnetic stress has zero trace, so the near-zone source is twice the energy density. The gravity–magnetic cross term is second order and far below every value shown.</p>
+    <p><b>Magnets above Level 3.</b> A mirror flips a magnetic moment, so each cube’s eight moments cancel exactly at every instant. A network, and so a planet, has no net moment and no large-scale field. Each chamber keeps its local field energy (1.8 × 10⁻²¹ of its mass at 1 T), and that energy gravitates with the chamber matter. Interior magnet energy, coil currents, drive stresses and supports are not modeled.</p>
+    <p>The speed slider adds externally supplied kinetic energy to the selected sphere or orbiting-magnet centers in every chamber. The separate central bodies in Levels 6 and 7 keep their masses. Level 4 uses two spherical mass bands. Level 5 uses an equal circular binary. Levels 6 and 7 use coplanar circular rings.</p>
+    <p>Level 8’s hollow galaxy uses circular tracer orbits in an Einstein cluster with a constant clock rate in the cavity. The black-hole option is a comparison using test orbits in a Kerr spacetime.</p>
+    <div class="links"><a href="https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S5.html">Weak-field gravity and radiation</a><a href="https://www.scielo.org.mx/pdf/rmf/v63n5/0035-001X-rmf-63-05-466.pdf">A rotating magnetic dipole</a><a href="https://openstax.org/books/university-physics-volume-3/pages/5-key-equations">Relativistic energy and clocks</a><a href="https://link.springer.com/article/10.1140/epjc/s10052-020-7948-0">Einstein clusters</a></div>
+  </section>
+  </div>
+</section>
+</body>
+</html>

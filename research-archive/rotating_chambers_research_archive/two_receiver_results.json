@@ -1,0 +1,117 @@
+{
+  "seed": 20261208,
+  "trials": 2000,
+  "bits_per_trial": 5,
+  "total_bits": 10000,
+  "coherent_amplitude": 2.0,
+  "receiver_A_noiseless_correct": 10000,
+  "receiver_A_max_amplitude_error": 2.0114655421281033e-15,
+  "joint_retracing_max_error": 2.0740677722252305e-15,
+  "final_state_max_error": 2.0114655421281033e-15,
+  "max_gate_unitarity_error": 3.3839243376390966e-16,
+  "erased_max_emission": 0.0,
+  "A_emission_energy_ratio": 0.9999999999999998,
+  "first_example": {
+    "sent": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "retrieved": [
+      0,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "results": [
+    {
+      "name": "No reversal; B shielded",
+      "leakage_power_fraction": 0,
+      "correct": 4981,
+      "total": 10000,
+      "accuracy": 0.4981,
+      "ci95": [
+        0.48830286212651347,
+        0.5078985970672951
+      ],
+      "theoretical_accuracy": 0.5,
+      "max_B_coherent_amplitude": 0.0,
+      "B_trace_distance_ideal_BPSK": 0.0
+    },
+    {
+      "name": "Exact reversal; B shielded",
+      "leakage_power_fraction": 0,
+      "correct": 4981,
+      "total": 10000,
+      "accuracy": 0.4981,
+      "ci95": [
+        0.48830286212651347,
+        0.5078985970672951
+      ],
+      "theoretical_accuracy": 0.5,
+      "max_B_coherent_amplitude": 0.0,
+      "B_trace_distance_ideal_BPSK": -0.0
+    },
+    {
+      "name": "Exact reversal; B shielded during loading only, open during retrieval",
+      "leakage_power_fraction": 1,
+      "correct": 9999,
+      "total": 10000,
+      "accuracy": 0.9999,
+      "ci95": [
+        0.9994337311025987,
+        0.9999823473263989
+      ],
+      "theoretical_accuracy": 0.9999683287581669,
+      "max_B_coherent_amplitude": 2.000000000000001,
+      "B_trace_distance_ideal_BPSK": 0.9999999437324111
+    },
+    {
+      "name": "Exact reversal; 1% power leakage to B",
+      "leakage_power_fraction": 0.01,
+      "correct": 6579,
+      "total": 10000,
+      "accuracy": 0.6579,
+      "ci95": [
+        0.6485426325933982,
+        0.6671361007211422
+      ],
+      "theoretical_accuracy": 0.6554217416103242,
+      "max_B_coherent_amplitude": 0.2000000000000001,
+      "B_trace_distance_ideal_BPSK": 0.38452075501042676
+    },
+    {
+      "name": "Exact reversal; 10% power leakage to B",
+      "leakage_power_fraction": 0.1,
+      "correct": 8990,
+      "total": 10000,
+      "accuracy": 0.899,
+      "ci95": [
+        0.8929399967749085,
+        0.9047535725252915
+      ],
+      "theoretical_accuracy": 0.8970483946339658,
+      "max_B_coherent_amplitude": 0.6324555320336762,
+      "B_trace_distance_ideal_BPSK": 0.8933663761331879
+    },
+    {
+      "name": "Erase A memory; reverse; B open",
+      "leakage_power_fraction": 1,
+      "correct": 4981,
+      "total": 10000,
+      "accuracy": 0.4981,
+      "ci95": [
+        0.48830286212651347,
+        0.5078985970672951
+      ],
+      "theoretical_accuracy": 0.5,
+      "max_B_coherent_amplitude": 0.0,
+      "B_trace_distance_ideal_BPSK": 0.0
+    }
+  ],
+  "limitations": "Ideal passive linear coherent modes; perfect control is imposed. Shielding is a modeled zero coupling, not measured. No full electromagnetic/gravitational geometry or new time law."
+}

@@ -120,7 +120,8 @@ const chargePartLevel=()=>Number(element('level').value)===chargeSceneLevel;
 const chargePartNames={chamber:'part 1 · new base Time Chamber',hyper:'part 2 · Hyper Time Cube',emitter:'part 3 · Temporal Emitter',laser:'part 4 · Temporal Laser'};
 const sceneTag=fallback=>chargePartLevel()?'Level 15 · '+(chargePartNames[element('charge-geometry').value]??'')+' · ':fallback;
 function configuration(level,beta,source) {
-  if(level===1&&chargePartLevel())return {...lab.configuration(1,beta,false,source),pattern:'sync'};
+  // Level 15's parts 1 and 2: one new base chamber, or twelve of them on the Hyper Time Cube's icosahedron.
+  if(level===1&&chargePartLevel())return {...lab.configuration(1,beta,false,source,element('charge-geometry').value==='hyper'),pattern:'sync'};
   if(level===10)return readings.stackWell({...stackInputs(),layout:'coaxial'});
   if(level===11)return readings.stackWell({...stackInputs(),layout:'shell'});
   if(level===9)return readings.einstein(einsteinInputs());
@@ -273,7 +274,7 @@ function setup() {
   element('core-choice').hidden=level!==5;
   element('dipole-frequency').placeholder=rounded(sourcesLab.defaultSpin(config));
   element('timescale-control').hidden=true;
-  element('scope-note').textContent=chargePartLevel()&&level===1?sceneTag('')+'temporal-charged spheres, all three pairs breathing in sync, Core Magnet volume spring · one breath shown per cycle (really 50 MHz) · '+rounded(config.mass/1000)+' t':(level===1?(archive?'Archive chamber · 40.4 kg':'Building-block chamber · '+rounded(config.mass/1000)+' t'):names[level]+' · '+(history.length?'Local frame of the selected component':'Field and motion in the formation frame'));
+  element('scope-note').textContent=chargePartLevel()&&level===1?sceneTag('')+(config.hyper?'twelve base chambers on an icosahedron 7 m from the centre, sliding ±0.25 m in step while every chamber’s spheres breathe in sync':'temporal-charged spheres, all three pairs breathing in sync, Core Magnet volume spring')+' · one breath shown per cycle (really 50 MHz) · '+rounded(config.mass/1000)+' t':(level===1?(archive?'Archive chamber · 40.4 kg':'Building-block chamber · '+rounded(config.mass/1000)+' t'):names[level]+' · '+(history.length?'Local frame of the selected component':'Field and motion in the formation frame'));
   element('scope').hidden=Boolean(beamView)||level===1;
   element('play').disabled=!beamView&&!viewState.period;
   element('phase').disabled=element('play').disabled;
@@ -2221,9 +2222,12 @@ function renderBeamProbes(probes) {
 // at full breathing speed, and the round temporal wave each in-sync breath sends out (drawn to the scene's scale;
 // the real wavelength at 50 MHz is 6 m).
 function paintChargeChamber(list,f){
-  const bodies=f.bodies.bodies, core=bodies.find(b=>b.type==='core'), project=f.project;
-  if(!core)return;
+  const all=f.bodies.bodies, project=f.project, cores=all.filter(b=>b.type==='core');
+  if(!cores.length)return;
   const speed=Math.abs(Math.sin(lab.TAU*f.gravityPhase));
+  // Coils from each chamber's Core Magnet to its own six spheres (one chamber, or twelve in the Hyper Time Cube).
+  for(const core of cores){
+  const bodies=all.filter(b=>b.chamber===core.chamber);
   for(const b of bodies.filter(q=>q.type==='body')){
     const n=b.p.map((x,m)=>x-core.p[m]), L=Math.hypot(...n), u=n.map(x=>x/L);
     const side=Math.abs(u[2])<.9?[0,0,1]:[1,0,0];
@@ -2237,6 +2241,9 @@ function paintChargeChamber(list,f){
     const q=project(b.p), e=project(b.p.map((x,m)=>x+(m===1?b.r:0))), r=Math.hypot(e[0]-q[0],e[1]-q[1]);
     if(speed>.05)list.custom(q[2]+1e-6,c=>{c.globalAlpha=.45*speed;disk(c,q[0],q[1],r*1.08,'#ffd18c',null);c.globalAlpha=1;});
   }
+  }
+  // Round wave rings leaving the whole assembly, centred on it.
+  const core={p:cores.length>1?[0,0,0]:cores[0].p}, bodies=all;
   const R=Math.max(...bodies.filter(q=>q.type==='body').map(b=>Math.hypot(...b.p.map((x,m)=>x-core.p[m])))), reach=1.25*f.side;
   for(let k=0;k<2;k++){
     const age=(f.gravityPhase+.25+k*.5)%1, r=R+(reach-R)*age;

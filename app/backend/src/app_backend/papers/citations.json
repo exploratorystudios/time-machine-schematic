@@ -1,0 +1,3547 @@
+{
+  "generated": "2026-12-12",
+  "note": "Extracted from Austin's files; every entry lists where he cites it.",
+  "citations": [
+    {
+      "id": "berkeley-139-ps8-circular-orbit-clocks",
+      "title": "UC Berkeley Physics 139, Problem Set 8 solutions (circular-orbit clock rates)",
+      "authors": [],
+      "year": 2014,
+      "venue": "UC Berkeley course notes",
+      "url": "https://bohr.physics.berkeley.edu/classes/139/s14/solutions/PS8sol.pdf",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "clocks",
+        "orbits",
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 806,
+          "context": "[Circular-orbit clock rates]"
+        }
+      ]
+    },
+    {
+      "id": "carroll-gr-notes-ch7-schwarzschild",
+      "title": "Lecture Notes on General Relativity, chapter 7: the Schwarzschild solution (NED reprint)",
+      "authors": [
+        "Sean M. Carroll"
+      ],
+      "year": 1997,
+      "venue": "NASA/IPAC Extragalactic Database (lecture notes)",
+      "url": "https://w0.ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll7.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "orbits"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 807,
+          "context": "[Schwarzschild orbit stability]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "latticeOrbitStatus",
+          "line": 348,
+          "context": "d compares clocks to a distant stationary clock. Use Outer gap clock to inspect a localized gap. FCC geometry · Spherical compactness · [Circular orbits]"
+        }
+      ]
+    },
+    {
+      "id": "carroll-gr-notes-ch6-weak-fields",
+      "title": "Lecture Notes on General Relativity, chapter 6: weak fields and gravitational radiation (NED reprint)",
+      "authors": [
+        "Sean M. Carroll"
+      ],
+      "year": 1997,
+      "venue": "NASA/IPAC Extragalactic Database (lecture notes)",
+      "url": "https://ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll6.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-waves"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report.md",
+          "anchor": null,
+          "line": 23,
+          "context": "hanical drive would need to be included in a self-consistent source model. [Level 12 field sampler](chamber-beam.js) · [Weak-field gravity and radiation]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report.md",
+          "anchor": null,
+          "line": 45,
+          "context": "agnetic stress-energy and through the motion it causes. The drive and its reaction forces belong in the same calculation. [Retarded weak-field equations]"
+        }
+      ]
+    },
+    {
+      "id": "einstein-online-how-time-is-made",
+      "title": "Einstein Online: How time is made",
+      "authors": [
+        "Max Planck Institute for Gravitational Physics"
+      ],
+      "year": null,
+      "venue": "Einstein Online",
+      "url": "https://www.einstein-online.info/en/spotlight/how-time-is-made/",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-time-dilation",
+        "clocks"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 808,
+          "context": "[Gravitational time dilation]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal_mechanics_guide.pdf",
+          "anchor": "page=16",
+          "line": 16,
+          "context": "PDF p.16 \"Established physics references\" (line = page number; extracted from PDF streams, no pdftotext)"
+        }
+      ]
+    },
+    {
+      "id": "einstein-online-time-dilation",
+      "title": "Einstein Online: Time dilation",
+      "authors": [
+        "Max Planck Institute for Gravitational Physics"
+      ],
+      "year": null,
+      "venue": "Einstein Online",
+      "url": "https://www.einstein-online.info/en/explandict/time-dilation/",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-time-dilation",
+        "clocks"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal_mechanics_guide.pdf",
+          "anchor": "page=16",
+          "line": 16,
+          "context": "PDF p.16 \"Established physics references\" (line = page number; extracted from PDF streams, no pdftotext)"
+        }
+      ]
+    },
+    {
+      "id": "einstein-online-gw-waves",
+      "title": "Einstein Online: The wave nature of simple gravitational waves",
+      "authors": [
+        "Max Planck Institute for Gravitational Physics"
+      ],
+      "year": null,
+      "venue": "Einstein Online",
+      "url": "https://www.einstein-online.info/en/spotlight/gw_waves/",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-waves"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal_mechanics_guide.pdf",
+          "anchor": "page=16",
+          "line": 16,
+          "context": "PDF p.16 \"Established physics references\" (line = page number; extracted from PDF streams, no pdftotext)"
+        }
+      ]
+    },
+    {
+      "id": "ligo-what-are-gw",
+      "title": "What are gravitational waves?",
+      "authors": [
+        "LIGO Laboratory"
+      ],
+      "year": null,
+      "venue": "LIGO Caltech",
+      "url": "https://www.ligo.caltech.edu/LA/page/what-are-gw",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-waves"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 809,
+          "context": "[Gravitational waves]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal_mechanics_guide.pdf",
+          "anchor": "page=16",
+          "line": 16,
+          "context": "PDF p.16 \"Established physics references\" (line = page number; extracted from PDF streams, no pdftotext)"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-astro-ph-0606510-ring-stability",
+      "title": "Linear stability of ring systems (Maxwell ring stability)",
+      "authors": [
+        "Robert J. Vanderbei",
+        "Egemen Kolemen"
+      ],
+      "year": 2007,
+      "venue": "Astronomical Journal",
+      "url": "https://arxiv.org/html/astro-ph/0606510v2#S9",
+      "doi": null,
+      "arxiv": "astro-ph/0606510",
+      "topics": [
+        "orbits",
+        "stability"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 810,
+          "context": "[Maxwell ring stability]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/index.html",
+          "anchor": "convergence",
+          "line": 142,
+          "context": "[Maxwell ring stability]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/interplanetary-3d/index.html",
+          "anchor": "release-finding",
+          "line": 163,
+          "context": "[Orbital ring stability]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "orbitHierarchyModel",
+          "line": 248,
+          "context": "[Circular ring equilibria and stability]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level-8.html",
+          "anchor": "polygon-note",
+          "line": 103,
+          "context": "Einstein cluster solution [Ring stability]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/orbits.html",
+          "anchor": "results",
+          "line": 86,
+          "context": "Spherical Kerr orbits Kerr geodesic frequencies [Maxwell ring stability]"
+        }
+      ]
+    },
+    {
+      "id": "niac-793-miller-dipole-force",
+      "title": "NIAC final report 793 (Miller): magnetic dipole force model",
+      "authors": [
+        "Miller"
+      ],
+      "year": null,
+      "venue": "NASA Institute for Advanced Concepts final report",
+      "url": "https://www.niac.usra.edu/files/studies/final_report/793Miller.pdf#page=22",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "electromagnetism"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 811,
+          "context": "[Magnetic dipole force]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/index.html",
+          "anchor": "convergence",
+          "line": 143,
+          "context": "[Dipole force model]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/outside-field.html",
+          "anchor": "magnetic-finding",
+          "line": 115,
+          "context": "[Dipole force scaling]"
+        }
+      ]
+    },
+    {
+      "id": "nasa-jupiter-fact-sheet",
+      "title": "Jupiter Fact Sheet",
+      "authors": [
+        "NASA NSSDCA"
+      ],
+      "year": null,
+      "venue": "NASA Goddard Space Flight Center",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "electromagnetism",
+        "astrophysics"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 812,
+          "context": "[Jupiter’s magnetic field]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/index.html",
+          "anchor": "convergence",
+          "line": 144,
+          "context": "[Jupiter field benchmark]"
+        }
+      ]
+    },
+    {
+      "id": "roe-gr-notes-2021",
+      "title": "General relativity lecture notes (2021), weak-field clock rates",
+      "authors": [],
+      "year": 2021,
+      "venue": "Royal Observatory Edinburgh, University of Edinburgh",
+      "url": "https://www.roe.ac.uk/japwww/teaching/gr/GR_notes_2021.pdf#page=14",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-time-dilation",
+        "clocks",
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 813,
+          "context": "[Weak-field clock rates]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/outside-field.html",
+          "anchor": "magnetic-finding",
+          "line": 113,
+          "context": "[Weak-field clock rates]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/interplanetary-3d/index.html",
+          "anchor": "release-finding",
+          "line": 165,
+          "context": "[Weak-field clock rates]"
+        }
+      ]
+    },
+    {
+      "id": "moeckel-central-configurations",
+      "title": "Central configurations (lecture notes)",
+      "authors": [
+        "Richard Moeckel"
+      ],
+      "year": null,
+      "venue": "University of Minnesota",
+      "url": "https://www-users.cse.umn.edu/~rmoeckel/notes/CentralConfigurations.pdf#page=7",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "orbits",
+        "newtonian-gravity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 814,
+          "context": "[Newtonian collapse from rest]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/interplanetary-3d/index.html",
+          "anchor": "release-finding",
+          "line": 162,
+          "context": "[Newtonian central configurations]"
+        }
+      ]
+    },
+    {
+      "id": "ligo-o1-stochastic-non-gr",
+      "title": "Science summary: search for non-GR polarizations in the stochastic gravitational-wave background (O1)",
+      "authors": [
+        "LIGO Scientific Collaboration",
+        "Virgo Collaboration"
+      ],
+      "year": null,
+      "venue": "ligo.org science summaries",
+      "url": "https://ligo.org/science-summaries/O1StochNonGR/",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-waves",
+        "experiment"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 815,
+          "context": "[Gravitational-wave polarizations]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s2",
+          "line": 113,
+          "context": "ry and measurement are specified. Vacuum GR’s observed tensor-wave description does not supply that extra degree of freedom. [LIGO polarization analysis]"
+        }
+      ]
+    },
+    {
+      "id": "nanograv-15yr-gwb",
+      "title": "The NANOGrav 15 yr data set: evidence for a gravitational-wave background",
+      "authors": [
+        "G. Agazie",
+        "NANOGrav Collaboration"
+      ],
+      "year": 2023,
+      "venue": "Astrophysical Journal Letters 951, L8",
+      "url": "https://arxiv.org/abs/2306.16213",
+      "doi": null,
+      "arxiv": "2306.16213",
+      "topics": [
+        "gravitational-waves",
+        "pulsar-timing",
+        "experiment"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 816,
+          "context": "[NANOGrav timing evidence]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s2",
+          "line": 112,
+          "context": "local result for the stated clock arrangement. A wave can still affect a timing link through the path taken by the signal. [NANOGrav timing correlations]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 597,
+          "context": "- G. Agazie et al. (NANOGrav), \"The NANOGrav 15 yr data set: evidence for a gravitational-w"
+        }
+      ]
+    },
+    {
+      "id": "damour-esposito-farese-1993",
+      "title": "Nonperturbative strong-field effects in tensor-scalar theories of gravitation",
+      "authors": [
+        "T. Damour",
+        "G. Esposito-Farèse"
+      ],
+      "year": 1993,
+      "venue": "Physical Review Letters 70, 2220",
+      "url": "https://doi.org/10.1103/PhysRevLett.70.2220",
+      "doi": "10.1103/PhysRevLett.70.2220",
+      "arxiv": null,
+      "topics": [
+        "scalar-tensor",
+        "scalarization"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 817,
+          "context": "[Spontaneous scalarization]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s12",
+          "line": 382,
+          "context": "an develop a growing mode for some choices of the coupling. That gives a mechanism to test where the charge might come from. [Damour and Esposito-Farèse]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 24,
+          "context": "- In scalar–tensor gravity of the Damour–Esposito-Farèse type, dense matter scalarizes and acquires temporal charge by i"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 157,
+          "context": "the matter acquires order-one charge. This is called spontaneous scalarization (Damour & Esposito-Farèse 1993)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 520,
+          "context": "So, within Damour–Esposito-Farèse-type scalar–tensor gravity and today's observations, **temporal"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 590,
+          "context": "- T. Damour and G. Esposito-Farèse, \"Nonperturbative strong-field effects in tensor-scalar"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 1,
+          "context": "// Time Stasis Chamber re-solved in scalar–tensor gravity (Damour–Esposito-Farèse, A = exp(βφ²/2), α = βφ)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 7,
+          "context": "// Equations (Damour & Esposito-Farèse 1993, generalised to anisotropic matter):"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/scalarization.cjs",
+          "anchor": null,
+          "line": 1,
+          "context": "// Temporal charge from spontaneous scalarization (Damour & Esposito-Farèse 1993, PRL 70, 2220)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 1,
+          "context": "// Time Stasis Chamber re-solved in scalar–tensor gravity (Damour–Esposito-Farèse, A = exp(βφ²/2), α = βφ)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 7,
+          "context": "// Equations (Damour & Esposito-Farèse 1993, generalised to anisotropic matter):"
+        }
+      ]
+    },
+    {
+      "id": "bertotti-iess-tortora-2003-cassini",
+      "title": "A test of general relativity using radio links with the Cassini spacecraft",
+      "authors": [
+        "B. Bertotti",
+        "L. Iess",
+        "P. Tortora"
+      ],
+      "year": 2003,
+      "venue": "Nature 425, 374",
+      "url": "https://www.nature.com/articles/nature01997",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "experiment",
+        "general-relativity",
+        "scalar-tensor"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": "base-chamber-hurdles-title",
+          "line": 473,
+          "context": "the charge ordinary matter could have. In the weak-field comparison used here, Cassini’s radio timing limits the extra pull on ordinary matter. The proposed pi…"
+        },
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 818,
+          "context": "[Cassini’s limit on extra gravity effects]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s3",
+          "line": 149,
+          "context": "Cassini’s time-delay measurements constrain the ordinary-matter coupling in the massles"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s4",
+          "line": 169,
+          "context": "lies them. An alternative theory could change how charge develops at high density. That possibility has its own tests in §12. [Cassini time-delay result]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 389,
+          "context": "B. Bertotti, L. Iess and P. Tortora, “A test of general relativity using radio links with the Cassini spacecraft”, Nature 425, 374 (2003). [nature.com]"
+        },
+        {
+          "file": "time_machine.html",
+          "anchor": "temporal-energy-law",
+          "line": 100,
+          "context": "Free temporal wave (scalar breathing mode, Cassini limit)"
+        },
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 407,
+          "context": "changes clock rates directly. Its coupling to matter is α² = 1/(2ω+3), and the Cassini radio test (Bertotti, Iess & Tortora 2003) gives ω > 40,000. A free swin…"
+        },
+        {
+          "file": "lab/clock-rate-experiments.js",
+          "anchor": null,
+          "line": 24,
+          "context": "arths. Temporal charge is an assumption: it needs 1,700–1,000,000× the coupling Cassini allows ordinary matter.',"
+        },
+        {
+          "file": "lab/viewer.js",
+          "anchor": null,
+          "line": 1733,
+          "context": "// Cassini (Bertotti, Iess & Tortora 2003) gives ω > 40,000. The old stand-in was the grav"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/clock-rate-experiments.js",
+          "anchor": null,
+          "line": 24,
+          "context": "arths. Temporal charge is an assumption: it needs 1,700–1,000,000× the coupling Cassini allows ordinary matter.',"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "temporal-energy-law",
+          "line": 97,
+          "context": "Free temporal wave (scalar breathing mode, Cassini limit)"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 399,
+          "context": "changes clock rates directly. Its coupling to matter is α² = 1/(2ω+3), and the Cassini radio test (Bertotti, Iess & Tortora 2003) gives ω > 40,000. A free swin…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 58,
+          "context": "u = (2ω+3) c² w² A² / 8πG        (ω > 40,000 from the Cassini test)"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 119,
+          "context": "- The free breathing mode's energy is positive while ω > −3/2, and Cassini measured ω > 40,000."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 234,
+          "context": "- Brans & Dicke (1961), scalar–tensor gravity · Bertotti, Iess & Tortora (2003), the Cassini bound on ω"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 156,
+          "context": "- Far from dense matter, φ ≈ 0 and the charge vanishes, which satisfies Cassini."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 204,
+          "context": "- **Boundary conditions:** φ → 0 far away (the Cassini condition). Inside the room φ is constant, so the room is exactly flat."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 362,
+          "context": "- Outside, φ = 0: our vacuum, with nothing for Cassini, pulsars or GW170817 to see."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 600,
+          "context": "- B. Bertotti, L. Iess and P. Tortora, \"A test of general relativity using radio links with t"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "temporal-energy-law",
+          "line": 100,
+          "context": "Free temporal wave (scalar breathing mode, Cassini limit)"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 407,
+          "context": "changes clock rates directly. Its coupling to matter is α² = 1/(2ω+3), and the Cassini radio test (Bertotti, Iess & Tortora 2003) gives ω > 40,000. A free swin…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/viewer.js",
+          "anchor": null,
+          "line": 1733,
+          "context": "// Cassini (Bertotti, Iess & Tortora 2003) gives ω > 40,000. The old stand-in was the grav"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/bubble.cjs",
+          "anchor": null,
+          "line": 5,
+          "context": "// Outside φ = 0: our vacuum, no charge, nothing for Cassini, pulsars or GW170817 to see (range λ ≪ 20 m)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/chamber-parts.py",
+          "anchor": null,
+          "line": 3,
+          "context": "eps=1.25e-5          # temporal (scalar) force ÷ gravity for ordinary matter: Cassini bound 1/(2ω+3), ω>40,000"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/chamber-parts.py",
+          "anchor": null,
+          "line": 37,
+          "context": "ity) for research chamber at Q=1e11:',f\"{gneed/(G*5.05e6/c**2*k*sq):.1e}\", '= x Cassini bound', f\"{gneed/(G*5.05e6/c**2*k*sq)/eps:.1e}\")"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/ground-truth.md",
+          "anchor": null,
+          "line": 66,
+          "context": "- Ordinary matter couples to that mode at most 4(q/m)² ≤ 1.25e-5 (Cassini), i.e. **q/m ≤ 1.8e-3** ✔. At that coupling (or at gravity-only strength, s = 4"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 12,
+          "context": "// Shoot on φ_R so that φ(∞) = 0 (Cassini: ordinary matter far away has no temporal charge)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/scalarization.cjs",
+          "anchor": null,
+          "line": 3,
+          "context": "coupling to the scalar (temporal charge per mass) is α(φ) = βφ: ~0 where φ ≈ 0 (Cassini), order one"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 12,
+          "context": "// Shoot on φ_R so that φ(∞) = 0 (Cassini: ordinary matter far away has no temporal charge)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-design.cjs",
+          "anchor": null,
+          "line": 20,
+          "context": "the trapped waves = α·Φ, Φ from the wave energy (Einstein frame), vs the stiff Cassini value α0·Φ"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-design.cjs",
+          "anchor": null,
+          "line": 21,
+          "context": ")     2m/r    φ       α=βφ    A(φ)    Jordan/Einstein density   wave swing now (Cassini-stiff before)');"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-final-check.cjs",
+          "anchor": null,
+          "line": 17,
+          "context": "console.log(`  Rule 4: wave swing at the room wall ±${sw.toExponential(2)} (Cassini-stiff design: ±${(Phi/Math.sqrt(80003)).toExponential(2)}); blocking to 1e-…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/time-chamber-coupling.md",
+          "anchor": null,
+          "line": 10,
+          "context": "- ε = temporal force ÷ gravity for ordinary matter, at most 1.25e-5 (Cassini);"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/time-chamber-coupling.md",
+          "anchor": null,
+          "line": 53,
+          "context": "r, and assume a material whose temporal coupling is ~2.7e16× gravity (2e21× the Cassini bound for ordinary matter). Then Q = 1e11 works (g ≈ 1e-4, ring-up ~0.0…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/time-chamber-coupling.md",
+          "anchor": null,
+          "line": 58,
+          "context": "mporal force between charges is 4G q₁q₂/r². Ordinary matter: 4(q/m)² ≤ 1.25e-5 (Cassini)."
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-photonic-crystal",
+      "title": "Photonic crystal",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Photonic_crystal",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "waves"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 819,
+          "context": "[Crystals that trap waves]"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-phased-array",
+      "title": "Phased array",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Phased_array",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "waves",
+        "electromagnetism"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 820,
+          "context": "[Phased arrays]"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-rapidity",
+      "title": "Rapidity",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rapidity",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "special-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 821,
+          "context": "[How speeds stack near light speed]"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-tov-equation",
+      "title": "Tolman–Oppenheimer–Volkoff equation",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tolman%E2%80%93Oppenheimer%E2%80%93Volkoff_equation",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 828,
+          "context": "[Exact balance of self-gravitating energy]"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-birkhoff-theorem",
+      "title": "Birkhoff's theorem (relativity)",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Birkhoff%27s_theorem_(relativity)",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 829,
+          "context": "[Calm inside a round hollow (Birkhoff)]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 391,
+          "context": "G. D. Birkhoff, Relativity and Modern Physics (1923); J. T. Jebsen (1921). [overview]"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-tolman-ehrenfest-effect",
+      "title": "Tolman–Ehrenfest effect",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tolman%E2%80%93Ehrenfest_effect",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-time-dilation"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 830,
+          "context": "[Clock rate and energy in balance (Tolman)]"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-energy-condition",
+      "title": "Energy condition",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Energy_condition",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 831,
+          "context": "[Relativity’s stress limit (energy conditions)]"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-equivalence-principle",
+      "title": "Equivalence principle",
+      "authors": [
+        "Wikipedia"
+      ],
+      "year": null,
+      "venue": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_principle",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 832,
+          "context": "[The equivalence principle]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-gr-qc-9512030-static-einstein-scalar",
+      "title": "Static Einstein–scalar exterior solutions and their singularity (arXiv:gr-qc/9512030)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/gr-qc/9512030",
+      "doi": null,
+      "arxiv": "gr-qc/9512030",
+      "topics": [
+        "general-relativity",
+        "scalar-tensor"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 822,
+          "context": "[Static Einstein–scalar solutions]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 396,
+          "context": "Winicour, “Reality of the Schwarzschild singularity”, Phys. Rev. Lett. 20, 878 (1968). See also [the static Einstein–scalar exterior and its singularity]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-1303-0746-scalar-no-hair",
+      "title": "Scalar no-hair results around black holes (arXiv:1303.0746)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://ar5iv.arxiv.org/html/1303.0746",
+      "doi": null,
+      "arxiv": "1303.0746",
+      "topics": [
+        "general-relativity",
+        "scalar-tensor"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 823,
+          "context": "[Scalar fields around black holes]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 396,
+          "context": "chwarzschild singularity”, Phys. Rev. Lett. 20, 878 (1968). See also the static Einstein–scalar exterior and its singularity and [scalar no-hair results]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-gr-qc-9604019-critical-collapse",
+      "title": "Critical collapse review (arXiv:gr-qc/9604019)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://www.arxiv.org/pdf/gr-qc/9604019",
+      "doi": null,
+      "arxiv": "gr-qc/9604019",
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 824,
+          "context": "[The collapse threshold for waves]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 397,
+          "context": "W. Choptuik, “Universality and scaling in gravitational collapse of a massless scalar field”, Phys. Rev. Lett. 70, 9 (1993). Review: [critical collapse]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-math-9901147-scalar-collapse-instability",
+      "title": "Scalar-field collapse and instability (arXiv:math/9901147)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/math/9901147",
+      "doi": null,
+      "arxiv": "math/9901147",
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 825,
+          "context": "[Scalar-field collapse and instability]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 398,
+          "context": "ld and Z. J. Zhang, “Entropy of self-gravitating radiation”, Gen. Relativ. Gravit. 13, 1127 (1981). doi . Deep-focus solution: ar5iv . Stability: [arXiv]"
+        }
+      ]
+    },
+    {
+      "id": "sorkin-wald-zhang-1981",
+      "title": "Entropy of self-gravitating radiation",
+      "authors": [
+        "R. D. Sorkin",
+        "R. M. Wald",
+        "Z. J. Zhang"
+      ],
+      "year": 1981,
+      "venue": "General Relativity and Gravitation 13, 1127",
+      "url": "https://doi.org/10.1007/BF00759862",
+      "doi": "10.1007/BF00759862",
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "self-gravitating-radiation"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 826,
+          "context": "[Radiation held in a box]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 398,
+          "context": "R. D. Sorkin, R. M. Wald and Z. J. Zhang, “Entropy of self-gravitating radiation”, Gen. Relativ. Gravit. 13, 1127 (1981). [doi]"
+        },
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 411,
+          "context": "The least-focused case reproduces the known limit for radiation held in a box (Sorkin, Wald and Zhang, 1981)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 403,
+          "context": "The least-focused case reproduces the known limit for radiation held in a box (Sorkin, Wald and Zhang, 1981)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 411,
+          "context": "The least-focused case reproduces the known limit for radiation held in a box (Sorkin, Wald and Zhang, 1981)."
+        }
+      ]
+    },
+    {
+      "id": "arxiv-1103-3898-deep-focus-solution",
+      "title": "Deep-focus self-gravitating radiation solution (arXiv:1103.3898)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://ar5iv.arxiv.org/html/1103.3898",
+      "doi": null,
+      "arxiv": "1103.3898",
+      "topics": [
+        "general-relativity",
+        "self-gravitating-radiation"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": null,
+          "line": 827,
+          "context": "[The deep-focus solution]"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 398,
+          "context": "D. Sorkin, R. M. Wald and Z. J. Zhang, “Entropy of self-gravitating radiation”, Gen. Relativ. Gravit. 13, 1127 (1981). doi . Deep-focus solution: [ar5iv]"
+        }
+      ]
+    },
+    {
+      "id": "manasse-misner-1963",
+      "title": "Fermi normal coordinates and some basic concepts in differential geometry",
+      "authors": [
+        "F. K. Manasse",
+        "C. W. Misner"
+      ],
+      "year": 1963,
+      "venue": "Journal of Mathematical Physics 4, 735",
+      "url": "https://doi.org/10.1063/1.1724316",
+      "doi": "10.1063/1.1724316",
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "clocks"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s2",
+          "line": 110,
+          "context": "thonormal frame. The inverse-length-squared units of the Riemann tensor make the correction dimensionless. [Manasse and Misner, Fermi normal coordinates]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 62,
+          "context": "where R₀ᵢ₀ⱼ is the time–time part of spacetime curvature (Manasse & Misner 1963)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 598,
+          "context": "- F. K. Manasse and C. W. Misner, \"Fermi normal coordinates and some basic concepts in differen"
+        }
+      ]
+    },
+    {
+      "id": "zhao-2022-scalarization-window",
+      "title": "Closing a spontaneous-scalarization window with binary pulsars",
+      "authors": [
+        "J. Zhao",
+        "et al."
+      ],
+      "year": 2022,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2201.03771",
+      "doi": null,
+      "arxiv": "2201.03771",
+      "topics": [
+        "scalar-tensor",
+        "pulsar-timing",
+        "experiment"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s12",
+          "line": 383,
+          "context": "vitational-wave data constrain the range of the scalar interaction and the coupling, with the ranges depending on the theory. [Binary-pulsar constraints]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 173,
+          "context": "t al. 2012), and recent pulsar timing closes the remaining neutron-star window (Zhao et al. 2022). A massless scalar with these β values is ruled out."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 593,
+          "context": "- J. Zhao et al., \"Closing a spontaneous-scalarization window with binary pulsars\", arXiv"
+        }
+      ]
+    },
+    {
+      "id": "kuan-2023-bns-massive-scalar-tensor",
+      "title": "Binary neutron star mergers in massive scalar-tensor theory: quasi-equilibrium states and dynamical enhancement of the scalarization",
+      "authors": [
+        "H.-J. Kuan",
+        "K. Van Aelst",
+        "A. T.-L. Lam",
+        "M. Shibata"
+      ],
+      "year": 2023,
+      "venue": "Physical Review D 108, 064057",
+      "url": "https://arxiv.org/abs/2309.01709",
+      "doi": null,
+      "arxiv": "2309.01709",
+      "topics": [
+        "scalar-tensor",
+        "scalarization"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s12",
+          "line": 383,
+          "context": "ange of the scalar interaction and the coupling, with the ranges depending on the theory. Binary-pulsar constraints · [Massive scalarization constraints]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 293,
+          "context": "- **Strong coupling.** Kuan et al. (2023) model neutron-star mergers in exactly this theory (DEF coupling p"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 594,
+          "context": "- H.-J. Kuan, K. Van Aelst, A. T.-L. Lam and M. Shibata, \"Binary neutron star mergers in mas"
+        }
+      ]
+    },
+    {
+      "id": "bailey-1977-muon-time-dilation",
+      "title": "Measurements of relativistic time dilatation for positive and negative muons in a circular orbit (CERN muon storage ring)",
+      "authors": [
+        "J. Bailey",
+        "et al."
+      ],
+      "year": 1977,
+      "venue": "Nature 268, 301",
+      "url": "https://www.nature.com/articles/268301a0",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "clocks",
+        "experiment",
+        "special-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "time_machine.html",
+          "anchor": "rate-designs",
+          "line": 368,
+          "context": "remains untested. The rider uses the model’s prescribed ring motion. The muon ring is an ideal orbit for microscopic clocks. [CERN muon clock experiment]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "rate-designs",
+          "line": 360,
+          "context": "remains untested. The rider uses the model’s prescribed ring motion. The muon ring is an ideal orbit for microscopic clocks. [CERN muon clock experiment]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "rate-designs",
+          "line": 368,
+          "context": "remains untested. The rider uses the model’s prescribed ring motion. The muon ring is an ideal orbit for microscopic clocks. [CERN muon clock experiment]"
+        }
+      ]
+    },
+    {
+      "id": "pdg-muon",
+      "title": "Particle Data Group: muon listing",
+      "authors": [
+        "Particle Data Group"
+      ],
+      "year": null,
+      "venue": "PDG Live",
+      "url": "https://pdgprod.lbl.gov/pdgprod/pdgLive/Particle.action?node=S004",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "particle-physics",
+        "clocks"
+      ],
+      "cited_in": [
+        {
+          "file": "time_machine.html",
+          "anchor": "rate-designs",
+          "line": 368,
+          "context": "sted. The rider uses the model’s prescribed ring motion. The muon ring is an ideal orbit for microscopic clocks. CERN muon clock experiment · [Muon data]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "rate-designs",
+          "line": 360,
+          "context": "sted. The rider uses the model’s prescribed ring motion. The muon ring is an ideal orbit for microscopic clocks. CERN muon clock experiment · [Muon data]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "rate-designs",
+          "line": 368,
+          "context": "sted. The rider uses the model’s prescribed ring motion. The muon ring is an ideal orbit for microscopic clocks. CERN muon clock experiment · [Muon data]"
+        }
+      ]
+    },
+    {
+      "id": "tong-gr-notes-s5",
+      "title": "General Relativity lecture notes, section 5: weak-field gravity and gravitational waves",
+      "authors": [
+        "David Tong"
+      ],
+      "year": null,
+      "venue": "University of Cambridge (DAMTP)",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S5.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-waves"
+      ],
+      "cited_in": [
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "[Weak-field gravity and radiation]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 418,
+          "context": "[Weak-field gravity and radiation]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "[Weak-field gravity and radiation]"
+        }
+      ]
+    },
+    {
+      "id": "tong-gr-notes-s1",
+      "title": "General Relativity lecture notes, section 1 (1.2.5 proper time and weak gravitational redshift)",
+      "authors": [
+        "David Tong"
+      ],
+      "year": null,
+      "venue": "University of Cambridge (DAMTP)",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-time-dilation",
+        "clocks"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/rotating_chambers_research_archive/rotating_chambers_temporal_fields_report.html",
+          "anchor": "s20",
+          "line": 9,
+          "context": "ivity , University of Cambridge lecture notes, section 1.2.5 (proper time and weak gravitational redshift). [damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html]"
+        }
+      ]
+    },
+    {
+      "id": "rmf-63-466-rotating-magnetic-dipole",
+      "title": "A rotating magnetic dipole",
+      "authors": [],
+      "year": 2017,
+      "venue": "Revista Mexicana de Física 63, 466",
+      "url": "https://www.scielo.org.mx/pdf/rmf/v63n5/0035-001X-rmf-63-05-466.pdf",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "electromagnetism"
+      ],
+      "cited_in": [
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "Weak-field gravity and radiation [A rotating magnetic dipole]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 418,
+          "context": "Weak-field gravity and radiation [A rotating magnetic dipole]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "Weak-field gravity and radiation [A rotating magnetic dipole]"
+        }
+      ]
+    },
+    {
+      "id": "openstax-up3-ch5-key-equations",
+      "title": "University Physics Volume 3, chapter 5 (Relativity): key equations",
+      "authors": [
+        "OpenStax"
+      ],
+      "year": null,
+      "venue": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/5-key-equations",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "special-relativity",
+        "clocks",
+        "textbook"
+      ],
+      "cited_in": [
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "Weak-field gravity and radiation A rotating magnetic dipole [Relativistic energy and clocks]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 418,
+          "context": "Weak-field gravity and radiation A rotating magnetic dipole [Relativistic energy and clocks]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/orbits.html",
+          "anchor": "results",
+          "line": 86,
+          "context": "Spherical Kerr orbits Kerr geodesic frequencies Maxwell ring stability [Relativistic velocity and clocks]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "Weak-field gravity and radiation A rotating magnetic dipole [Relativistic energy and clocks]"
+        }
+      ]
+    },
+    {
+      "id": "epjc-2020-einstein-clusters",
+      "title": "Einstein clusters (EPJC 2020 article)",
+      "authors": [],
+      "year": 2020,
+      "venue": "European Physical Journal C",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-020-7948-0",
+      "doi": "10.1140/epjc/s10052-020-7948-0",
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "Weak-field gravity and radiation A rotating magnetic dipole Relativistic energy and clocks [Einstein clusters]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 418,
+          "context": "Weak-field gravity and radiation A rotating magnetic dipole Relativistic energy and clocks [Einstein clusters]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level-8.html",
+          "anchor": "polygon-note",
+          "line": 103,
+          "context": "[Einstein cluster solution]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 426,
+          "context": "Weak-field gravity and radiation A rotating magnetic dipole Relativistic energy and clocks [Einstein clusters]"
+        }
+      ]
+    },
+    {
+      "id": "olum-everett-2005",
+      "title": "Can a circulating light beam produce a time machine?",
+      "authors": [
+        "K. D. Olum",
+        "A. Everett"
+      ],
+      "year": 2005,
+      "venue": "Foundations of Physics Letters 18, 379",
+      "url": "https://arxiv.org/abs/gr-qc/0410078",
+      "doi": null,
+      "arxiv": "gr-qc/0410078",
+      "topics": [
+        "general-relativity",
+        "causality"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/rotating_chambers_research_archive/rotating_chambers_temporal_fields_report.html",
+          "anchor": "s20",
+          "line": 9,
+          "context": "D. Olum and A. Everett, “Can a circulating light beam produce a time machine?”, Foundations of Physics Letters 18 (2005), 379–385. [arXiv:gr-qc/0410078]"
+        }
+      ]
+    },
+    {
+      "id": "minguzzi-2019-causality",
+      "title": "Lorentzian causality theory",
+      "authors": [
+        "E. Minguzzi"
+      ],
+      "year": 2019,
+      "venue": "Living Reviews in Relativity 22",
+      "url": "https://link.springer.com/article/10.1007/s41114-019-0019-x",
+      "doi": "10.1007/s41114-019-0019-x",
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "causality"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/rotating_chambers_research_archive/rotating_chambers_temporal_fields_report.html",
+          "anchor": "s20",
+          "line": 9,
+          "context": "2005), 379–385. arXiv:gr-qc/0410078 . E. Minguzzi, “Lorentzian causality theory,” Living Reviews in Relativity 22 (2019). [doi:10.1007/s41114-019-0019-x]"
+        }
+      ]
+    },
+    {
+      "id": "chou-2010-optical-clocks-relativity",
+      "title": "Optical Clocks and Relativity",
+      "authors": [
+        "C. W. Chou",
+        "et al."
+      ],
+      "year": 2010,
+      "venue": "Science 329, 1630",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20929843/",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "clocks",
+        "experiment",
+        "gravitational-time-dilation",
+        "metrology"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/rotating_chambers_research_archive/rotating_chambers_temporal_fields_report.html",
+          "anchor": "s20",
+          "line": 9,
+          "context": "dshift). damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html C. W. Chou et al., “Optical Clocks and Relativity,” Science 329 (2010), 1630–1633. [PubMed 20929843]"
+        }
+      ]
+    },
+    {
+      "id": "nist-putting-einstein-to-the-test",
+      "title": "Putting Einstein to the Test",
+      "authors": [
+        "NIST"
+      ],
+      "year": null,
+      "venue": "NIST",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "clocks",
+        "experiment",
+        "metrology"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/rotating_chambers_research_archive/rotating_chambers_temporal_fields_report.html",
+          "anchor": "s20",
+          "line": 9,
+          "context": "019-x . NIST, “Putting Einstein to the Test,” optical clock research overview. [nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test]"
+        }
+      ]
+    },
+    {
+      "id": "jpl-mpg-ch7-orbital-mechanics",
+      "title": "Mission Planning Guide, chapter 7: orbital mechanics",
+      "authors": [
+        "NASA JPL"
+      ],
+      "year": null,
+      "venue": "NASA JPL",
+      "url": "https://spsweb.fltops.jpl.nasa.gov/portaldataops/mpg/MPG_Docs/MPG%20Book/Release/Chapter7-OrbitalMechanics.pdf",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "orbits"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "gravityProbeStatus",
+          "line": 286,
+          "context": "erages of the lattices. Clock rates use the weak-field approximation. The radiation estimate uses the leading circular-binary formula. [Newtonian orbits]"
+        }
+      ]
+    },
+    {
+      "id": "pmc10184114-triangle-stability",
+      "title": "Triangle (Lagrange) configuration stability (PMC10184114)",
+      "authors": [],
+      "year": null,
+      "venue": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10184114/",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "orbits",
+        "stability"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "gravityProbeStatus",
+          "line": 286,
+          "context": "s. Clock rates use the weak-field approximation. The radiation estimate uses the leading circular-binary formula. Newtonian orbits · [Triangle stability]"
+        }
+      ]
+    },
+    {
+      "id": "peters-1964-gw-two-point-masses",
+      "title": "Gravitational radiation and the motion of two point masses",
+      "authors": [
+        "P. C. Peters"
+      ],
+      "year": 1964,
+      "venue": "Physical Review 136, B1224",
+      "url": "https://doi.org/10.1103/PhysRev.136.B1224",
+      "doi": "10.1103/PhysRev.136.B1224",
+      "arxiv": null,
+      "topics": [
+        "gravitational-waves",
+        "orbits"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "gravityProbeStatus",
+          "line": 286,
+          "context": "k-field approximation. The radiation estimate uses the leading circular-binary formula. Newtonian orbits · Triangle stability · [Gravitational radiation]"
+        }
+      ]
+    },
+    {
+      "id": "damtp-d22b-schwarzschild-orbits",
+      "title": "DAMTP example sheet D22b: Schwarzschild orbit limits",
+      "authors": [],
+      "year": null,
+      "venue": "University of Cambridge (DAMTP)",
+      "url": "https://www.damtp.cam.ac.uk/user/examples/D22b.pdf",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "orbits"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "gravityClockStatus",
+          "line": 296,
+          "context": "ring takes an outward force and the required acceleration diverges at the horizon. Magnetic forces would be applied support. [Schwarzschild orbit limits]"
+        }
+      ]
+    },
+    {
+      "id": "unipi-bravais-lattices",
+      "title": "Solid-state physics notes, chapter 1: Bravais lattices (FCC geometry)",
+      "authors": [
+        "S. Roddaro"
+      ],
+      "year": null,
+      "venue": "Università di Pisa",
+      "url": "https://cmp.df.unipi.it/roddaro/SSPnotes/ch01-bravais.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "crystallography"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "latticeOrbitStatus",
+          "line": 348,
+          "context": "uses a spherical average of both bands and compares clocks to a distant stationary clock. Use Outer gap clock to inspect a localized gap. [FCC geometry]"
+        }
+      ]
+    },
+    {
+      "id": "prd-53-1938-spherical-compactness",
+      "title": "Spherical compactness (Phys. Rev. D 53, 1938)",
+      "authors": [],
+      "year": 1996,
+      "venue": "Physical Review D 53, 1938",
+      "url": "https://doi.org/10.1103/PhysRevD.53.1938",
+      "doi": "10.1103/PhysRevD.53.1938",
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "latticeOrbitStatus",
+          "line": 348,
+          "context": "e of both bands and compares clocks to a distant stationary clock. Use Outer gap clock to inspect a localized gap. FCC geometry · [Spherical compactness]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-gr-qc-0211045-static-shells",
+      "title": "Static shell junctions and energy conditions (arXiv:gr-qc/0211045)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/gr-qc/0211045",
+      "doi": null,
+      "arxiv": "gr-qc/0211045",
+      "topics": [
+        "general-relativity",
+        "thin-shells"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "applyShellTarget",
+          "line": 413,
+          "context": "√(1 − C ). Holding the shell up requires tangential pressure. The calculation assumes spherical symmetry and leaves stability unresolved. [Shell metric]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 83,
+          "context": "gives positive curvature at all 16 shells. Angular stability and a physical support mechanism remain open. [Static shell junctions and energy condition]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-0707-1636-shell-pressure-bound",
+      "title": "Shell pressure bound (arXiv:0707.1636)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/0707.1636",
+      "doi": null,
+      "arxiv": "0707.1636",
+      "topics": [
+        "general-relativity",
+        "thin-shells"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "applyShellTarget",
+          "line": 413,
+          "context": "shell up requires tangential pressure. The calculation assumes spherical symmetry and leaves stability unresolved. Shell metric · [Shell pressure bound]"
+        }
+      ]
+    },
+    {
+      "id": "jpl-planet-physical-parameters",
+      "title": "Planetary physical parameters",
+      "authors": [
+        "NASA JPL Solar System Dynamics"
+      ],
+      "year": null,
+      "venue": "NASA JPL",
+      "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "astrophysics"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/orbital-levels/time_machine.html",
+          "anchor": "applyShellTarget",
+          "line": 413,
+          "context": "gential pressure. The calculation assumes spherical symmetry and leaves stability unresolved. Shell metric · Shell pressure bound · [JPL Earth reference]"
+        }
+      ]
+    },
+    {
+      "id": "jpl-astrodynamic-parameters",
+      "title": "Astrodynamic parameters (astronomical unit)",
+      "authors": [
+        "NASA JPL Solar System Dynamics"
+      ],
+      "year": null,
+      "venue": "NASA JPL",
+      "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "astrophysics",
+        "metrology"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/outside-field.html",
+          "anchor": "magnetic-finding",
+          "line": 114,
+          "context": "[Astronomical unit]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2202-00043-relativistic-compactness",
+      "title": "Relativistic compactness (arXiv:2202.00043)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2202.00043",
+      "doi": null,
+      "arxiv": "2202.00043",
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/magnetic-lattice/interplanetary-3d/index.html",
+          "anchor": "release-finding",
+          "line": 164,
+          "context": "[Relativistic compactness]"
+        }
+      ]
+    },
+    {
+      "id": "apjs-184-248-white-dwarf-radius",
+      "title": "White dwarf radius reference (ApJS 184, 248)",
+      "authors": [],
+      "year": 2009,
+      "venue": "Astrophysical Journal Supplement Series 184, 248",
+      "url": "https://iopscience.iop.org/article/10.1088/0067-0049/184/2/248/pdf#page=19",
+      "doi": "10.1088/0067-0049/184/2/248",
+      "arxiv": null,
+      "topics": [
+        "astrophysics"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level-8.html",
+          "anchor": "polygon-note",
+          "line": 103,
+          "context": "Einstein cluster solution Ring stability [White dwarf radius]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2007-04022-spherical-kerr",
+      "title": "Spherical Kerr geodesics (arXiv:2007.04022)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2007.04022",
+      "doi": null,
+      "arxiv": "2007.04022",
+      "topics": [
+        "general-relativity",
+        "orbits"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level-8.html",
+          "anchor": "bh-assumptions",
+          "line": 134,
+          "context": "[Spherical Kerr geodesics]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/orbits.html",
+          "anchor": "results",
+          "line": 86,
+          "context": "[Spherical Kerr orbits]"
+        }
+      ]
+    },
+    {
+      "id": "ssr-2021-tidal-radius",
+      "title": "Tidal radius estimates (Space Science Reviews 2021)",
+      "authors": [],
+      "year": 2021,
+      "venue": "Space Science Reviews",
+      "url": "https://link.springer.com/article/10.1007/s11214-021-00818-7",
+      "doi": "10.1007/s11214-021-00818-7",
+      "arxiv": null,
+      "topics": [
+        "astrophysics",
+        "tides"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level-8.html",
+          "anchor": "bh-assumptions",
+          "line": 134,
+          "context": "Spherical Kerr geodesics [Tidal radius estimates]"
+        }
+      ]
+    },
+    {
+      "id": "dziewonski-anderson-1981-prem",
+      "title": "Preliminary reference Earth model (PREM)",
+      "authors": [
+        "A. M. Dziewonski",
+        "D. L. Anderson"
+      ],
+      "year": 1981,
+      "venue": "Physics of the Earth and Planetary Interiors",
+      "url": "https://geo.mff.cuni.cz/~kalous/Stavba_Zeme/1981-Dziewonski-Anderson-PREM.pdf#page=12",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "geophysics"
+      ],
+      "cited_in": [
+        {
+          "file": "lab/level8-model.js",
+          "anchor": null,
+          "line": 173,
+          "context": "// PREM density polynomials are in g/cm³ with x = r / 6371 km. The"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level-8.html",
+          "anchor": "bh-assumptions",
+          "line": 134,
+          "context": "Spherical Kerr geodesics Tidal radius estimates [Earth density profile]"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level8-model.js",
+          "anchor": null,
+          "line": 173,
+          "context": "// PREM density polynomials are in g/cm³ with x = r / 6371 km. The"
+        }
+      ]
+    },
+    {
+      "id": "hernquist-1990-spherical-galaxies",
+      "title": "An analytical model for spherical galaxies and bulges",
+      "authors": [
+        "L. Hernquist"
+      ],
+      "year": 1990,
+      "venue": "Astrophysical Journal 356, 359",
+      "url": "https://adsabs.harvard.edu/pdf/1990ApJ...356..359H",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "astrophysics"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/level-8.html",
+          "anchor": "bh-assumptions",
+          "line": 134,
+          "context": "Spherical Kerr geodesics Tidal radius estimates Earth density profile [Spherical galaxy benchmark]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-0906-1420-kerr-geodesic-frequencies",
+      "title": "Kerr geodesic frequencies (arXiv:0906.1420)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/0906.1420",
+      "doi": null,
+      "arxiv": "0906.1420",
+      "topics": [
+        "general-relativity",
+        "orbits"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/orbits.html",
+          "anchor": "results",
+          "line": 86,
+          "context": "Spherical Kerr orbits [Kerr geodesic frequencies]"
+        }
+      ]
+    },
+    {
+      "id": "springer-2024-foldy-lax-conventions",
+      "title": "Foldy–Lax outgoing-wave conventions (SN Partial Differential Equations and Applications 2024)",
+      "authors": [],
+      "year": 2024,
+      "venue": null,
+      "url": "https://link.springer.com/article/10.1007/s42985-024-00292-0",
+      "doi": "10.1007/s42985-024-00292-0",
+      "arxiv": null,
+      "topics": [
+        "waves",
+        "multiple-scattering"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 109,
+          "context": "about 199 times the bare focus. The energy gain that drives the clock estimate includes spatial gradients as well. [Foldy–Lax outgoing-wave conventions]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-1511-01290-einstein-vlasov-photon-shells",
+      "title": "Einstein–Vlasov photon shells (arXiv:1511.01290)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/1511.01290",
+      "doi": null,
+      "arxiv": "1511.01290",
+      "topics": [
+        "general-relativity",
+        "einstein-vlasov"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 167,
+          "context": "r. It takes the ensemble of rays as input. A resonant wave field that produces the tensor would require its own solution. [Einstein–Vlasov photon shells]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-1708-07191-massless-einstein-vlasov-stability",
+      "title": "Radial stability of massless Einstein–Vlasov solutions (arXiv:1708.07191)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/1708.07191",
+      "doi": null,
+      "arxiv": "1708.07191",
+      "topics": [
+        "general-relativity",
+        "einstein-vlasov",
+        "stability"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 177,
+          "context": ". Numerical studies also find unstable modes in representative finite-thickness massless shells. [Radial stability of massless Einstein–Vlasov solutions]"
+        }
+      ]
+    },
+    {
+      "id": "ntrs-19770033817-doppler-gw",
+      "title": "Spacecraft Doppler response to gravitational radiation (NTRS 19770033817)",
+      "authors": [],
+      "year": null,
+      "venue": "NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/citations/19770033817",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-waves",
+        "experiment"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report.md",
+          "anchor": null,
+          "line": 47,
+          "context": "record how much proper time each clock actually accumulates as well as when each pulse arrives. [Spacecraft Doppler response to gravitational radiation]"
+        }
+      ]
+    },
+    {
+      "id": "durnin-1987-nondiffracting-beams",
+      "title": "Exact solutions for nondiffracting beams (Durnin's scalar beam solutions)",
+      "authors": [
+        "J. Durnin"
+      ],
+      "year": 1987,
+      "venue": "Journal of the Optical Society of America A 4, 651",
+      "url": "https://doi.org/10.1364/JOSAA.4.000651",
+      "doi": "10.1364/JOSAA.4.000651",
+      "arxiv": null,
+      "topics": [
+        "waves"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 235,
+          "context": "- Bičák & Žofka (2002), static cylindrical shells · Durnin (1987), scalar Bessel beams · Foldy (1945) and Lax (1951), multiple scattering"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report.md",
+          "anchor": null,
+          "line": 49,
+          "context": "the benchmark stops matching. The chamber array’s source strength and clock coupling to such a field are open questions. [Durnin’s scalar beam solutions]"
+        }
+      ]
+    },
+    {
+      "id": "einstein-rosen-1937-cylindrical-waves",
+      "title": "On gravitational waves (cylindrical waves)",
+      "authors": [
+        "A. Einstein",
+        "N. Rosen"
+      ],
+      "year": 1937,
+      "venue": "Journal of the Franklin Institute",
+      "url": "https://www.math.tecnico.ulisboa.pt/~jnatar/nonarxivpapers/Einstein_Rosen.pdf#page=7",
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "gravitational-waves",
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report.md",
+          "anchor": null,
+          "line": 75,
+          "context": "e and timing reference for that comparison. A new clock coupling needs its own physical evidence. [Einstein and Rosen on cylindrical gravitational waves]"
+        }
+      ]
+    },
+    {
+      "id": "bicak-zofka-2002-cylindrical-shells",
+      "title": "Static cylindrical shells",
+      "authors": [
+        "J. Bičák",
+        "M. Žofka"
+      ],
+      "year": 2002,
+      "venue": null,
+      "url": "https://arxiv.org/abs/gr-qc/0206013",
+      "doi": null,
+      "arxiv": "gr-qc/0206013",
+      "topics": [
+        "general-relativity",
+        "thin-shells"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 235,
+          "context": "- Bičák & Žofka (2002), static cylindrical shells · Durnin (1987), scalar Bessel beams"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report.md",
+          "anchor": null,
+          "line": 75,
+          "context": "avitational waves](https://www.math.tecnico.ulisboa.pt/~jnatar/nonarxivpapers/Einstein_Rosen.pdf#page=7) · [Bičák and Žofka on static cylindrical shells]"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-gr-qc-0001046-critical-behavior",
+      "title": "Critical behavior in relativistic collapse (arXiv:gr-qc/0001046)",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "url": "https://arxiv.org/abs/gr-qc/0001046",
+      "doi": null,
+      "arxiv": "gr-qc/0001046",
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report.md",
+          "anchor": null,
+          "line": 88,
+          "context": "ell model applies to that model. The same number alone cannot certify an open, asymmetric, driven structure. [Critical behavior in relativistic collapse]"
+        }
+      ]
+    },
+    {
+      "id": "brans-dicke-1961",
+      "title": "Mach's principle and a relativistic theory of gravitation",
+      "authors": [
+        "C. Brans",
+        "R. H. Dicke"
+      ],
+      "year": 1961,
+      "venue": "Physical Review 124, 925",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "scalar-tensor",
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s3",
+          "line": 147,
+          "context": "For an illustrative massless Brans–Dicke normalization, let A denote the normalized breathing-wave amplitude and w"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s3",
+          "line": 149,
+          "context": "time-delay measurements constrain the ordinary-matter coupling in the massless Brans–Dicke model. Taking ω BD = 40,000 in the conventions of (7) gives an energ…"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 388,
+          "context": "C. Brans and R. H. Dicke, “Mach’s principle and a relativistic theory of gravitation”, P"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 234,
+          "context": "- Brans & Dicke (1961), scalar–tensor gravity · Bertotti, Iess & Tortora (2003), the Ca"
+        }
+      ]
+    },
+    {
+      "id": "will-2014-confrontation",
+      "title": "The confrontation between general relativity and experiment",
+      "authors": [
+        "C. M. Will"
+      ],
+      "year": 2014,
+      "venue": "Living Reviews in Relativity 17, 4",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "experiment"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 390,
+          "context": "C. M. Will, “The confrontation between general relativity and experiment”, Living Rev. Rel"
+        }
+      ]
+    },
+    {
+      "id": "birkhoff-1923",
+      "title": "Relativity and Modern Physics",
+      "authors": [
+        "G. D. Birkhoff"
+      ],
+      "year": 1923,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s3",
+          "line": 160,
+          "context": "Birkhoff’s theorem implies a Schwarzschild vacuum interior region under spherical symmet"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 391,
+          "context": "G. D. Birkhoff, Relativity and Modern Physics (1923); J. T. Jebsen (1921)."
+        },
+        {
+          "file": "lab/toolkit.js",
+          "anchor": null,
+          "line": 90,
+          "context": "ws every clock in the room to the inner wall’s rate, with no force and no tide (Birkhoff’s theorem). No force means no weight: the passenger floats and holds a…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 36,
+          "context": "herical cavity can have the same low rate throughout. In the exact shell model, Birkhoff's theorem fixes the vacuum exterior of a spherically breathing shell a…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 74,
+          "context": "This holds for any shape, so it is stronger than Birkhoff's theorem. It is the time-dependent form of the static lapse identity Δα = (4πG"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 466,
+          "context": "**1. Its weight slows the room further, with no force.** By Birkhoff's theorem, a held shell outside the chamber slows every clock inside by the sam"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 481,
+          "context": "- In sync: the breathing is spherical, so nothing changes anywhere (Birkhoff)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.js",
+          "anchor": null,
+          "line": 90,
+          "context": "ws every clock in the room to the inner wall’s rate, with no force and no tide (Birkhoff’s theorem). No force means no weight: the passenger floats and holds a…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/crystal-pulse.cjs",
+          "anchor": null,
+          "line": 19,
+          "context": "// 3) the passenger: the crystal breathes spherically, so by Birkhoff/the shell theorem the room stays exactly flat; only its"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity-crystal.cjs",
+          "anchor": null,
+          "line": 10,
+          "context": "Inside a shell every clock slows by the same factor f_out/f_in, with no force (Birkhoff)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity-crystal.cjs",
+          "anchor": null,
+          "line": 19,
+          "context": "reathing. All six breathe together → the whole crystal breathes spherically: by Birkhoff nothing changes inside or outside"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity-crystal.cjs",
+          "anchor": null,
+          "line": 23,
+          "context": "console.log(`\\n2) BREATHING: in sync → no effect anywhere (Birkhoff). Out of step, one pair of 833 t spheres radiates ${Ppair(833e3).toExponential("
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity-shell-mantle.cjs",
+          "anchor": null,
+          "line": 2,
+          "context": "// Inside a static shell spacetime is flat (Birkhoff): every clock inside slows by the same factor f_out/f_in, with no force."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/ground-truth.md",
+          "anchor": null,
+          "line": 110,
+          "context": "**Temporal-mechanics fix: the calm Stasis Core.** Exact GR (Birkhoff): energy held all around a hollow room slows the room's clock with **exactly ze"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/ground-truth.md",
+          "anchor": null,
+          "line": 176,
+          "context": "e for the passenger: spherically symmetric changes outside leave the room flat (Birkhoff)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/hollow_core.py",
+          "anchor": null,
+          "line": 2,
+          "context": "Exact static GR (G=c=1, metres). Room radius Ri, empty and flat inside (Birkhoff: zero force, zero tide, one clock rate)."
+        }
+      ]
+    },
+    {
+      "id": "jebsen-1921",
+      "title": "Spherically symmetric vacuum solutions (Jebsen)",
+      "authors": [
+        "J. T. Jebsen"
+      ],
+      "year": 1921,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 391,
+          "context": "G. D. Birkhoff, Relativity and Modern Physics (1923); J. T. Jebsen (1921)."
+        }
+      ]
+    },
+    {
+      "id": "tolman-1930-weight-of-heat",
+      "title": "On the weight of heat and thermal equilibrium in general relativity",
+      "authors": [
+        "R. C. Tolman"
+      ],
+      "year": 1930,
+      "venue": "Physical Review 35, 904",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-time-dilation"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s2",
+          "line": 121,
+          "context": "The source is the active energy density ε + Σ p , not mass alone (the Tolman–Whittaker mass density). In the weak limit, (3) gives"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s9",
+          "line": 307,
+          "context": "For trapped radiation-like waves ( p = ε /3) in equilibrium, Tolman’s law says the local temperature scales as 1/ α , and u ∝ T ⁴. Hence"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 392,
+          "context": "R. C. Tolman, “On the weight of heat and thermal equilibrium in general relativity”, Phys. R"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/ground-truth.md",
+          "anchor": null,
+          "line": 97,
+          "context": "- **Exact relation:** core rate = (wall clock rate) × focus^(−1/4) (Tolman's law for radiation in balance). This is exact GR, and it holds whatever carrie"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/ground-truth.md",
+          "anchor": null,
+          "line": 114,
+          "context": "an outer wall. Both walls meet the dominant energy condition with minimal mass. Tolman check passes (0.099981 vs 0.1)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/hollow_core.py",
+          "anchor": null,
+          "line": 44,
+          "context": "# 1. Check against Tolman's exact law (room = wall clock × focus^-1/4 for radiation)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/hollow_core.py",
+          "anchor": null,
+          "line": 46,
+          "context": "print(f\"Tolman check: exp(-∫) = {math.exp(-lna):.6f} vs (1/focus)^(1/4) = {1e4**-0.25:.6f}\")"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/radiation_ball.py",
+          "anchor": null,
+          "line": 17,
+          "context": "# Self-similar check: the Tolman law a ∝ ρ^(-1/4) is exact, so the core rate inside the wall = a_wall · focus^(-"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/radiation_ball.py",
+          "anchor": null,
+          "line": 40,
+          "context": "t(f\"10^{logf:<5}  {R:10.4g}  {C:.4f}   {m/MSUN:12.4g}             {core:.5f}   (Tolman check focus^-1/4·a_wall = {a_wall*focus**-0.25:.5f})\")"
+        }
+      ]
+    },
+    {
+      "id": "tolman-ehrenfest-1930",
+      "title": "Temperature equilibrium in a static gravitational field",
+      "authors": [
+        "R. C. Tolman",
+        "P. Ehrenfest"
+      ],
+      "year": 1930,
+      "venue": "Physical Review 36, 1791",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-time-dilation"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 392,
+          "context": "ilibrium in general relativity”, Phys. Rev. 35, 904 (1930); R. C. Tolman and P. Ehrenfest, Phys. Rev. 36, 1791 (1930)."
+        }
+      ]
+    },
+    {
+      "id": "whittaker-1935",
+      "title": "On Gauss’ theorem and the concept of mass in general relativity",
+      "authors": [
+        "E. T. Whittaker"
+      ],
+      "year": 1935,
+      "venue": "Proceedings of the Royal Society A 149, 384",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s2",
+          "line": 121,
+          "context": "The source is the active energy density ε + Σ p , not mass alone (the Tolman–Whittaker mass density). In the weak limit, (3) gives"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 393,
+          "context": "E. T. Whittaker, “On Gauss’ theorem and the concept of mass in general relativity”, Proc. R. So"
+        }
+      ]
+    },
+    {
+      "id": "israel-1966-thin-shells",
+      "title": "Singular hypersurfaces and thin shells in general relativity",
+      "authors": [
+        "W. Israel"
+      ],
+      "year": 1966,
+      "venue": "Nuovo Cimento B 44, 1",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "thin-shells"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s9",
+          "line": 299,
+          "context": "Thin walls are joined with the Israel junction conditions, using the minimal surface mass compatible with the dominan"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s10",
+          "line": 324,
+          "context": "Room wall: a reflector shell (Israel wall), whose mass is the larger of the energy-condition minimum and the Strong-"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 394,
+          "context": "W. Israel, “Singular hypersurfaces and thin shells in general relativity”, Nuovo Cimento"
+        },
+        {
+          "file": "lab/stasis-shells.js",
+          "anchor": null,
+          "line": 3,
+          "context": "// Spherical Israel junctions with Schwarzschild vacuum gaps. Geometric"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-geometry.cjs",
+          "anchor": null,
+          "line": 387,
+          "context": "// static Israel-shell example is a redshift check, not a claim of stability"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/stasis-shells.js",
+          "anchor": null,
+          "line": 3,
+          "context": "// Spherical Israel junctions with Schwarzschild vacuum gaps. Geometric"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 81,
+          "context": "For an isolated static shell with a flat interior the Israel junction conditions give a center rate q = √(1 − u), where u = 2GM/Rc². The sur"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 203,
+          "context": "- **Walls:** each wall sources the scalar with the Israel stress of its **actual** mass."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gr_static.py",
+          "anchor": null,
+          "line": 8,
+          "context": "Thin held shells use the Israel junction conditions. Every result is checked against textbook values in selftes"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity-crystal.cjs",
+          "anchor": null,
+          "line": 9,
+          "context": "f gravity chambers at radius Rs, heaviest allowed by relativity's stress limit (Israel thin shell,"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity-shell-mantle.cjs",
+          "anchor": null,
+          "line": 3,
+          "context": "// Heaviest shell relativity allows: Israel thin shell with surface stress S ≤ k·σ (k = 1 is the stress limit)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/hollow_core.py",
+          "anchor": null,
+          "line": 3,
+          "context": "Room wall: thin Temporal Reflector at Ri holding the waves' pressure (Israel junction, dominant energy |S| <= sigma, minimal mass)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/hollow_core.py",
+          "anchor": null,
+          "line": 5,
+          "context": "Outer wall at Ro: thin reflector holding the waves in (Israel, |S| <= sigma, minimal mass). Room clock = a(Ri).\"\"\""
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 3,
+          "context": "//   room (vacuum, r < 1) | room wall (Israel shell) | crystal + trapped waves (r = 1 … Ro) | outer wall | vacuum."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 6,
+          "context": "/   crystal S = (1−f)E(1−κ−2λ);  thin walls S = σ(1 − 2·S_wall/σ) (S_wall = the Israel hoop stress)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 48,
+          "context": "// jump across the room wall: Δψ = α(1 − 2S/σ)Δμ/(R(R − 2μ̄)), with the Israel hoop stress S of this wall's mass"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 71,
+          "context": "// scalar jump across the outer wall (its trace factor from the Israel stress)"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/nested-chamber-model.cjs",
+          "anchor": null,
+          "line": 73,
+          "context": "// trace factor of the ACTUAL outer wall (its Israel hoop stress at mass M, not the floor wall's)"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 3,
+          "context": "//   room (vacuum, r < 1) | room wall (Israel shell) | crystal + trapped waves (r = 1 … Ro) | outer wall | vacuum."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 6,
+          "context": "/   crystal S = (1−f)E(1−κ−2λ);  thin walls S = σ(1 − 2·S_wall/σ) (S_wall = the Israel hoop stress)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 45,
+          "context": "// jump across the room wall: Δψ = α(1 − 2S/σ)Δμ/(R(R − 2μ̄)), with the Israel hoop stress S of this wall's mass"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 68,
+          "context": "// scalar jump across the outer wall (its trace factor from the Israel stress)"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/st-chamber.cjs",
+          "anchor": null,
+          "line": 70,
+          "context": "// trace factor of the ACTUAL outer wall (its Israel hoop stress at mass M, not the floor wall's)"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/stasis_envelope.py",
+          "anchor": null,
+          "line": 7,
+          "context": "Walls: room wall at L and outer wall at Ro, thin, minimal mass with |S| <= σ (Israel junctions)."
+        }
+      ]
+    },
+    {
+      "id": "foldy-1945-multiple-scattering",
+      "title": "The multiple scattering of waves",
+      "authors": [
+        "L. L. Foldy"
+      ],
+      "year": 1945,
+      "venue": "Physical Review 67, 107",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "waves",
+        "multiple-scattering"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s7",
+          "line": 234,
+          "context": "7.1 The Foldy–Lax equations exact wave math"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 395,
+          "context": "L. L. Foldy, Phys. Rev. 67, 107 (1945); M. Lax, Rev. Mod. Phys. 23, 287 (1951)."
+        },
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 405,
+          "context": "onally, twelve chamber scatterers). The model solves exact multiple scattering (Foldy–Lax): every scatterer is driven by the beam plus every other scatterer’s …"
+        },
+        {
+          "file": "lab/stasis-wave.js",
+          "anchor": null,
+          "line": 61,
+          "context": "// Exact Foldy–Lax solve using the cube's mirror symmetry. When the drive and the structure ar"
+        },
+        {
+          "file": "lab/temporal-crystal.js",
+          "anchor": null,
+          "line": 5,
+          "context": "// scattering for point scatterers (Foldy–Lax), solved by dense LU:"
+        },
+        {
+          "file": "research-archive/remote-chamber-search/py/chamber_search.py",
+          "anchor": null,
+          "line": 7,
+          "context": "ld mirror symmetry: one unknown per symmetric set of chambers (symmetry-reduced Foldy-Lax solve)."
+        },
+        {
+          "file": "research-archive/remote-chamber-search/py/chamber_search.v1.py",
+          "anchor": null,
+          "line": 7,
+          "context": "ld mirror symmetry: one unknown per symmetric set of chambers (symmetry-reduced Foldy-Lax solve)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 397,
+          "context": "onally, twelve chamber scatterers). The model solves exact multiple scattering (Foldy–Lax): every scatterer is driven by the beam plus every other scatterer’s …"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/stasis-wave.js",
+          "anchor": null,
+          "line": 61,
+          "context": "// Exact Foldy–Lax solve using the cube's mirror symmetry. When the drive and the structure ar"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-crystal.js",
+          "anchor": null,
+          "line": 5,
+          "context": "// scattering for point scatterers (Foldy–Lax), solved by dense LU:"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 109,
+          "context": "A lattice with a hollow core can store scalar wave energy. The lab solves the Foldy–Lax multiple-scattering equations with a consistent outgoing phasor e⁻ⁱᵏʳ a…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 235,
+          "context": "Žofka (2002), static cylindrical shells · Durnin (1987), scalar Bessel beams · Foldy (1945) and Lax (1951), multiple scattering"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 405,
+          "context": "onally, twelve chamber scatterers). The model solves exact multiple scattering (Foldy–Lax): every scatterer is driven by the beam plus every other scatterer’s …"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity.cjs",
+          "anchor": null,
+          "line": 4,
+          "context": "// The wave solve is the same symmetry-reduced Foldy–Lax solve as the sculpting search, with that extra phase"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/ground-truth.md",
+          "anchor": null,
+          "line": 35,
+          "context": "| 6 | **Temporal Crystal** | Hollow lattice of scatterers storing waves (Foldy–Lax, e^{−ikr}, 1/α = 1/α₀ + ik/4π) | Exact wave math. Scatterer strength assume"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gs-core.cjs",
+          "anchor": null,
+          "line": 1,
+          "context": "// Shared solver core: the symmetry-reduced Foldy–Lax solve, its exact tuning gradient, and a dense complex solver."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/room_wall.py",
+          "anchor": null,
+          "line": 1,
+          "context": "ll that blocks temporal waves: a Bragg stack of sheets of scatterers (the lab's Foldy–Lax scatterer,"
+        }
+      ]
+    },
+    {
+      "id": "lax-1951-multiple-scattering",
+      "title": "Multiple scattering of waves",
+      "authors": [
+        "M. Lax"
+      ],
+      "year": 1951,
+      "venue": "Reviews of Modern Physics 23, 287",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "waves",
+        "multiple-scattering"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s7",
+          "line": 234,
+          "context": "7.1 The Foldy–Lax equations exact wave math"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 395,
+          "context": "L. L. Foldy, Phys. Rev. 67, 107 (1945); M. Lax, Rev. Mod. Phys. 23, 287 (1951)."
+        },
+        {
+          "file": "time_machine.html",
+          "anchor": "notes-title",
+          "line": 405,
+          "context": "onally, twelve chamber scatterers). The model solves exact multiple scattering (Foldy–Lax): every scatterer is driven by the beam plus every other scatterer’s …"
+        },
+        {
+          "file": "lab/stasis-wave.js",
+          "anchor": null,
+          "line": 61,
+          "context": "// Exact Foldy–Lax solve using the cube's mirror symmetry. When the drive and the structure are bo"
+        },
+        {
+          "file": "lab/temporal-crystal.js",
+          "anchor": null,
+          "line": 5,
+          "context": "// scattering for point scatterers (Foldy–Lax), solved by dense LU:"
+        },
+        {
+          "file": "research-archive/remote-chamber-search/py/chamber_search.py",
+          "anchor": null,
+          "line": 7,
+          "context": "ld mirror symmetry: one unknown per symmetric set of chambers (symmetry-reduced Foldy-Lax solve)."
+        },
+        {
+          "file": "research-archive/remote-chamber-search/py/chamber_search.v1.py",
+          "anchor": null,
+          "line": 7,
+          "context": "ld mirror symmetry: one unknown per symmetric set of chambers (symmetry-reduced Foldy-Lax solve)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/index.html",
+          "anchor": "notes-title",
+          "line": 397,
+          "context": "onally, twelve chamber scatterers). The model solves exact multiple scattering (Foldy–Lax): every scatterer is driven by the beam plus every other scatterer’s …"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/stasis-wave.js",
+          "anchor": null,
+          "line": 61,
+          "context": "// Exact Foldy–Lax solve using the cube's mirror symmetry. When the drive and the structure are bo"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-crystal.js",
+          "anchor": null,
+          "line": 5,
+          "context": "// scattering for point scatterers (Foldy–Lax), solved by dense LU:"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 109,
+          "context": "A lattice with a hollow core can store scalar wave energy. The lab solves the Foldy–Lax multiple-scattering equations with a consistent outgoing phasor e⁻ⁱᵏʳ a…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 235,
+          "context": "atic cylindrical shells · Durnin (1987), scalar Bessel beams · Foldy (1945) and Lax (1951), multiple scattering"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/toolkit.html",
+          "anchor": "notes-title",
+          "line": 405,
+          "context": "onally, twelve chamber scatterers). The model solves exact multiple scattering (Foldy–Lax): every scatterer is driven by the beam plus every other scatterer’s …"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gravity.cjs",
+          "anchor": null,
+          "line": 4,
+          "context": "// The wave solve is the same symmetry-reduced Foldy–Lax solve as the sculpting search, with that extra phase"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/ground-truth.md",
+          "anchor": null,
+          "line": 35,
+          "context": "| 6 | **Temporal Crystal** | Hollow lattice of scatterers storing waves (Foldy–Lax, e^{−ikr}, 1/α = 1/α₀ + ik/4π) | Exact wave math. Scatterer strength assumed…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/gs-core.cjs",
+          "anchor": null,
+          "line": 1,
+          "context": "// Shared solver core: the symmetry-reduced Foldy–Lax solve, its exact tuning gradient, and a dense complex solver."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/room_wall.py",
+          "anchor": null,
+          "line": 1,
+          "context": "ll that blocks temporal waves: a Bragg stack of sheets of scatterers (the lab's Foldy–Lax scatterer,"
+        }
+      ]
+    },
+    {
+      "id": "janis-newman-winicour-1968",
+      "title": "Reality of the Schwarzschild singularity",
+      "authors": [
+        "A. I. Janis",
+        "E. T. Newman",
+        "J. Winicour"
+      ],
+      "year": 1968,
+      "venue": "Physical Review Letters 20, 878",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "scalar-tensor"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "s3",
+          "line": 154,
+          "context": "he source that supports the field still enter the full solution. The Fisher and Janis–Newman–Winicour exterior has a naked singularity for nonzero scalar charg…"
+        },
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 396,
+          "context": "A. I. Janis, E. T. Newman and J. Winicour, “Reality of the Schwarzschild singularity”, Phys"
+        }
+      ]
+    },
+    {
+      "id": "choptuik-1993",
+      "title": "Universality and scaling in gravitational collapse of a massless scalar field",
+      "authors": [
+        "M. W. Choptuik"
+      ],
+      "year": 1993,
+      "venue": "Physical Review Letters 70, 9",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 397,
+          "context": "M. W. Choptuik, “Universality and scaling in gravitational collapse of a massless scalar field"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 233,
+          "context": "- Choptuik (1993) and Abrahams & Evans (1993), critical collapse · Brill & Hartle (1964),"
+        }
+      ]
+    },
+    {
+      "id": "schoen-yau-1979-positive-mass",
+      "title": "Positive mass theorem",
+      "authors": [
+        "R. Schoen",
+        "S.-T. Yau"
+      ],
+      "year": 1979,
+      "venue": "Communications in Mathematical Physics 65, 45",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 399,
+          "context": "R. Schoen and S.-T. Yau, Commun. Math. Phys. 65, 45 (1979); E. Witten, Commun. Math. Phys"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 118,
+          "context": "- The total is always positive, by the positive mass theorem (Schoen–Yau 1979, Witten 1981)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 232,
+          "context": "- Penrose (1965), gravitational collapse and singularities · Schoen & Yau (1979, 1983), positive mass and trapped surfaces from matter · Witten (19"
+        }
+      ]
+    },
+    {
+      "id": "schoen-yau-1983-trapped-surfaces",
+      "title": "Trapped surfaces from condensation of matter",
+      "authors": [
+        "R. Schoen",
+        "S.-T. Yau"
+      ],
+      "year": 1983,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 232,
+          "context": "- Penrose (1965), gravitational collapse and singularities · Schoen & Yau (1979, 1983), positive mass and trapped surfaces from matter · Witten (1981), positiv…"
+        }
+      ]
+    },
+    {
+      "id": "witten-1981-positive-energy",
+      "title": "A new proof of the positive energy theorem",
+      "authors": [
+        "E. Witten"
+      ],
+      "year": 1981,
+      "venue": "Communications in Mathematical Physics 80, 381",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 399,
+          "context": "R. Schoen and S.-T. Yau, Commun. Math. Phys. 65, 45 (1979); E. Witten, Commun. Math. Phys. 80, 381 (1981)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 118,
+          "context": "- The total is always positive, by the positive mass theorem (Schoen–Yau 1979, Witten 1981)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 232,
+          "context": "s · Schoen & Yau (1979, 1983), positive mass and trapped surfaces from matter · Witten (1981), positive mass · Christodoulou (2008), *The Formation of Black Ho…"
+        }
+      ]
+    },
+    {
+      "id": "hawking-ellis-1973",
+      "title": "The Large Scale Structure of Space-Time",
+      "authors": [
+        "S. W. Hawking",
+        "G. F. R. Ellis"
+      ],
+      "year": 1973,
+      "venue": "Cambridge University Press",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "textbook"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 400,
+          "context": "S. W. Hawking and G. F. R. Ellis, The Large Scale Structure of Space-Time (1973): energy cond"
+        }
+      ]
+    },
+    {
+      "id": "misner-thorne-wheeler-1973",
+      "title": "Gravitation",
+      "authors": [
+        "C. W. Misner",
+        "K. S. Thorne",
+        "J. A. Wheeler"
+      ],
+      "year": 1973,
+      "venue": "W. H. Freeman",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "textbook",
+        "gravitational-waves"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 401,
+          "context": "C. W. Misner, K. S. Thorne and J. A. Wheeler, Gravitation (1973): static metrics and gravitational-wave en"
+        }
+      ]
+    },
+    {
+      "id": "fulling-davies-1976",
+      "title": "Radiation from a moving mirror in two dimensional space-time",
+      "authors": [
+        "S. A. Fulling",
+        "P. C. W. Davies"
+      ],
+      "year": 1976,
+      "venue": "Proceedings of the Royal Society A 348, 393",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "quantum-field-theory"
+      ],
+      "cited_in": [
+        {
+          "file": "temporal-mechanics.html",
+          "anchor": "refs",
+          "line": 402,
+          "context": "S. A. Fulling and P. C. W. Davies, “Radiation from a moving mirror in two dimensional space-t"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 120,
+          "context": "- The real negative energies present are quantum. Moving-mirror radiation (Fulling–Davies) from the chamber's fastest ball gives at most **−10⁻⁴⁵ W**, repaid w…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 236,
+          "context": "- Fulling & Davies (1976), radiation from moving mirrors · Ford & Roman, quantum inequali"
+        }
+      ]
+    },
+    {
+      "id": "penrose-1965",
+      "title": "Gravitational collapse and space-time singularities",
+      "authors": [
+        "R. Penrose"
+      ],
+      "year": 1965,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 232,
+          "context": "- Penrose (1965), gravitational collapse and singularities · Schoen & Yau (1979, 1983), p"
+        }
+      ]
+    },
+    {
+      "id": "christodoulou-2008",
+      "title": "The Formation of Black Holes in General Relativity",
+      "authors": [
+        "D. Christodoulou"
+      ],
+      "year": 2008,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 232,
+          "context": "positive mass and trapped surfaces from matter · Witten (1981), positive mass · Christodoulou (2008), *The Formation of Black Holes in General Relativity*"
+        }
+      ]
+    },
+    {
+      "id": "abrahams-evans-1993",
+      "title": "Critical collapse (Abrahams & Evans)",
+      "authors": [
+        "A. M. Abrahams",
+        "C. R. Evans"
+      ],
+      "year": 1993,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-collapse"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 233,
+          "context": "- Choptuik (1993) and Abrahams & Evans (1993), critical collapse · Brill & Hartle (1964), gravitational geons"
+        }
+      ]
+    },
+    {
+      "id": "brill-hartle-1964",
+      "title": "Gravitational geons",
+      "authors": [
+        "D. R. Brill",
+        "J. B. Hartle"
+      ],
+      "year": 1964,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "gravitational-waves"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 233,
+          "context": "- Choptuik (1993) and Abrahams & Evans (1993), critical collapse · Brill & Hartle (1964), gravitational geons"
+        }
+      ]
+    },
+    {
+      "id": "ford-roman-quantum-inequalities",
+      "title": "Quantum inequalities",
+      "authors": [
+        "L. H. Ford",
+        "T. A. Roman"
+      ],
+      "year": null,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "quantum-field-theory"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-mechanics-report.md",
+          "anchor": null,
+          "line": 236,
+          "context": "- Fulling & Davies (1976), radiation from moving mirrors · Ford & Roman, quantum inequalities"
+        }
+      ]
+    },
+    {
+      "id": "ramazanoglu-pretorius-2016",
+      "title": "Spontaneous scalarization with massive fields",
+      "authors": [
+        "F. M. Ramazanoğlu",
+        "F. Pretorius"
+      ],
+      "year": 2016,
+      "venue": "Physical Review D 93, 064005",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "scalar-tensor",
+        "scalarization"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 174,
+          "context": "an the range can still scalarize, but matter much larger than the range cannot (Ramazanoğlu & Pretorius 2016)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 591,
+          "context": "- F. M. Ramazanoğlu and F. Pretorius, \"Spontaneous scalarization with massive fields\", *Phys. Rev."
+        }
+      ]
+    },
+    {
+      "id": "freire-2012-psr-j1738",
+      "title": "The relativistic pulsar–white dwarf binary PSR J1738+0333 – II. The most stringent test of scalar–tensor gravity",
+      "authors": [
+        "P. C. C. Freire",
+        "et al."
+      ],
+      "year": 2012,
+      "venue": "MNRAS 423, 3328",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "scalar-tensor",
+        "pulsar-timing",
+        "experiment"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 173,
+          "context": "- **Massless scalar.** Binary pulsars exclude β below about −4.3 to −5 (Freire et al. 2012), and recent pulsar timing closes the remaining neutron-star window"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 592,
+          "context": "- P. C. C. Freire et al., \"The relativistic pulsar–white dwarf binary PSR J1738+0333 – II. The mo"
+        }
+      ]
+    },
+    {
+      "id": "mendes-ortiz-2016",
+      "title": "Highly compact neutron stars in scalar-tensor theories of gravity: spontaneous scalarization versus gravitational collapse",
+      "authors": [
+        "R. F. P. Mendes",
+        "N. Ortiz"
+      ],
+      "year": 2016,
+      "venue": "Physical Review D 93, 124035",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "scalar-tensor",
+        "scalarization"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 337,
+          "context": "- The commonly used alternative to A = exp(βφ²/2) is Mendes & Ortiz's A = [cosh(√3 βφ)]^{1/(3β)}. It behaves identically for small φ, but i"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 595,
+          "context": "- R. F. P. Mendes and N. Ortiz, \"Highly compact neutron stars in scalar-tensor theories of gravit"
+        }
+      ]
+    },
+    {
+      "id": "anson-babichev-ramazanov-2019",
+      "title": "Reconciling spontaneous scalarization with cosmology",
+      "authors": [
+        "T. Anson",
+        "E. Babichev",
+        "S. Ramazanov"
+      ],
+      "year": 2019,
+      "venue": null,
+      "url": "https://arxiv.org/abs/1905.10393",
+      "doi": null,
+      "arxiv": "1905.10393",
+      "topics": [
+        "scalar-tensor",
+        "cosmology"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 181,
+          "context": "For β < 0, the massless theory has a known instability on cosmological scales (Anson, Babichev & Ramazanov 2019). A scalar mass far above the Hubble rate, as h…"
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 596,
+          "context": "- T. Anson, E. Babichev and S. Ramazanov, \"Reconciling spontaneous scalarization with cosm"
+        }
+      ]
+    },
+    {
+      "id": "bardeen-1980",
+      "title": "Gauge-invariant cosmological perturbations",
+      "authors": [
+        "J. M. Bardeen"
+      ],
+      "year": 1980,
+      "venue": "Physical Review D 22, 1882",
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "cosmology"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 98,
+          "context": "- **Plain relativity:** the clock potential any observer can measure (the Bardeen potential), sourced by every joule."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/temporal-report-2026-12-12.md",
+          "anchor": null,
+          "line": 599,
+          "context": "- J. M. Bardeen, \"Gauge-invariant cosmological perturbations\", *Phys. Rev. D* 22, 1882 (1980)."
+        },
+        {
+          "file": "research-archive/temporal-field-tests/temporal-field-lab/studies/flux-levels.cjs",
+          "anchor": null,
+          "line": 4,
+          "context": "//  grav: plain relativity. The clock potential that any observer can measure (Bardeen potential) obeys"
+        }
+      ]
+    },
+    {
+      "id": "maxwell-saturn-rings",
+      "title": "On the stability of the motion of Saturn’s rings",
+      "authors": [
+        "James Clerk Maxwell"
+      ],
+      "year": 1859,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "orbits",
+        "stability"
+      ],
+      "cited_in": [
+        {
+          "file": "index.html",
+          "anchor": "step-13-title",
+          "line": 312,
+          "context": "This setup is called a Maxwell ring, after James Clerk Maxwell, who worked out how Saturn’s rings stay together. If the middle is heavy enough"
+        }
+      ]
+    },
+    {
+      "id": "carroll-spacetime-and-geometry",
+      "title": "Spacetime and Geometry",
+      "authors": [
+        "S. Carroll"
+      ],
+      "year": 2004,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "textbook"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal_mechanics_guide.pdf",
+          "anchor": "page=16",
+          "line": 16,
+          "context": "PDF p.16 \"Established physics references\" (line = page number; extracted from PDF streams, no pdftotext)"
+        }
+      ]
+    },
+    {
+      "id": "poisson-will-gravity",
+      "title": "Gravity: Newtonian, Post-Newtonian, Relativistic",
+      "authors": [
+        "E. Poisson",
+        "C. Will"
+      ],
+      "year": 2014,
+      "venue": null,
+      "url": null,
+      "doi": null,
+      "arxiv": null,
+      "topics": [
+        "general-relativity",
+        "textbook"
+      ],
+      "cited_in": [
+        {
+          "file": "research-archive/temporal-field-tests/temporal_mechanics_guide.pdf",
+          "anchor": "page=16",
+          "line": 16,
+          "context": "PDF p.16 \"Established physics references\" (line = page number; extracted from PDF streams, no pdftotext)"
+        }
+      ]
+    }
+  ]
+}

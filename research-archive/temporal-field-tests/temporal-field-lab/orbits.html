@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit & Frequency Experiments</title>
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="orbits.css">
+<script src="model.js" defer></script>
+<script src="camera.js" defer></script>
+<script src="orbit-samples.js" defer></script>
+<script src="orbit-model.js" defer></script>
+<script src="orbits.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="links" aria-label="Experiments"><a href="index.html">Back to Temporal Field Lab</a><a href="level-8.html">Clock tuning · Levels 1–8</a></nav>
+    <h1>Orbit &amp; Frequency Experiments</h1>
+    <p>Check which formations stay together, how fast their planes really turn, and which driven motions change the clocks fastest.</p>
+  </header>
+
+  <section class="panel experiment-controls" aria-label="Experiment controls">
+    <label>Formation<select id="system">
+      <option value="6">Level 6 · Six planets</option><option value="7">Level 6 · Seven planets</option><option value="12">Level 7 · Twelve rings</option>
+    </select></label>
+    <div>
+      <div class="control-label">Motion model</div>
+      <div class="segments modes" role="group" aria-label="Motion model">
+        <button type="button" data-mode="gravity" aria-pressed="true">Mutual gravity</button>
+        <button type="button" data-mode="kerr" aria-pressed="false">Relativistic test orbits</button>
+        <button type="button" data-mode="driven" aria-pressed="false">Driven dual axes</button>
+      </div>
+    </div>
+    <div id="gravity-tools" class="study-options">
+      <label>Initial layout<select id="layout"><option value="flat">One plane</option><option value="tilted">Tilted · same radius</option><option value="wide" selected>Tilted · staggered radii</option><option value="nested" hidden>12 tilted rings · 84 nested planets</option></select></label>
+      <label>Far clock (light-days)<input id="distance" type="number" min="0.001" max="36525" step="any" value="1"></label>
+    </div>
+    <div id="kerr-tools" class="study-options" hidden>
+      <label>Spin <i>Jc/GM²</i><input id="spin" type="number" min="0" max="0.998" step="0.01" value="0.6"></label>
+      <label>Inclination (degrees)<input id="inclination" type="number" min="0" max="45" step="1" value="12"></label>
+      <label>Radius<select id="kerr-radius"><option value="formation">Modeled formation radius</option><option value="8">8 GM/c² · compact benchmark</option><option value="5">5 GM/c² · compact benchmark</option></select></label>
+    </div>
+    <div id="drive-tools" class="study-options drive-tools" hidden>
+      <label>Outer path speed bound (% of c)<input id="outer" type="number" min="0" max="99.9" step="any" value="75"></label>
+      <label>Inner motion speed bound (% of c)<input id="inner" type="number" min="0" max="99.9" step="any" value="35"></label>
+      <label>Outer tilt axis / main axis<select id="axis-ratio"><option value="0.25">¼ · main axis faster</option><option value="0.5">½</option><option value="1" selected>1 · matched</option><option value="2">2</option><option value="4">4 · tilt axis faster</option></select></label>
+      <label>Dipole drive / reference frequency<select id="drive-ratio"><option value="0.25">¼ · drive slower</option><option value="0.5">½</option><option value="1" selected>1 · matched</option><option value="2">2</option><option value="4">4 · drive faster</option></select></label>
+      <label>Frequency reference<select id="frequency-ref"><option value="formation">Fastest driven formation axis</option><option value="chamber">Chamber rotor at requested inner speed</option></select></label>
+      <label>Dipole clock distance<select id="dipole-probe"><option value="0.5">0.50 m</option><option value="0.1">0.10 m</option><option value="0.025">0.025 m</option></select></label>
+      <div class="segments"><button id="swap" type="button">Swap path and inner speeds</button><button id="invert" type="button">Reverse drive ratio</button></div>
+    </div>
+  </section>
+
+  <div class="workspace">
+    <section class="panel spatial" aria-labelledby="orbit-title">
+      <div class="panel-heading"><div><h2 id="orbit-title">Formation</h2><p class="muted" id="scene-note"></p></div>
+        <button type="button" id="fit">Fit camera</button></div>
+      <div class="toolbar drill-tools"><label class="inline-label" id="focus-label">Inspect<select id="focus"><option value="-1">Whole formation</option></select></label><label class="inline-label" id="timescale-label" hidden>Preview clock<select id="timescale"><option value="trace">Fast window</option><option value="orbit">Outer rotation</option></select></label></div>
+      <canvas id="orbit-scene" tabindex="0" aria-label="Interactive three-dimensional orbits. Drag or use arrow keys to rotate. Scroll or use plus and minus to zoom."></canvas>
+      <div class="phase-controls"><button type="button" id="play">Play</button><input type="range" id="phase" min="0" max="1000" value="0" aria-label="Preview phase"><output id="time" for="phase"></output></div>
+      <p class="muted" id="geometry-note"></p>
+    </section>
+    <aside class="panel orbit-readout" aria-labelledby="reading-title">
+      <h2 id="reading-title">Readings</h2><p id="status" role="status"></p>
+      <dl id="readings"></dl><p class="muted" id="reading-note"></p>
+    </aside>
+  </div>
+
+  <section class="panel rates" aria-labelledby="rate-title">
+    <div class="panel-heading"><div><h2 id="rate-title">Clock-rate trace</h2><p id="trace-note" class="muted"></p></div><button type="button" id="trace-fit">Fit trace</button></div>
+    <canvas id="orbit-trace" tabindex="0" aria-label="Interactive three-dimensional clock trace. Drag to rotate. Scroll to zoom."></canvas>
+  </section>
+
+  <section class="panel comparison" aria-labelledby="result-title">
+    <h2 id="result-title">Formation tests</h2><p id="result-note" class="muted"></p>
+    <div class="table-scroll" tabindex="0" aria-label="Numerical experiment results"><table id="results"></table></div>
+  </section>
+
+  <details class="panel assumptions">
+    <summary>Methods and limits</summary>
+    <p>The mutual-gravity runs include recoil of the central mass and the Newtonian forces between all bodies. Each begins with a 300 km radial and a 300 km vertical displacement. The tilted tracks start at 12°. The staggered layouts use different radii and therefore different orbital periods. Contact uses the envelopes of the bodies. The browser shows the first few inner orbits from the saved trajectories. The coupled Level 7 run includes the large primary, all twelve ring centers, and all 84 planets, with no prescribed trajectories.</p>
+    <p>The relativistic test solves the timelike spherical Kerr orbit equations. The radial stability test uses the second derivative of the radial potential at fixed orbital constants. Polar and azimuthal motion yield a nodal precession rate. The Kerr field is for one specified central mass and spin. At the modeled radii it gives a spin benchmark for an extended primary. The compact benchmark ignores physical envelopes. At Level 7 the individual interior ring is checked separately.</p>
+    <p>The driven tracks use two composed rotations per orbital tier. At Level 7 there is an outer path, a nested planet orbit, and a planet-surface track. Their coordinate velocities add on the prescribed path. The controls share a subluminal speed bound when their requests overlap. The clock along the resulting path uses the exact special-relativistic interval in flat space. A separate boost example shows what happens when two speeds of 0.75c are specified in different local rest frames.</p>
+    <p>The frequency sweep measures the peak-to-peak swing, the dominant spectral line, and the RMS rate of change of the clock lag. Each motion run uses the same number of periods of its fastest axis. The separate dipole probe uses a 1 T ideal magnet with a 45° tilt and tracks its magnetic-energy contribution to clock lag. Its result is shown only in the near zone. The high-speed source’s gravity requires a conserved, fully specified stress–energy model.</p>
+    <nav class="links" aria-label="Sources"><a href="https://arxiv.org/abs/2007.04022">Spherical Kerr orbits</a><a href="https://arxiv.org/abs/0906.1420">Kerr geodesic frequencies</a><a href="https://arxiv.org/html/astro-ph/0606510v2">Maxwell ring stability</a><a href="https://openstax.org/books/university-physics-volume-3/pages/5-key-equations">Relativistic velocity and clocks</a><a href="orbit-integrate.cpp">Integration source</a></nav>
+  </details>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+pool: 598 symmetric sets (24766 positions); start design 5094 chambers in 124 sets
+1428 lag samples, 600 far points, 2696 emitters
+grad check set 0: exact 8.91046e-3  finite-diff 8.91045e-3
+grad check set 5: exact -4.37279e-3  finite-diff -4.37268e-3
+grad check set 40: exact 3.42522e-2  finite-diff 3.42522e-2
+ratio check 1

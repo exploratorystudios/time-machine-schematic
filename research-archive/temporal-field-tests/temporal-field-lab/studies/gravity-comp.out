@@ -1,0 +1,34 @@
+charged-chamber-sites.json: 5094 chambers; flat lag/W 4.008e-48, power for 0.952 1.190e+46 W
+mass at that power: old stroke model 358.5 Earths → exact pure-tone strokes 699.6 Earths (inner 11 m: 400.4)
+potential at the core U = 0.3738 (heavy units 372); weight alone: lapse 0.7293 s/s (1PN; plain √(1−2U) would say 0.5025)
+2696 emitter points, 124 symmetric sets; precomputing gravity phases...
+  unit↔unit 18 s
+  lasers→units 28 s
+  far sphere 160 s
+  1423 lag samples 478 s
+potential at the lasers U = 0.1323
+flat check: reduced-solve lag/W 4.008e-48 (calibrated to the lab's 4.008e-48)
+power ×1, uniform retune U0=0: lag/W 6.698e-53 (×0.0000167 of flat)
+power ×1, uniform retune U0=0.05: lag/W 1.028e-52 (×0.0000257 of flat)
+power ×1, uniform retune U0=0.1: lag/W 1.637e-52 (×0.0000408 of flat)
+power ×1, uniform retune U0=0.15: lag/W 2.543e-52 (×0.0000634 of flat)
+power ×1, uniform retune U0=0.2: lag/W 2.374e-52 (×0.0000592 of flat)
+power ×1, uniform retune U0=0.25: lag/W 4.627e-52 (×0.000115 of flat)
+power ×1, uniform retune U0=0.3: lag/W 1.945e-52 (×0.0000485 of flat)
+power ×1, uniform retune U0=0.37: lag/W 4.692e-52 (×0.000117 of flat)
+power ×0.1, uniform retune U0=0: lag/W 4.684e-52 (×0.000117 of flat)
+power ×0.1, uniform retune U0=0.05: lag/W 3.215e-52 (×0.0000802 of flat)
+power ×0.1, uniform retune U0=0.1: lag/W 1.977e-52 (×0.0000493 of flat)
+power ×0.1, uniform retune U0=0.15: lag/W 2.736e-52 (×0.0000683 of flat)
+power ×0.1, uniform retune U0=0.2: lag/W 3.859e-52 (×0.0000963 of flat)
+power ×0.1, uniform retune U0=0.25: lag/W 8.994e-52 (×0.000224 of flat)
+power ×0.1, uniform retune U0=0.3: lag/W 1.966e-51 (×0.000490 of flat)
+power ×0.1, uniform retune U0=0.37: lag/W 8.279e-52 (×0.000207 of flat)
+power ×0.01, uniform retune U0=0: lag/W 6.403e-52 (×0.000160 of flat)
+power ×0.01, uniform retune U0=0.05: lag/W 9.816e-52 (×0.000245 of flat)
+power ×0.01, uniform retune U0=0.1: lag/W 1.696e-51 (×0.000423 of flat)
+power ×0.01, uniform retune U0=0.15: lag/W 3.403e-51 (×0.000849 of flat)
+power ×0.01, uniform retune U0=0.2: lag/W 8.841e-51 (×0.00221 of flat)
+power ×0.01, uniform retune U0=0.25: lag/W 4.134e-50 (×0.0103 of flat)
+power ×0.01, uniform retune U0=0.3: lag/W 1.021e-49 (×0.0255 of flat)
+power ×0.01, uniform retune U0=0.37: lag/W 1.176e-50 (×0.00293 of flat)

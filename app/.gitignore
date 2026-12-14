@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# Rust
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Rust plot engine: build output and generated wasm bindings
+engine/target/
+src/plot/engine/pkg/

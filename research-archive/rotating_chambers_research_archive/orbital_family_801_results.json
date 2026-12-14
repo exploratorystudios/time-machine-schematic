@@ -1,0 +1,439 @@
+{
+  "cases": {
+    "Circular binary": {
+      "n": 2,
+      "mass_kg": 10100.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 7.38849367468459,
+      "peak_U": 1.4931875211522923e-24,
+      "peak_D": 7.011685506964225e-23,
+      "peak_T": 3.0108463827033413e-08,
+      "peak_h0": 6.8926905898137805e-31,
+      "center": {
+        "mean_U": 1.2504334606952303e-24,
+        "peak_A": 3.332095081510656e-10,
+        "peak_T": 8.530550541108793e-09,
+        "peak_D": 3.586889030395085e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.2504334606952303e-24,
+      "gap_mean_SR": 2.4395043490829674e-44,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 132.65456516897305
+    },
+    "Eccentric binary": {
+      "n": 2,
+      "mass_kg": 10100.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 3.78849367468459,
+      "peak_U": 2.0905653110646483e-24,
+      "peak_D": 1.3260887977876422e-22,
+      "peak_T": 1.1996535456400106e-07,
+      "peak_h0": 7.15150331743601e-31,
+      "center": {
+        "mean_U": 1.2509837152438555e-24,
+        "peak_A": 2.0090266330735287e-09,
+        "peak_T": 3.479611074290194e-08,
+        "peak_D": 8.728186502469668e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.2509837152438553e-24,
+      "gap_mean_SR": 2.3535210459022915e-44,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 150.13210794932291
+    },
+    "Triangle": {
+      "n": 3,
+      "mass_kg": 15150.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 5.780798520097844,
+      "peak_U": 2.1080157012497814e-24,
+      "peak_D": 9.529354184325823e-23,
+      "peak_T": 4.801790445435583e-08,
+      "peak_h0": 7.970874285200992e-31,
+      "center": {
+        "mean_U": 1.875650191042846e-24,
+        "peak_A": 4.998142622265976e-10,
+        "peak_T": 6.397651608950071e-09,
+        "peak_D": 5.380333545592626e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.8604147109875407e-24,
+      "gap_mean_SR": 7.896259213939284e-15,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 132.65456516897305
+    },
+    "Dual-axis triangle": {
+      "n": 3,
+      "mass_kg": 15150.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 5.780798520097844,
+      "peak_U": 2.1100104544117082e-24,
+      "peak_D": 1.2648766231545074e-22,
+      "peak_T": 4.8025758509110256e-08,
+      "peak_h0": 1.1053755153436431e-30,
+      "center": {
+        "mean_U": 1.875650191042846e-24,
+        "peak_A": 4.998142622265972e-10,
+        "peak_T": 6.397651608950071e-09,
+        "peak_D": 7.497561141151298e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.8604147109875407e-24,
+      "gap_mean_SR": 1.7057670755465067e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 172.00812026862314
+    },
+    "Hierarchical triple": {
+      "n": 3,
+      "mass_kg": 15150.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 3.388493674684584,
+      "peak_U": 2.29514145780368e-24,
+      "peak_D": 1.645892733791035e-22,
+      "peak_T": 1.4925560324400283e-07,
+      "peak_h0": 1.6553412110539675e-30,
+      "center": {
+        "mean_U": 6.970733679092275e-25,
+        "peak_A": 4.541720332197434e-09,
+        "peak_T": 1.2368645493368797e-09,
+        "peak_D": 6.524223692079683e-24,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.9717038726035816e-24,
+      "gap_mean_SR": 9.760458774544606e-15,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 141.86418893034468
+    },
+    "P-type prograde": {
+      "n": 3,
+      "mass_kg": 10140.4,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 7.38849367468459,
+      "peak_U": 1.4940722267723895e-24,
+      "peak_D": 7.014232428206522e-23,
+      "peak_T": 3.010860817688538e-08,
+      "peak_h0": 6.901784017127166e-31,
+      "center": {
+        "mean_U": 1.2514485724738396e-24,
+        "peak_A": 1.0048845746974477e-09,
+        "peak_T": 8.566710883230713e-09,
+        "peak_D": 3.583738569633376e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.2512668409073176e-24,
+      "gap_mean_SR": 1.1294065882514536e-18,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 167.78446383794156
+    },
+    "P-type retrograde": {
+      "n": 3,
+      "mass_kg": 10140.4,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 7.38849367468459,
+      "peak_U": 1.4940722267723895e-24,
+      "peak_D": 7.035009261217084e-23,
+      "peak_T": 3.010860817688538e-08,
+      "peak_h0": 6.968241398771665e-31,
+      "center": {
+        "mean_U": 1.2514488686976024e-24,
+        "peak_A": 9.918472889448792e-10,
+        "peak_T": 8.566710883230713e-09,
+        "peak_D": 3.595788127785334e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.2512668409073216e-24,
+      "gap_mean_SR": 1.1294065882514532e-18,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 167.7947513548863
+    },
+    "P-type polar": {
+      "n": 3,
+      "mass_kg": 10140.4,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 7.38849367468459,
+      "peak_U": 1.4940722260284195e-24,
+      "peak_D": 7.021584651747352e-23,
+      "peak_T": 3.010860816070816e-08,
+      "peak_h0": 6.922582788650717e-31,
+      "center": {
+        "mean_U": 1.251176763704379e-24,
+        "peak_A": 9.691685547680637e-10,
+        "peak_T": 8.566656663093219e-09,
+        "peak_D": 3.5873959127238733e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.2512668409001037e-24,
+      "gap_mean_SR": 1.1294065882514532e-18,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 166.6215405297642
+    },
+    "S-type prograde": {
+      "n": 3,
+      "mass_kg": 10140.4,
+      "closest_pair": [
+        1,
+        3
+      ],
+      "minimum_envelope_gap_m": 0.23309620481075255,
+      "peak_U": 2.9568795239473977e-24,
+      "peak_D": 9.623168293094177e-22,
+      "peak_T": 2.2423601534600356e-06,
+      "peak_h0": 2.9319959363448853e-30,
+      "center": {
+        "mean_U": 1.2558428148772308e-24,
+        "peak_A": 4.747322761530127e-10,
+        "peak_T": 8.699226295661673e-09,
+        "peak_D": 3.5891782838559547e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.9051711814536235e-24,
+      "gap_mean_SR": 5.16435072048698e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 202.29074273200385
+    },
+    "S-type retrograde": {
+      "n": 3,
+      "mass_kg": 10140.4,
+      "closest_pair": [
+        1,
+        3
+      ],
+      "minimum_envelope_gap_m": 0.233096204810753,
+      "peak_U": 2.9415402987777407e-24,
+      "peak_D": 8.975502468469894e-22,
+      "peak_T": 2.2046972147465796e-06,
+      "peak_h0": 3.0565102344156745e-30,
+      "center": {
+        "mean_U": 1.2558425952624794e-24,
+        "peak_A": 4.744830909798841e-10,
+        "peak_T": 8.542357672460897e-09,
+        "peak_D": 3.58967752075343e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 1.9224388122938125e-24,
+      "gap_mean_SR": 5.1642317411330467e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 205.912486017745
+    },
+    "Quad 2+2": {
+      "n": 4,
+      "mass_kg": 20200.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 3.388493674684587,
+      "peak_U": 2.3920397594514406e-24,
+      "peak_D": 1.7921254710948175e-22,
+      "peak_T": 1.492701622166161e-07,
+      "peak_h0": 2.205936332227187e-30,
+      "center": {
+        "mean_U": 7.463554110158183e-25,
+        "peak_A": 2.5482743945544096e-10,
+        "peak_T": 5.005459911338782e-10,
+        "peak_D": 5.220249505323917e-24,
+        "valid": 1.0
+      },
+      "gap_mean_U": 2.0652267023640116e-24,
+      "gap_mean_SR": 2.1961032242725495e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 164.92679393294458
+    },
+    "Quad 3+1": {
+      "n": 4,
+      "mass_kg": 20200.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 2.388493674684584,
+      "peak_U": 2.7303078996351612e-24,
+      "peak_D": 2.2820621886876995e-22,
+      "peak_T": 2.846040527051794e-07,
+      "peak_h0": 1.9975733716908203e-30,
+      "center": {
+        "mean_U": null,
+        "peak_A": 5.542877133320689e-08,
+        "peak_T": 4.547426499090358e-08,
+        "peak_D": 3.3991960416292886e-23,
+        "valid": 0.9413233458177278
+      },
+      "gap_mean_U": 2.3455156198629738e-24,
+      "gap_mean_SR": 9.278620475177381e-15,
+      "valid_fraction": 0.9710315808942526,
+      "samples": 801,
+      "peak_source_speed": 146.99365916731998
+    },
+    "Square": {
+      "n": 4,
+      "mass_kg": 20200.0,
+      "closest_pair": [
+        2,
+        3
+      ],
+      "minimum_envelope_gap_m": 3.873775048923136,
+      "peak_U": 2.8440222317869233e-24,
+      "peak_D": 1.3832450120572607e-22,
+      "peak_T": 1.0352649515764856e-07,
+      "peak_h0": 1.1090124288998086e-30,
+      "center": {
+        "mean_U": 2.500866921390461e-24,
+        "peak_A": 6.664190163021315e-10,
+        "peak_T": 8.53020214526676e-09,
+        "peak_D": 7.173778060790167e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 2.558558125954056e-24,
+      "gap_mean_SR": 1.5792518427878624e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 132.65456516897305
+    },
+    "Pentagon": {
+      "n": 5,
+      "mass_kg": 25250.0,
+      "closest_pair": [
+        2,
+        3
+      ],
+      "minimum_envelope_gap_m": 2.4419167021942325,
+      "peak_U": 3.666735367971099e-24,
+      "peak_D": 2.101494807314671e-22,
+      "peak_T": 2.4110673515986353e-07,
+      "peak_h0": 1.5603149705877785e-30,
+      "center": {
+        "mean_U": 3.1260836517380765e-24,
+        "peak_A": 8.330237703776633e-10,
+        "peak_T": 1.066275268158345e-08,
+        "peak_D": 8.967222575987706e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 3.324312263240347e-24,
+      "gap_mean_SR": 2.0672675006072695e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 132.65456516897305
+    },
+    "Octahedron": {
+      "n": 6,
+      "mass_kg": 30300.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 3.873775048923159,
+      "peak_U": 3.875358572586965e-24,
+      "peak_D": 1.3807386873184778e-22,
+      "peak_T": 1.0153058082715182e-07,
+      "peak_h0": 1.0663299292940329e-30,
+      "center": {
+        "mean_U": 3.751372356472796e-24,
+        "peak_A": 7.491278501293045e-10,
+        "peak_T": 1.1055145803813358e-09,
+        "peak_D": 6.75627712556671e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 3.579268033951664e-24,
+      "gap_mean_SR": 1.5792518427878624e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 132.65456516897305
+    },
+    "Cube": {
+      "n": 8,
+      "mass_kg": 40400.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 2.3166969049601,
+      "peak_U": 5.245988919578438e-24,
+      "peak_D": 1.9708218594627294e-22,
+      "peak_T": 2.9811454182597234e-07,
+      "peak_h0": 1.8448914241876453e-30,
+      "center": {
+        "mean_U": 4.999434812902487e-24,
+        "peak_A": 1.4532810573836467e-09,
+        "peak_T": 1.5136847215754013e-09,
+        "peak_D": 8.921787754498449e-23,
+        "valid": 1.0
+      },
+      "gap_mean_U": 4.830840964778129e-24,
+      "gap_mean_SR": 2.1056691237171564e-14,
+      "valid_fraction": 1.0,
+      "samples": 801,
+      "peak_source_speed": 118.92703443289511
+    },
+    "Figure-eight": {
+      "n": 3,
+      "mass_kg": 15150.0,
+      "closest_pair": [
+        1,
+        2
+      ],
+      "minimum_envelope_gap_m": 3.6748133089130484,
+      "peak_U": 2.8595025825793694e-24,
+      "peak_D": 2.571891656592267e-22,
+      "peak_T": 1.1643281341008878e-06,
+      "peak_h0": 1.4228243032445703e-30,
+      "center": {
+        "mean_U": null,
+        "peak_A": 1.982737442225982e-07,
+        "peak_T": 8.173432060191982e-07,
+        "peak_D": 2.571891656592267e-22,
+        "valid": 0.714107365792759
+      },
+      "gap_mean_U": null,
+      "gap_mean_SR": null,
+      "valid_fraction": 0.84898506496509,
+      "samples": 801,
+      "peak_source_speed": 106.36033754398603
+    }
+  },
+  "control": {
+    "mass_kg": 30300.0,
+    "R_m": 6.0,
+    "U": 3.750210935904926e-24,
+    "planar_T": 1.1466747002889125e-08,
+    "planar_D": 9.425308100520814e-23,
+    "octa_T": 0.0,
+    "octa_D": 6.283538733680543e-23
+  },
+  "limitations": "Prescribed weak-field solid-source model. Requires nested_chamber_test.py.\nNo supports, EM stress, self-consistent gravity or nonlinear backreaction.\nAll centers recentered on solid-mass barycenter. SI units."
+}

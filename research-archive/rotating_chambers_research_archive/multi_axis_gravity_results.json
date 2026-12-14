@@ -1,0 +1,598 @@
+{
+  "parameters": {
+    "probe_m": [
+      0.0,
+      0.0,
+      0.05
+    ],
+    "mass_each_kg": 10,
+    "ring_energy_J": 1000000.0,
+    "ring_radius_m": 0.2,
+    "central_and_outer_mass_kg": 0.1,
+    "magnetic_moment_Am2": 0.5,
+    "central_axis_tilt_deg": 45,
+    "outer_orbit_Hz": 10,
+    "outer_spin_lab_Hz": 29
+  },
+  "runs": {
+    "stationary": {
+      "spin_Hz": 0,
+      "precession_Hz": 0,
+      "magnetic_tilt_deg": 0,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 0.0,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024506e-28,
+      "total_drag_peak": 6.608336005905395e-26,
+      "h0_norm_peak": 5.722084447595416e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0006702989296010996,
+      "central_B_peak_T": 0.0006324555320336759,
+      "B_projection_rms_T": [
+        0.0004125424575078331,
+        0.0004363437733772124
+      ],
+      "mean_central_J": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "precession_only": {
+      "spin_Hz": 0,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 4.0468514778146695e-27,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024506e-28,
+      "total_drag_peak": 6.98958669496435e-26,
+      "h0_norm_peak": 5.727272474606166e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0004810422744876314,
+      "central_B_peak_T": 0.0004383536278984522,
+      "B_projection_rms_T": [
+        0.00014731415258195643,
+        0.00031072614484244006
+      ],
+      "mean_central_J": [
+        -1.3083427676119027e-08,
+        2.4336650588229216e-21,
+        0.00034033920413889524
+      ]
+    },
+    "axial_aligned": {
+      "spin_Hz": 100,
+      "precession_Hz": 0,
+      "magnetic_tilt_deg": 0,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 2.9510337867803006e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024506e-28,
+      "total_drag_peak": 9.553920195002196e-26,
+      "h0_norm_peak": 6.162303137228985e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0006702989296010996,
+      "central_B_peak_T": 0.0006324555320336759,
+      "B_projection_rms_T": [
+        0.0004125424575078331,
+        0.0004363437733772124
+      ],
+      "mean_central_J": [
+        0.0022214414690791677,
+        0.0,
+        0.0022214414690791677
+      ]
+    },
+    "axial_oblique": {
+      "spin_Hz": 100,
+      "precession_Hz": 0,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 2.9510337867803006e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024506e-28,
+      "total_drag_peak": 9.553920195002196e-26,
+      "h0_norm_peak": 6.162303137228985e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008087368059717608,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.00039553527126012414,
+        0.00041132404157517095
+      ],
+      "mean_central_J": [
+        0.0022214414690791677,
+        0.0,
+        0.0022214414690791677
+      ]
+    },
+    "combined_co": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024506e-28,
+      "total_drag_peak": 9.234427915288579e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.0003875580914509473,
+        0.00041884883160807807
+      ],
+      "mean_central_J": [
+        1.0970822240376595e-06,
+        -9.539421875313065e-20,
+        0.002561780673218004
+      ]
+    },
+    "combined_counter": {
+      "spin_Hz": -100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 2.6035900103188813e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024506e-28,
+      "total_drag_peak": 5.463623910155428e-26,
+      "h0_norm_peak": 6.167491164239736e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.0003875580914509473,
+        0.00041884883160807807
+      ],
+      "mean_central_J": [
+        -1.1232490793898591e-06,
+        1.7434764417799398e-20,
+        -0.0018811022649402093
+      ]
+    },
+    "combined_aligned_moment": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 0,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024506e-28,
+      "total_drag_peak": 9.234427915288579e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0006702989296010996,
+      "central_B_peak_T": 0.0006324555320336759,
+      "B_projection_rms_T": [
+        0.0004002452707376462,
+        0.0004476504116649673
+      ],
+      "mean_central_J": [
+        1.0970822240376595e-06,
+        -9.539421875313065e-20,
+        0.002561780673218004
+      ]
+    }
+  },
+  "fine": {
+    "stationary": {
+      "spin_Hz": 0,
+      "precession_Hz": 0,
+      "magnetic_tilt_deg": 0,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 0.0,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 6.608336005905392e-26,
+      "h0_norm_peak": 5.722084447595416e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0006702989296010996,
+      "central_B_peak_T": 0.0006324555320336759,
+      "B_projection_rms_T": [
+        0.00041259400920531746,
+        0.0004363807678700538
+      ],
+      "mean_central_J": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "precession_only": {
+      "spin_Hz": 0,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 4.0468514778146695e-27,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 6.989586694964348e-26,
+      "h0_norm_peak": 5.727272474606166e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0004810422744876314,
+      "central_B_peak_T": 0.0004383536278984522,
+      "B_projection_rms_T": [
+        0.00014733256109843965,
+        0.0003107154394880797
+      ],
+      "mean_central_J": [
+        -6.543348857764141e-09,
+        -1.0665285227011927e-21,
+        0.0003403392041388658
+      ]
+    },
+    "axial_aligned": {
+      "spin_Hz": 100,
+      "precession_Hz": 0,
+      "magnetic_tilt_deg": 0,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 2.9510337867803006e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.553920195002196e-26,
+      "h0_norm_peak": 6.162303137228985e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0006702989296010996,
+      "central_B_peak_T": 0.0006324555320336759,
+      "B_projection_rms_T": [
+        0.00041259400920531746,
+        0.0004363807678700538
+      ],
+      "mean_central_J": [
+        0.002221441469079267,
+        0.0,
+        0.002221441469079267
+      ]
+    },
+    "axial_oblique": {
+      "spin_Hz": 100,
+      "precession_Hz": 0,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 2.9510337867803006e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.553920195002196e-26,
+      "h0_norm_peak": 6.162303137228985e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008087368059717608,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.00039558469772345495,
+        0.0004113380228829081
+      ],
+      "mean_central_J": [
+        0.002221441469079267,
+        0.0,
+        0.002221441469079267
+      ]
+    },
+    "combined_co": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.234427915288578e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.00038760652107830933,
+        0.00041886442551229767
+      ],
+      "mean_central_J": [
+        5.486782130215049e-07,
+        2.5402128070875942e-20,
+        0.002561780673218028
+      ]
+    },
+    "combined_counter": {
+      "spin_Hz": -100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 2.6035900103188813e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 5.463623910155428e-26,
+      "h0_norm_peak": 6.167491164239736e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.0003876065210783094,
+        0.00041886442551229767
+      ],
+      "mean_central_J": [
+        -5.617649107370601e-07,
+        1.6796937648473766e-19,
+        -0.0018811022649403593
+      ]
+    },
+    "combined_aligned_moment": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 0,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.234427915288578e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0006702989296010996,
+      "central_B_peak_T": 0.0006324555320336759,
+      "B_projection_rms_T": [
+        0.00040029528576698706,
+        0.00044768926186776204
+      ],
+      "mean_central_J": [
+        5.486782130215049e-07,
+        2.5402128070875942e-20,
+        0.002561780673218028
+      ]
+    }
+  },
+  "source_only_metric_perturbation_norm_bound": 1.990210956552661e-24,
+  "ring_axis_analytic_drag": 1.1308896024505862e-28,
+  "approximation": "Leading prescribed sources only: no supports, torques, magnet field stress-energy, or full Maxwell solution; static monopoles and quasistatic spin dipoles; no causal inference outside weak field.",
+  "wave_controls": {
+    "(0, 0)": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        0,
+        0
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.234427915288578e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.0001423162210961718,
+        0.0002657824409888571
+      ],
+      "mean_central_J": [
+        5.486782130215049e-07,
+        2.5402128070875942e-20,
+        0.002561780673218028
+      ]
+    },
+    "(10, 10)": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        10
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.234427915288578e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.00038760652107830933,
+        0.0004188644255122978
+      ],
+      "mean_central_J": [
+        5.486782130215049e-07,
+        2.5402128070875942e-20,
+        0.002561780673218028
+      ]
+    },
+    "(10, -10)": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        10,
+        -10
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.234427915288578e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.00038760652107830933,
+        0.00041886442551229767
+      ],
+      "mean_central_J": [
+        5.486782130215049e-07,
+        2.5402128070875942e-20,
+        0.002561780673218028
+      ]
+    },
+    "(-10, 10)": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        -10,
+        10
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.234427915288578e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.0003876065210783094,
+        0.0004188644255122978
+      ],
+      "mean_central_J": [
+        5.486782130215049e-07,
+        2.5402128070875942e-20,
+        0.002561780673218028
+      ]
+    },
+    "(100, -100)": {
+      "spin_Hz": 100,
+      "precession_Hz": 10,
+      "magnetic_tilt_deg": 30,
+      "wave_axial_Hz": [
+        100,
+        -100
+      ],
+      "central_drag_peak": 3.3115041925498595e-26,
+      "outer_spin_drag_peak": 3.700272365773622e-28,
+      "orbital_and_mass_current_drag_peak": 6.626263823671558e-26,
+      "ring_drag": 1.1308896024505427e-28,
+      "total_drag_peak": 9.234427915288578e-26,
+      "h0_norm_peak": 5.287053784972594e-35,
+      "h00_min": 2.9229029790156523e-25,
+      "h00_max": 3.0849278413367147e-25,
+      "clock_fractional_slowing_peak": 1.5424639206683574e-25,
+      "clock_delay_1s": 1.5014823260692874e-25,
+      "B_peak_T": 0.0008089868336410734,
+      "central_B_peak_T": 0.0007796448530634091,
+      "B_projection_rms_T": [
+        0.0003864985966580627,
+        0.00040981615572243416
+      ],
+      "mean_central_J": [
+        5.486782130215049e-07,
+        2.5402128070875942e-20,
+        0.002561780673218028
+      ]
+    }
+  },
+  "central_rotational_energy_bound_J": 1.393259154620448,
+  "central_rotational_energy_mass_equivalent_kg": 1.5502098764856587e-17
+}

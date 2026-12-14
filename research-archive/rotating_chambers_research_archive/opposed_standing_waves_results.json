@@ -1,0 +1,92 @@
+[
+  {
+    "J_Hz": 0,
+    "reverse_coupling": false,
+    "process_fidelity": 0.9999999999995997,
+    "max_transfer": 0.0,
+    "final_transfer": 0.0,
+    "max_unitarity_error": 2.899680495724218e-12,
+    "midpoint_plus_state_fidelity": 4.815768419863913e-26,
+    "convergence_max_matrix_difference": 3.583833232300506e-11
+  },
+  {
+    "J_Hz": 0.1,
+    "reverse_coupling": false,
+    "process_fidelity": 0.9179387587575757,
+    "max_transfer": 0.08317938863662504,
+    "final_transfer": 0.08206124124227096,
+    "max_unitarity_error": 2.207678484470438e-12,
+    "midpoint_plus_state_fidelity": 0.02178695804546609,
+    "convergence_max_matrix_difference": 1.7748455156040042e-11
+  },
+  {
+    "J_Hz": 0.1,
+    "reverse_coupling": true,
+    "process_fidelity": 0.9999999999997584,
+    "max_transfer": 0.024066384416283518,
+    "final_transfer": 2.4849153740641132e-29,
+    "max_unitarity_error": 2.2423174428366395e-12,
+    "midpoint_plus_state_fidelity": 0.02178695804546609,
+    "convergence_max_matrix_difference": 2.2686599897740262e-11
+  },
+  {
+    "J_Hz": 0.25,
+    "reverse_coupling": false,
+    "process_fidelity": 0.6380450630966003,
+    "max_transfer": 0.38050174548977583,
+    "final_transfer": 0.36195493690324787,
+    "max_unitarity_error": 2.187139358513106e-12,
+    "midpoint_plus_state_fidelity": 0.12978062848730196,
+    "convergence_max_matrix_difference": 1.758278079068228e-11
+  },
+  {
+    "J_Hz": 0.25,
+    "reverse_coupling": true,
+    "process_fidelity": 0.9999999999997793,
+    "max_transfer": 0.13686746384856505,
+    "final_transfer": 1.4673240196391613e-28,
+    "max_unitarity_error": 2.187139358513106e-12,
+    "midpoint_plus_state_fidelity": 0.12978062848730196,
+    "convergence_max_matrix_difference": 2.1099990406429983e-11
+  },
+  {
+    "J_Hz": 0.5,
+    "reverse_coupling": false,
+    "process_fidelity": 0.5567700642792413,
+    "max_transfer": 0.6200787866435157,
+    "final_transfer": 0.4432299357206141,
+    "max_unitarity_error": 2.0446977444560904e-12,
+    "midpoint_plus_state_fidelity": 0.43843379953214384,
+    "convergence_max_matrix_difference": 2.1109577912256753e-11
+  },
+  {
+    "J_Hz": 0.5,
+    "reverse_coupling": true,
+    "process_fidelity": 0.9999999999998064,
+    "max_transfer": 0.415050818186071,
+    "final_transfer": 4.8077751926997e-28,
+    "max_unitarity_error": 2.0446977444560904e-12,
+    "midpoint_plus_state_fidelity": 0.43843379953214384,
+    "convergence_max_matrix_difference": 1.794757357638869e-11
+  },
+  {
+    "J_Hz": 1.0,
+    "reverse_coupling": false,
+    "process_fidelity": 0.2238509126823796,
+    "max_transfer": 0.9030572992650043,
+    "final_transfer": 0.7761490873174627,
+    "max_unitarity_error": 3.5742520054782617e-12,
+    "midpoint_plus_state_fidelity": 0.9430497195311377,
+    "convergence_max_matrix_difference": 1.9743840855050733e-11
+  },
+  {
+    "J_Hz": 1.0,
+    "reverse_coupling": true,
+    "process_fidelity": 0.9999999999998761,
+    "max_transfer": 0.8127806804294935,
+    "final_transfer": 1.2995090513326464e-28,
+    "max_unitarity_error": 3.5742520054782617e-12,
+    "midpoint_plus_state_fidelity": 0.9430497195311377,
+    "convergence_max_matrix_difference": 1.3544531859206331e-11
+  }
+]

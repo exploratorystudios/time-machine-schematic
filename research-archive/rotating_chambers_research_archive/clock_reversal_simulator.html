@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Clock Reversal Simulator</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #0f1220; color: #eef2ff; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 20px; }
+  h1 { margin: 0 0 8px 0; font-size: 30px; }
+  p.sub { margin-top: 0; color: #c7d2fe; line-height: 1.45; }
+  .grid { display: grid; grid-template-columns: 360px 1fr; gap: 18px; align-items: start; }
+  .panel { background: #171b2f; border: 1px solid #2b3258; border-radius: 16px; padding: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+  .control { margin: 14px 0 18px 0; }
+  .labelrow { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; font-size: 14px; }
+  .value { color: #93c5fd; font-weight: bold; }
+  input[type=range] { width: 100%; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  button {
+    background: #334155; color: white; border: none; border-radius: 10px;
+    padding: 10px 14px; cursor: pointer; font-weight: bold;
+  }
+  button:hover { background: #475569; }
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(130px,1fr)); gap: 10px; margin-bottom: 16px; }
+  .stat { background: #11162a; border: 1px solid #253154; border-radius: 14px; padding: 12px; }
+  .stat .k { color: #94a3b8; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  .stat .v { font-size: 28px; margin-top: 4px; color: #f8fafc; font-weight: 700; }
+  .stat .small { font-size: 14px; color: #bfdbfe; }
+  svg { width: 100%; height: auto; display: block; }
+  .row2 { display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px; }
+  .tiny { color: #94a3b8; font-size: 13px; line-height: 1.4; }
+  .eq { font-family: "Times New Roman", Times, serif; font-size: 18px; color: #dbeafe; margin: 10px 0; }
+  .footer { margin-top: 16px; color: #94a3b8; font-size: 13px; line-height: 1.45; }
+  .pill { display: inline-block; padding: 4px 8px; border-radius: 999px; background: #1d4ed8; color: #eff6ff; font-size: 12px; margin-right: 6px; }
+  .warn { color: #fca5a5; }
+  .ok { color: #86efac; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Emergent Clock-Reversal Simulator</h1>
+  <p class="sub">
+    This interactive animation implements the three-mode model we discussed:
+    a clock mode couples to an auxiliary mode, and the coupling grows in time. The <b>external time</b> always moves forward,
+    while the <b>relative clock frequency</b> can cross through zero and become negative, causing the displayed counter to stop and then run backward.
+  </p>
+
+  <div class="grid">
+    <div class="panel">
+      <div class="eq">
+        \( g(t)=g_\infty \big(1-e^{-t/\tau}\big) \)
+      </div>
+      <div class="eq">
+        \( f_{\mathrm{eff}}(t)=\frac{f_c+f_a}{2}-f_r-\sqrt{\left(\frac{f_a-f_c}{2}\right)^2+g(t)^2} \)
+      </div>
+      <div class="tiny">
+        For the original example, \(f_c=1\), \(f_r=0\), \(f_a=21\), which reduces to
+        \(f_{\mathrm{eff}}=11-\sqrt{100+g^2}\). The critical threshold for reversal is
+        \(g_{\mathrm{crit}}=\sqrt{(f_r-f_c)(f_a-f_r)}\), when real and positive.
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Clock mode frequency \(f_c\) (Hz)</span><span class="value" id="fcVal"></span></div>
+        <input id="fc" type="range" min="-5" max="10" step="0.1" value="1">
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Reference mode frequency \(f_r\) (Hz)</span><span class="value" id="frVal"></span></div>
+        <input id="fr" type="range" min="-5" max="10" step="0.1" value="0">
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Auxiliary mode frequency \(f_a\) (Hz)</span><span class="value" id="faVal"></span></div>
+        <input id="fa" type="range" min="0" max="40" step="0.1" value="21">
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Final coupling \(g_\infty\) (Hz)</span><span class="value" id="ginfVal"></span></div>
+        <input id="ginf" type="range" min="0" max="10" step="0.01" value="6">
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Coupling timescale \(\tau\) (s)</span><span class="value" id="tauVal"></span></div>
+        <input id="tau" type="range" min="0.2" max="10" step="0.1" value="3">
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Total run time (s)</span><span class="value" id="TVal"></span></div>
+        <input id="T" type="range" min="4" max="30" step="1" value="16">
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Counter steps per cycle</span><span class="value" id="stepsPerCycleVal"></span></div>
+        <input id="stepsPerCycle" type="range" min="1" max="16" step="1" value="4">
+      </div>
+
+      <div class="control">
+        <div class="labelrow"><span>Playback speed</span><span class="value" id="speedVal"></span></div>
+        <input id="speed" type="range" min="0.1" max="4" step="0.1" value="1">
+      </div>
+
+      <div class="buttons">
+        <button id="playPause">Pause</button>
+        <button id="resetBtn">Reset</button>
+        <button id="demoBtn">Load reversal demo</button>
+      </div>
+
+      <div class="footer">
+        <span class="pill">What it shows</span>
+        The counter is derived from the sign and accumulated phase of the effective relative frequency.
+        This is a <b>reversible clock signal</b> model, not a claim of backward proper time or backward messaging.
+      </div>
+    </div>
+
+    <div>
+      <div class="stats">
+        <div class="stat"><div class="k">External time</div><div class="v" id="timeStat">0.00 s</div></div>
+        <div class="stat"><div class="k">Coupling \(g(t)\)</div><div class="v" id="gStat">0.000</div><div class="small">Hz</div></div>
+        <div class="stat"><div class="k">Relative frequency \(f_{\rm eff}(t)\)</div><div class="v" id="feffStat">0.000</div><div class="small">Hz</div></div>
+        <div class="stat"><div class="k">Digital count</div><div class="v" id="countStat">0</div><div class="small" id="dirStat">forward</div></div>
+      </div>
+
+      <div class="panel" style="margin-bottom:16px;">
+        <svg id="clockSvg" viewBox="0 0 760 240" aria-label="Animated clock display">
+          <rect x="0" y="0" width="760" height="240" rx="14" fill="#10172a" stroke="#26314f"/>
+          <circle cx="135" cy="120" r="78" fill="#0b1020" stroke="#3b82f6" stroke-width="4"/>
+          <line x1="135" y1="120" x2="135" y2="50" stroke="#f8fafc" stroke-width="6" stroke-linecap="round" id="clockHand"/>
+          <circle cx="135" cy="120" r="7" fill="#f8fafc"/>
+          <text x="135" y="218" text-anchor="middle" fill="#bfdbfe" font-size="18">phase clock</text>
+
+          <rect x="260" y="44" width="430" height="80" rx="12" fill="#0b1020" stroke="#253154"/>
+          <text x="475" y="77" text-anchor="middle" fill="#94a3b8" font-size="18">7-segment style count</text>
+          <text x="475" y="112" text-anchor="middle" fill="#22d3ee" font-size="44" font-family="monospace" id="bigCount">0000</text>
+
+          <line x1="260" y1="170" x2="710" y2="170" stroke="#334155" stroke-width="1"/>
+          <path id="freqPath" d="" fill="none" stroke="#60a5fa" stroke-width="3"/>
+          <path id="countPath" d="" fill="none" stroke="#f59e0b" stroke-width="3"/>
+          <text x="260" y="194" fill="#60a5fa" font-size="14">blue: relative frequency</text>
+          <text x="480" y="194" fill="#f59e0b" font-size="14">gold: count</text>
+          <text x="260" y="214" fill="#94a3b8" font-size="13" id="statusText"></text>
+        </svg>
+      </div>
+
+      <div class="row2">
+        <div class="panel">
+          <h3 style="margin-top:0;">Threshold status</h3>
+          <div class="tiny">The reversal threshold exists when the coupled lower eigenfrequency crosses the reference mode.</div>
+          <div class="eq" id="thresholdEq"></div>
+          <div class="tiny" id="thresholdText"></div>
+        </div>
+        <div class="panel">
+          <h3 style="margin-top:0;">What to watch for</h3>
+          <ul class="tiny">
+            <li>The count rises while \(f_{\rm eff}>0\).</li>
+            <li>It pauses when \(f_{\rm eff}\approx 0\).</li>
+            <li>It reverses when \(f_{\rm eff}<0\).</li>
+            <li>The counter direction changes without issuing a countdown command.</li>
+            <li>Changing \(\tau\) shifts how quickly the reversal emerges.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const ids = ["fc","fr","fa","ginf","tau","T","stepsPerCycle","speed"];
+const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
+const vals = {
+  fcVal: document.getElementById("fcVal"),
+  frVal: document.getElementById("frVal"),
+  faVal: document.getElementById("faVal"),
+  ginfVal: document.getElementById("ginfVal"),
+  tauVal: document.getElementById("tauVal"),
+  TVal: document.getElementById("TVal"),
+  stepsPerCycleVal: document.getElementById("stepsPerCycleVal"),
+  speedVal: document.getElementById("speedVal"),
+  timeStat: document.getElementById("timeStat"),
+  gStat: document.getElementById("gStat"),
+  feffStat: document.getElementById("feffStat"),
+  countStat: document.getElementById("countStat"),
+  dirStat: document.getElementById("dirStat"),
+  bigCount: document.getElementById("bigCount"),
+  statusText: document.getElementById("statusText"),
+  thresholdEq: document.getElementById("thresholdEq"),
+  thresholdText: document.getElementById("thresholdText"),
+  clockHand: document.getElementById("clockHand"),
+  freqPath: document.getElementById("freqPath"),
+  countPath: document.getElementById("countPath"),
+};
+const playPause = document.getElementById("playPause");
+const resetBtn = document.getElementById("resetBtn");
+const demoBtn = document.getElementById("demoBtn");
+
+let playing = true;
+let simTime = 0;
+let lastFrame = null;
+let phaseCycles = 0;
+let count = 0;
+let prevCount = 0;
+let history = [];
+
+function getP() {
+  return {
+    fc: parseFloat(els.fc.value),
+    fr: parseFloat(els.fr.value),
+    fa: parseFloat(els.fa.value),
+    ginf: parseFloat(els.ginf.value),
+    tau: parseFloat(els.tau.value),
+    T: parseFloat(els.T.value),
+    stepsPerCycle: parseFloat(els.stepsPerCycle.value),
+    speed: parseFloat(els.speed.value),
+  };
+}
+function fmt(x, n=3) { return Number(x).toFixed(n); }
+
+function gOfT(t, p) {
+  return p.ginf * (1 - Math.exp(-t / p.tau));
+}
+
+function fEffOfG(g, p) {
+  const center = (p.fc + p.fa)/2 - p.fr;
+  const halfgap = (p.fa - p.fc)/2;
+  return center - Math.sqrt(halfgap*halfgap + g*g);
+}
+
+function gCrit(p) {
+  const val = (p.fr - p.fc) * (p.fa - p.fr);
+  return val > 0 ? Math.sqrt(val) : null;
+}
+
+function resetSim() {
+  simTime = 0;
+  phaseCycles = 0;
+  count = 0;
+  prevCount = 0;
+  history = [];
+  lastFrame = null;
+  render();
+}
+
+function updateDisplayedValues() {
+  const p = getP();
+  vals.fcVal.textContent = fmt(p.fc,1);
+  vals.frVal.textContent = fmt(p.fr,1);
+  vals.faVal.textContent = fmt(p.fa,1);
+  vals.ginfVal.textContent = fmt(p.ginf,2);
+  vals.tauVal.textContent = fmt(p.tau,1);
+  vals.TVal.textContent = fmt(p.T,0);
+  vals.stepsPerCycleVal.textContent = fmt(p.stepsPerCycle,0);
+  vals.speedVal.textContent = fmt(p.speed,1) + "×";
+  const gc = gCrit(p);
+  vals.thresholdEq.textContent = gc === null
+    ? "No real reversal threshold for these mode frequencies."
+    : "g_crit = " + fmt(gc, 4) + " Hz";
+  if (gc === null) {
+    vals.thresholdText.innerHTML = '<span class="warn">The chosen frequencies do not permit a sign change of the lower eigenfrequency relative to the reference.</span>';
+  } else if (p.ginf > gc) {
+    vals.thresholdText.innerHTML = '<span class="ok">Final coupling exceeds threshold, so the clock can reverse.</span>';
+  } else {
+    vals.thresholdText.innerHTML = '<span class="warn">Final coupling stays below threshold, so the clock will slow but not reverse.</span>';
+  }
+}
+
+function countFromPhase(phaseCycles, stepsPerCycle) {
+  return Math.trunc(phaseCycles * stepsPerCycle);
+}
+
+function render() {
+  updateDisplayedValues();
+  const p = getP();
+  const g = gOfT(simTime, p);
+  const fe = fEffOfG(g, p);
+
+  vals.timeStat.textContent = fmt(simTime,2) + " s";
+  vals.gStat.textContent = fmt(g,3);
+  vals.feffStat.textContent = fmt(fe,3);
+  vals.countStat.textContent = count.toString();
+  vals.bigCount.textContent = String((count % 10000 + 10000) % 10000).padStart(4, "0");
+  if (count > prevCount) vals.dirStat.textContent = "forward";
+  else if (count < prevCount) vals.dirStat.textContent = "backward";
+  else vals.dirStat.textContent = Math.abs(fe) < 1e-3 ? "paused" : "holding";
+  prevCount = count;
+
+  vals.statusText.textContent = `t = ${fmt(simTime,2)} s,  g = ${fmt(g,3)} Hz,  f_eff = ${fmt(fe,3)} Hz,  phase cycles = ${fmt(phaseCycles,3)},  count = ${count}`;
+
+  // Clock hand
+  const angle = (phaseCycles % 1) * 2*Math.PI - Math.PI/2;
+  const x2 = 135 + 70*Math.cos(angle);
+  const y2 = 120 + 70*Math.sin(angle);
+  vals.clockHand.setAttribute("x2", x2.toFixed(2));
+  vals.clockHand.setAttribute("y2", y2.toFixed(2));
+
+  drawPaths();
+}
+
+function drawPaths() {
+  const p = getP();
+  const x0 = 260, y0 = 170, width = 450, height = 90;
+  const n = 220;
+  let fmin = Infinity, fmax = -Infinity, cmin = Infinity, cmax = -Infinity;
+  const arr = [];
+  let phase = 0;
+  let lastT = 0;
+  for (let i=0; i<n; i++) {
+    const t = p.T * i/(n-1);
+    const g = gOfT(t, p);
+    const fe = fEffOfG(g, p);
+    if (i>0) phase += fe * (t-lastT);
+    const c = countFromPhase(phase, p.stepsPerCycle);
+    arr.push({t, fe, c});
+    fmin = Math.min(fmin, fe);
+    fmax = Math.max(fmax, fe);
+    cmin = Math.min(cmin, c);
+    cmax = Math.max(cmax, c);
+    lastT = t;
+  }
+  if (Math.abs(fmax-fmin) < 1e-9) { fmin -= 1; fmax += 1; }
+  if (Math.abs(cmax-cmin) < 1e-9) { cmin -= 1; cmax += 1; }
+
+  function sx(t){ return x0 + width*(t/p.T); }
+  function syf(v){ return y0 - height*((v-fmin)/(fmax-fmin)); }
+  function syc(v){ return y0 - height*((v-cmin)/(cmax-cmin)); }
+
+  let pf = "";
+  let pc = "";
+  arr.forEach((r, i) => {
+    pf += (i===0 ? "M " : " L ") + sx(r.t).toFixed(2) + " " + syf(r.fe).toFixed(2);
+    pc += (i===0 ? "M " : " L ") + sx(r.t).toFixed(2) + " " + syc(r.c).toFixed(2);
+  });
+  vals.freqPath.setAttribute("d", pf);
+  vals.countPath.setAttribute("d", pc);
+}
+
+function step(ts) {
+  if (lastFrame === null) lastFrame = ts;
+  const dt = Math.min(0.05, (ts - lastFrame)/1000);
+  lastFrame = ts;
+  const p = getP();
+
+  if (playing) {
+    const scaledDt = dt * p.speed;
+    const fe0 = fEffOfG(gOfT(simTime, p), p);
+    const newTime = Math.min(p.T, simTime + scaledDt);
+    const fe1 = fEffOfG(gOfT(newTime, p), p);
+    // trapezoid integration of cycles
+    phaseCycles += 0.5*(fe0 + fe1)*(newTime - simTime);
+    simTime = newTime;
+    count = countFromPhase(phaseCycles, p.stepsPerCycle);
+    history.push({t: simTime, count});
+    if (simTime >= p.T) playing = false;
+  }
+  render();
+  requestAnimationFrame(step);
+}
+
+playPause.addEventListener("click", () => {
+  playing = !playing;
+  playPause.textContent = playing ? "Pause" : "Play";
+  if (playing) lastFrame = null;
+});
+resetBtn.addEventListener("click", () => {
+  playing = true;
+  playPause.textContent = "Pause";
+  resetSim();
+});
+demoBtn.addEventListener("click", () => {
+  els.fc.value = 1;
+  els.fr.value = 0;
+  els.fa.value = 21;
+  els.ginf.value = 6;
+  els.tau.value = 3;
+  els.T.value = 16;
+  els.stepsPerCycle.value = 4;
+  els.speed.value = 1;
+  playing = true;
+  playPause.textContent = "Pause";
+  resetSim();
+});
+
+ids.forEach(id => els[id].addEventListener("input", () => {
+  const wasPlaying = playing;
+  resetSim();
+  playing = wasPlaying;
+  playPause.textContent = playing ? "Pause" : "Play";
+}));
+
+updateDisplayedValues();
+resetSim();
+requestAnimationFrame(step);
+</script>
+</body>
+</html>

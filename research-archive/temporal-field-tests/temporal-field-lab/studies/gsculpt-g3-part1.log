@@ -1,0 +1,33 @@
+pool: 598 symmetric sets (24766 positions); start design 5094 chambers in 124 sets
+1428 lag samples, 600 far points, 2696 emitters
+flat start: lag/W 4.008e-48, power 1.190e+46 W, mass 699.6 Earths [0.4 min]
+    add 48 at 39.4 m → ratio ×1.009
+    add 48 at 39.3 m → ratio ×1.020
+    remove 6 at 39.2 m → ratio ×1.023
+    add 48 at 37.2 m → ratio ×1.033
+    remove 48 at 39.8 m → ratio ×1.039
+γ=0 tuned/sculpted: ratio ×1.043, lag/W 4.180e-48, mass 699.4 Earths [0.7 min]
+  gravity phases rebuilt for this mass shape (199 s)
+== γ=1.00e-4: on arrival ×0.659 → retuned ×1.02 of flat; lag/W 4.088e-48, power 1.166e+46 W, 5184 chambers, mass 700.2 Earths, core U 3.64e-5 [4.2 min]
+    add 48 at 39.7 m → ratio ×0.9956
+    add 48 at 39.6 m → ratio ×1.004
+== γ=1.50e-4: on arrival ×0.877 → retuned ×1.00 of flat; lag/W 4.023e-48, power 1.185e+46 W, 5280 chambers, mass 699.7 Earths, core U 5.46e-5 [4.5 min]
+    add 48 at 35.3 m → ratio ×0.9544
+    remove 24 at 30.9 m → ratio ×0.9859
+    remove 48 at 38.8 m → ratio ×1.004
+    add 48 at 38.7 m → ratio ×1.022
+    add 48 at 37.7 m → ratio ×1.049
+    add 48 at 37.8 m → ratio ×1.057
+    remove 48 at 39.6 m → ratio ×1.067
+== γ=3.38e-4: on arrival ×0.312 → retuned ×1.07 of flat; lag/W 4.303e-48, power 1.108e+46 W, 5352 chambers, mass 698.7 Earths, core U 1.23e-4 [5.3 min]
+== γ=4.75e-4: on arrival ×0.452 → retuned ×0.974 of flat; lag/W 3.903e-48, power 1.222e+46 W, 5352 chambers, mass 700.1 Earths, core U 1.73e-4 [5.4 min]
+    add 24 at 37.7 m → ratio ×0.8805
+    add 24 at 36.6 m → ratio ×0.8999
+    add 48 at 38.6 m → ratio ×0.9133
+    add 48 at 38.4 m → ratio ×0.9173
+    remove 24 at 38.3 m → ratio ×0.9251
+    add 24 at 39.2 m → ratio ×0.9278
+== γ=6.67e-4: on arrival ×0.271 → retuned ×0.939 of flat; lag/W 3.762e-48, power 1.267e+46 W, 5496 chambers, mass 700.4 Earths, core U 2.43e-4 [6.3 min]
+    remove 48 at 39.1 m → ratio ×0.8530
+    add 48 at 38.6 m → ratio ×0.8550
+== γ=7.68e-4: on arrival ×0.568 → retuned ×0.855 of flat; lag/W 3.427e-48, power 1.391e+46 W, 5496 chambers, mass 700.7 Earths, core U 2.80e-4 [6.6 min]

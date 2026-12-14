@@ -1,0 +1,26 @@
+{
+  "T": 1.7,
+  "rows": [
+    {
+      "protocol": "phase-only inversion",
+      "final_process_fidelity": 0.1077163613110653,
+      "minimum_retrace_fidelity": 2.563486204653744e-07
+    },
+    {
+      "protocol": "clock Hamiltonian inversion",
+      "final_process_fidelity": 0.5311057415008124,
+      "minimum_retrace_fidelity": 2.3851374637187697e-07
+    },
+    {
+      "protocol": "both local Hamiltonians inverted",
+      "final_process_fidelity": 0.839542374711338,
+      "minimum_retrace_fidelity": 0.839542374711338
+    },
+    {
+      "protocol": "full Hamiltonian inversion",
+      "final_process_fidelity": 1.0,
+      "minimum_retrace_fidelity": 0.9999999999999996
+    }
+  ],
+  "amplitude_damping_survival": 0.5066169923655895
+}

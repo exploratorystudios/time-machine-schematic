@@ -1,0 +1,222 @@
+{
+  "weights": [
+    0.6784974263460413,
+    1.2783531789732343,
+    0.1311350855737254,
+    0.24877495889503076
+  ],
+  "coarse": {
+    "fixed": {
+      "center_min": 1.1160828019690614e-20,
+      "center_max": 1.1604665354148246e-20,
+      "center_mean": 1.1383074503815081e-20,
+      "center_delay_20s": 2.276614900763016e-19,
+      "max_instantaneous_spread": 6.465318749243066e-22,
+      "mean_spread": 4.1905704868252904e-23,
+      "mean_by_level": [
+        1.13738852336125e-20,
+        1.1415790938480755e-20,
+        1.1395624777027403e-20,
+        1.1383074503815081e-20
+      ],
+      "center_max_tide": 3.470736363462431e-20,
+      "center_rms_tide": 1.2276989336428488e-20,
+      "center_max_acceleration_residual": 5.713286355270019e-21,
+      "conservative_envelope_gap_m": 0.988542803094715,
+      "shell_to_solid_gap_m": 2.110062578770216,
+      "radius_min_m": 16.0,
+      "radius_max_m": 16.0
+    },
+    "synchronized": {
+      "center_min": 1.0343886265194052e-20,
+      "center_max": 1.2673063993613405e-20,
+      "center_mean": 1.1437758153058113e-20,
+      "center_delay_20s": 2.2875516306116225e-19,
+      "max_instantaneous_spread": 1.0831267628137644e-21,
+      "mean_spread": 1.8598617188619812e-26,
+      "mean_by_level": [
+        1.1437755154412316e-20,
+        1.1437758125852298e-20,
+        1.1437773753029503e-20,
+        1.1437758153058113e-20
+      ],
+      "center_max_tide": 6.65068816640635e-20,
+      "center_rms_tide": 1.3831548205501698e-20,
+      "center_max_acceleration_residual": 5.871133964074141e-21,
+      "conservative_envelope_gap_m": 0.988542803094715,
+      "shell_to_solid_gap_m": 2.110062578770216,
+      "radius_min_m": 14.00007018344304,
+      "radius_max_m": 17.999719271153563
+    },
+    "alternating": {
+      "center_min": 1.1093624017505402e-20,
+      "center_max": 1.189113300046331e-20,
+      "center_mean": 1.1446523003746538e-20,
+      "center_delay_20s": 2.2893046007493076e-19,
+      "max_instantaneous_spread": 1.0315244622575799e-21,
+      "mean_spread": 8.560682656586227e-23,
+      "mean_by_level": [
+        1.1384528807446455e-20,
+        1.1417672505561088e-20,
+        1.1402004671221538e-20,
+        1.1446523003746538e-20
+      ],
+      "center_max_tide": 1.8486918325750185e-06,
+      "center_rms_tide": 1.1432545510900946e-06,
+      "center_max_acceleration_residual": 5.5509519841667e-21,
+      "conservative_envelope_gap_m": 0.988542803094715,
+      "shell_to_solid_gap_m": 2.110062578770216,
+      "radius_min_m": 14.00007018344304,
+      "radius_max_m": 17.99992981655696
+    },
+    "traveling": {
+      "center_min": 1.1216887954918681e-20,
+      "center_max": 1.1685384787939809e-20,
+      "center_mean": 1.1451275506235675e-20,
+      "center_delay_20s": 2.290255101247135e-19,
+      "max_instantaneous_spread": 8.973826457230553e-22,
+      "mean_spread": 7.832700813663339e-23,
+      "mean_by_level": [
+        1.1376283412581155e-20,
+        1.141740393337977e-20,
+        1.1397994503772104e-20,
+        1.1451275506235675e-20
+      ],
+      "center_max_tide": 1.7858528697172166e-06,
+      "center_rms_tide": 1.2456199313260875e-06,
+      "center_max_acceleration_residual": 4.034198893730816e-21,
+      "conservative_envelope_gap_m": 0.9885428030947079,
+      "shell_to_solid_gap_m": 2.110062578770215,
+      "radius_min_m": 14.00007018344304,
+      "radius_max_m": 18.0
+    },
+    "deep_synchronized": {
+      "center_min": 9.459842285404052e-21,
+      "center_max": 1.434528449492862e-20,
+      "center_mean": 1.1630588560169365e-20,
+      "center_delay_20s": 2.326117712033873e-19,
+      "max_instantaneous_spread": 1.9061826090154075e-21,
+      "mean_spread": 1.0795884734865924e-22,
+      "mean_by_level": [
+        1.163221551340496e-20,
+        1.1524256666056307e-20,
+        1.1575053589051017e-20,
+        1.1630588560169365e-20
+      ],
+      "center_max_tide": 5.395429356697164e-20,
+      "center_rms_tide": 1.5766340073798332e-20,
+      "center_max_acceleration_residual": 7.22970484031178e-21,
+      "conservative_envelope_gap_m": 0.9885428030947141,
+      "shell_to_solid_gap_m": 2.110062578770216,
+      "radius_min_m": 12.000140366886077,
+      "radius_max_m": 19.99943854230712
+    }
+  },
+  "fine": {
+    "fixed": {
+      "center_min": 1.115848243335831e-20,
+      "center_max": 1.1605750124988475e-20,
+      "center_mean": 1.1383078546118407e-20,
+      "center_delay_20s": 2.2766157092236815e-19,
+      "max_instantaneous_spread": 6.520570620932251e-22,
+      "mean_spread": 4.1902870626583344e-23,
+      "mean_by_level": [
+        1.1373892785884675e-20,
+        1.1415795656511258e-20,
+        1.1395613777255349e-20,
+        1.1383078546118407e-20
+      ],
+      "center_max_tide": 3.5206571299630164e-20,
+      "center_rms_tide": 1.184448363356439e-20,
+      "center_max_acceleration_residual": 6.389486810897037e-21,
+      "conservative_envelope_gap_m": 0.9884980611690173,
+      "shell_to_solid_gap_m": 2.0953839014739186,
+      "radius_min_m": 16.0,
+      "radius_max_m": 16.0
+    },
+    "synchronized": {
+      "center_min": 1.0343886265194052e-20,
+      "center_max": 1.2673063993613405e-20,
+      "center_mean": 1.143776285754272e-20,
+      "center_delay_20s": 2.287552571508544e-19,
+      "max_instantaneous_spread": 1.0853182966047404e-21,
+      "mean_spread": 3.912045199536573e-35,
+      "mean_by_level": [
+        1.1437762857542728e-20,
+        1.1437762857542691e-20,
+        1.143776285754272e-20,
+        1.143776285754272e-20
+      ],
+      "center_max_tide": 6.65068816640635e-20,
+      "center_rms_tide": 1.3487332819851451e-20,
+      "center_max_acceleration_residual": 8.622840178555157e-21,
+      "conservative_envelope_gap_m": 0.9884980611690173,
+      "shell_to_solid_gap_m": 2.0953839014739186,
+      "radius_min_m": 14.000017545937725,
+      "radius_max_m": 17.999982454062277
+    },
+    "alternating": {
+      "center_min": 1.109309948178069e-20,
+      "center_max": 1.1896532328565226e-20,
+      "center_mean": 1.1446527238520011e-20,
+      "center_delay_20s": 2.289305447704002e-19,
+      "max_instantaneous_spread": 1.0457261885514644e-21,
+      "mean_spread": 8.560366428802331e-23,
+      "mean_by_level": [
+        1.1384536410693433e-20,
+        1.14176772303889e-20,
+        1.1401993706583238e-20,
+        1.1446527238520011e-20
+      ],
+      "center_max_tide": 1.853551315929199e-06,
+      "center_rms_tide": 1.1432487297234707e-06,
+      "center_max_acceleration_residual": 6.547775139689394e-21,
+      "conservative_envelope_gap_m": 0.9884980611690173,
+      "shell_to_solid_gap_m": 2.0953839014739186,
+      "radius_min_m": 14.000017545937725,
+      "radius_max_m": 17.999982454062277
+    },
+    "traveling": {
+      "center_min": 1.1214352456787077e-20,
+      "center_max": 1.1686446523315327e-20,
+      "center_mean": 1.1451279616255871e-20,
+      "center_delay_20s": 2.290255923251174e-19,
+      "max_instantaneous_spread": 9.000588641693042e-22,
+      "mean_spread": 7.832332149258772e-23,
+      "mean_by_level": [
+        1.137629096655992e-20,
+        1.1417408656315246e-20,
+        1.1397983508855717e-20,
+        1.1451279616255871e-20
+      ],
+      "center_max_tide": 1.7950089722225114e-06,
+      "center_rms_tide": 1.2456205284499836e-06,
+      "center_max_acceleration_residual": 4.996530692665997e-21,
+      "conservative_envelope_gap_m": 0.9884980611690173,
+      "shell_to_solid_gap_m": 2.0953839014739186,
+      "radius_min_m": 14.0,
+      "radius_max_m": 18.0
+    },
+    "deep_synchronized": {
+      "center_min": 9.459328739150826e-21,
+      "center_max": 1.434735672863638e-20,
+      "center_mean": 1.1630593556222999e-20,
+      "center_delay_20s": 2.3261187112446e-19,
+      "max_instantaneous_spread": 1.9061826090154075e-21,
+      "mean_spread": 1.0796175474935066e-22,
+      "mean_by_level": [
+        1.1632223168830805e-20,
+        1.1524261414081456e-20,
+        1.1575042829546965e-20,
+        1.1630593556222999e-20
+      ],
+      "center_max_tide": 7.893396931534183e-20,
+      "center_rms_tide": 1.5613460598690902e-20,
+      "center_max_acceleration_residual": 8.46798548082006e-21,
+      "conservative_envelope_gap_m": 0.9884980611690173,
+      "shell_to_solid_gap_m": 2.0953839014739186,
+      "radius_min_m": 12.00003509187545,
+      "radius_max_m": 19.99996490812455
+    }
+  }
+}

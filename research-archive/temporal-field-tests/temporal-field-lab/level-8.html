@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clock Tuning Lab · Levels 1–8</title>
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="level-8.css">
+<script src="model.js" defer></script>
+<script src="camera.js" defer></script>
+<script src="orbit-model.js" defer></script>
+<script src="level8-model.js" defer></script>
+<script src="level8-checks.js" defer></script>
+<script src="clock-designs.js" defer></script>
+<script src="level-8.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="links" aria-label="Experiments"><a href="index.html">Temporal Field Lab</a><a href="orbits.html">Orbit and frequency experiments</a></nav>
+    <h1>Clock Tuning Lab</h1>
+    <p>Put a clock in any level, from the original chamber to a galaxy built from orbiting modules.</p>
+  </header>
+
+  <section class="panel settings-eight" aria-label="Clock experiment controls">
+    <label>Read clocks at<select id="inspection-level">
+      <option value="1">Level 1 · One chamber</option><option value="2">Level 2 · Cube</option><option value="3">Level 3 · Chamber network</option>
+      <option value="4">Level 4 · Planet</option><option value="5">Level 5 · Binary</option><option value="6">Level 6 · Planet ring</option>
+      <option value="7">Level 7 · Twelve rings</option><option value="cluster">Level 8 · Hollow galactic cluster</option><option value="hole">Level 8 · Black-hole comparison</option>
+    </select></label>
+    <label id="inspection-layout-label">Layout<select id="inspection-layout"><option value="baseline">Baseline</option><option value="compact">Closer / denser</option><option value="wide">Wider</option><option value="alternate">Alternate 6 or 7</option></select></label>
+    <label>Far clock distance (light-days)<input type="number" id="far" min="0.01" max="36525000000" step="any" value="365.25"></label>
+    <label>Component and driven clock speed<div class="range"><input type="range" id="speed" min="0" max="75" step="0.5" value="0"><output id="speed-display" for="speed">Baseline</output></div></label>
+    <label id="original-choice" class="inline-label"><input type="checkbox" id="original-chamber" checked> Original 40.4 kg chamber</label>
+    <label id="dipole-choice">Model dipole field (T)<input type="number" id="dipole" min="0" max="1000" step="0.1" value="1"></label>
+  </section>
+
+  <section class="panel settings-eight" id="bh-controls" hidden aria-label="Black-hole comparison controls">
+    <label>Black hole mass (billion Suns)<input type="number" id="mass" min="0.001" max="100" step="any" value="10"></label>
+    <label>Black hole spin <i>Jc/GM²</i><input type="number" id="spin" min="0" max="0.998" step="0.01" value="0.6"></label>
+    <label>Orbital inclination (degrees)<input type="number" id="inclination" min="0" max="45" step="1" value="12"></label>
+    <label>Tide / internal gravity<select id="limit"><option value="0.003">0.3% tide</option><option value="0.004">0.4% tide</option><option value="0.005">0.5% tide</option><option value="0.006" selected>0.6% tide</option><option value="0.007">0.7% tide</option><option value="0.01">1% tide</option><option value="0.03">3% tide</option></select></label>
+    <label>Formation radius / screened minimum<input type="number" id="margin" min="1" max="5" step="0.05" value="1"></label>
+    <label>Hovering clock radius (GM/c²)<input type="number" id="hover" min="2.02" max="20" step="0.02" value="2.2"></label>
+    <label>Nearby clock clearance (AU)<input type="number" id="near" min="0.001" max="100000" step="any" value="0.5"></label>
+  </section>
+
+  <section class="panel clock-board" aria-labelledby="clocks-title">
+    <div class="panel-heading"><div><h2 id="clocks-title">Readings for Level 1</h2><p class="muted" id="clock-context"></p></div>
+      <div class="segments"><label class="inline-label">Reference clock<select id="reference"><option value="infinity">At rest at infinity</option><option value="earth">Ordinary Earth center</option><option value="far">Selected level’s far clock</option></select></label>
+      <label class="inline-label">Compare over<select id="duration"><option value="3600">One hour</option><option value="86400">One day</option><option value="31557600">One year</option></select></label></div>
+    </div>
+    <div id="featured" class="featured-clocks"></div>
+    <div class="table-scroll" tabindex="0" aria-label="Clock rate comparison"><table><thead><tr><th scope="col">Clock</th><th scope="col">Elapsed s per reference s</th><th scope="col">Lag in selected time</th><th scope="col">Path</th></tr></thead><tbody id="clocks"></tbody></table></div>
+    <p id="level-links"><a id="level-view" href="index.html">Open the baseline fields and waves in 3D</a></p>
+  </section>
+
+  <section class="panel ledger" aria-labelledby="ledger-title">
+    <div class="panel-heading"><div><h2 id="ledger-title">One clock, from the chamber up</h2><p class="muted" id="ledger-context"></p></div>
+      <div class="segments"><label class="inline-label">Clock location<select id="placement"><option value="site">Magnet surface at a lattice site</option><option value="cavity">Hollow planet center</option><option value="rider">Moving sphere at a lattice site</option></select></label>
+      <label class="inline-label"><input type="checkbox" id="galaxy" checked> <span id="galaxy-label">Include background in the Earth comparison</span></label></div>
+    </div>
+    <div class="table-scroll" tabindex="0" aria-label="Cumulative clock contributions"><table><thead><tr><th scope="col">Additional source</th><th scope="col">Added lag / hour</th><th scope="col">Cumulative lag / hour</th><th scope="col">Included in this step</th></tr></thead><tbody id="ledger"></tbody></table></div>
+    <p id="placement-comparison"></p>
+    <p id="earth-comparison" class="muted"></p>
+  </section>
+
+  <section class="panel city-tuner" aria-labelledby="tuning-title">
+    <div class="panel-heading"><div><h2 id="tuning-title">Tune clock rates at every level</h2><p class="muted">Compare three arrangements for the same kind of clock at each level.</p></div>
+      <label class="inline-label">Compare<select id="role"><option value="held">Held surface or center</option><option value="near">Held nearby</option><option value="free">Free circular comparison</option><option value="driven">Driven clock</option></select></label>
+    </div>
+    <div class="table-scroll" tabindex="0" aria-label="Clock tuning results across eight levels"><table><thead><tr><th scope="col">Level</th><th scope="col">Arrangement</th><th scope="col">Selected lag / hour</th><th scope="col">Best of three</th><th scope="col">Change from baseline</th><th scope="col">Clock location</th></tr></thead><tbody id="tuning"></tbody></table></div>
+    <p class="muted" id="tune-note">Only the tested Level 8 width has a coupled tide check. The closer lower-level cases are clock-rate candidates.</p>
+  </section>
+
+  <section class="panel alternate-designs" aria-labelledby="alternate-title">
+    <div class="panel-heading"><div><h2 id="alternate-title">Alternate Levels 6 and 7</h2><p class="muted">Keep the same mass and module counts. Place the modules as close as the selected tide limit allows.</p></div>
+      <div class="segments"><label class="inline-label">Maximum tide<select id="alternate-tide"><option value="0.003">0.3%</option><option value="0.006">0.6%</option><option value="0.01">1%</option><option value="0.03" selected>3%</option></select></label>
+      <label class="inline-label">Level 7 core<select id="alternate-core"><option value="compact">Same-mass white dwarf</option><option value="baseline">Original radius</option></select></label></div>
+    </div>
+    <p class="muted">Level 6 keeps its giant-planet core. Level 7 puts twelve compact Level 6 rings around a primary. Switching the primary’s radius at a fixed mass tests which clock benefits. A core-center clock is a mathematical probe in dense matter.</p>
+    <div class="table-scroll" tabindex="0" aria-label="Alternate level clock rates"><table><thead><tr><th scope="col">Design</th><th scope="col">Orbit radius</th><th scope="col">Planet clock</th><th scope="col">Held on core surface</th><th scope="col">Held at core center</th><th scope="col">Perturbed ring check</th></tr></thead><tbody id="alternates"></tbody></table></div>
+    <p id="alternate-note" class="muted"></p>
+  </section>
+
+  <section class="panel cluster-board" id="cluster-board" aria-labelledby="cluster-title">
+    <div class="panel-heading"><div><h2 id="cluster-title">A hollow galaxy of orbiting modules</h2><p class="muted">A held chamber sits inside the hollow region. Outside it, counter-orbiting matter supports the spherical cluster.</p></div>
+      <div class="segments"><button type="button" id="cluster-diffuse">Diffuse galaxy</button><button type="button" id="cluster-sparse">Smallest sparse radius</button><button type="button" id="cluster-extreme">Compact limit test</button><button type="button" id="cluster-inspect">Read cluster clocks</button></div></div>
+    <div class="settings-eight cluster-settings">
+      <label>Total mass (solar masses)<input type="number" id="cluster-mass" min="1" max="100000000000000" step="any" value="1000000000000"></label>
+      <label>Outer radius (parsecs)<input type="number" id="cluster-radius" min="0.00000001" max="1000000000" step="any" value="15000"></label>
+      <label>Inner edge (% of outer radius)<input type="number" id="cluster-inner" min="0.01" max="30" step="any" value="1"></label>
+      <label>Orbital unit<select id="cluster-unit"><option value="1">Original chamber</option><option value="4">Level 4 planet</option><option value="7" selected>Level 7 formation</option></select></label>
+    </div>
+    <div class="workspace">
+      <div><canvas id="cluster-scene" tabindex="0" aria-label="Rotatable three-dimensional schematic of the hollow cluster"></canvas><p id="cluster-caption" class="muted"></p></div>
+      <dl class="cluster-stats" id="cluster-stats"></dl>
+    </div>
+    <p id="cluster-note"></p>
+    <p id="polygon-note" class="muted"></p>
+    <details class="assumptions"><summary>Support and clock calculation</summary>
+      <p>The exact spherical model uses an enclosed mass proportional to radius measured from the inner edge. Circular particles with zero radial pressure provide the support. The lapse matches the Schwarzschild exterior at the outer edge and is constant in the cavity. A radius above 6GM/c² gives a conservative test for radial stability of individual circular geodesics throughout this profile. The sparse-radius calculation limits the phase-mixed geometric encounter estimate to 0.01 per circuit at the inner edge and also checks packing and radial stability.</p>
+      <nav class="links" aria-label="Cluster sources"><a href="https://link.springer.com/article/10.1140/epjc/s10052-020-7948-0">Einstein cluster solution</a><a href="https://arxiv.org/abs/astro-ph/0606510">Ring stability</a><a href="https://iopscience.iop.org/article/10.1088/0067-0049/184/2/248/pdf#page=19">White dwarf radius</a></nav>
+    </details>
+  </section>
+
+  <div class="workspace lower-board" id="bh-scene" hidden>
+    <section class="panel spatial" aria-labelledby="scene-title">
+      <div class="panel-heading"><div><h2 id="scene-title">Level 8 in 3D</h2><p id="scene-note" class="muted"></p></div><button type="button" id="fit">Fit camera</button></div>
+      <div class="toolbar"><label class="inline-label">Inspect<select id="focus"><option value="-1">Whole formation</option></select></label><label class="inline-label"><input type="checkbox" id="transport" checked> Transport the inner axes</label></div>
+      <canvas id="scene" tabindex="0" aria-label="Interactive 3D black-hole and formation tracks. Drag to rotate. Scroll to zoom."></canvas>
+      <div class="phase-controls"><button type="button" id="play">Play</button><input id="phase" type="range" min="0" max="1000" value="0" aria-label="Level 8 orbit phase"><output id="phase-text" for="phase"></output></div>
+    </section>
+    <section class="panel tide-board" aria-labelledby="tides-title">
+      <div class="panel-heading"><h2 id="tides-title">How close can the full formation go?</h2><button type="button" id="run-check">Run selected tide check</button></div>
+      <p id="check-status" role="status"></p>
+      <dl id="system-readout"></dl>
+      <p class="muted">The default pass allows up to 10% neighbor-spacing variation over 24 inner periods. It also requires clearance in both resolutions.</p>
+      <div class="table-scroll" tabindex="0" aria-label="Saved tidal sweep"><table><thead><tr><th scope="col">Default tide sweep</th><th scope="col">Max spacing drift</th><th scope="col">Kept spacing</th></tr></thead><tbody id="sweep"></tbody></table></div>
+    </section>
+  </div>
+
+  <section class="panel clock-trace" id="bh-trace" hidden aria-labelledby="trace-title">
+    <div class="panel-heading"><div><h2 id="trace-title">The passing well on a nearby clock</h2><p class="muted" id="trace-note"></p></div><label class="inline-label">Time window<select id="trace-window"><option value="pass">Closest passage</option><option value="orbit">One polar cycle</option></select></label></div>
+    <canvas id="trace" role="img" aria-label="Calculated change in lag on a stationary nearby clock as the formation passes"></canvas>
+  </section>
+
+  <details class="panel assumptions" id="bh-assumptions" hidden>
+    <summary>What is calculated and what is averaged</summary>
+    <p>Level 8 uses inclined, spherical timelike test orbits in one Kerr metric, with a radial-stability check. The natural plane rotation is frame dragging. The inset transports the inner axes using weak-field gyroscope precession and independent inner motion. These are not prescribed fast rotations of the whole formation. The numerical tide check evolves one Level 7 subsystem in the leading differential field of the hole. It does not solve the joint relativistic evolution of all twelve formations or guarantee indefinite stability.</p>
+    <p>The central hole has no surface clock. The hovering probe stands at a fixed equatorial radius outside the static limit and requires continuous support. The free probe near the stability boundary is a small test clock. Its radius is 5% above the calculated marginal radial stability radius. None of the full formations are put on that track.</p>
+    <p>The ledger counts individual bodies in one 48-chamber network and uses an averaged mass distribution for the rest of the planet. It reserves the resolved network’s mass so it only enters once. The component speed control adds the driving energy as a phase-averaged source and sets the moving clock’s speed. There is one ideal central dipole term. An engineered support structure, its stresses, surrounding magnets’ field stresses, and radiation would need additional source data. The binary is an alternate path. The ordinary Earth case includes the Sun and Earth’s orbital speed. The optional spherical galaxy puts Earth at 8.2 kpc and the Level 8 system near the center.</p>
+    <p>The layout sweep varies cube and network spacing, the planetary cavity radius, and the higher levels’ orbital radii. The compact trial applies a leading 1% tide screen on Levels 5–7 and the selected screen on Level 8. A circular probe outside a nonspherical body is an outer monopole comparison. The nearby Level 8 trace estimates the changing potential from the passing formations. It is a weak local contribution to the exact background rate, separate from a retarded gravitational-wave signal.</p>
+    <nav class="links" aria-label="Sources"><a href="https://arxiv.org/abs/2007.04022">Spherical Kerr geodesics</a><a href="https://link.springer.com/article/10.1007/s11214-021-00818-7">Tidal radius estimates</a><a href="https://geo.mff.cuni.cz/~kalous/Stavba_Zeme/1981-Dziewonski-Anderson-PREM.pdf#page=12">Earth density profile</a><a href="https://adsabs.harvard.edu/pdf/1990ApJ...356..359H">Spherical galaxy benchmark</a></nav>
+  </details>
+</main>
+</body>
+</html>

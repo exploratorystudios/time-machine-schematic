@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Interplanetary lattice in 3D</title>
+<style>
+  :root { color-scheme:dark; --bg:#0c1521; --panel:#142133; --line:#35485c; --ink:#eff5ff; --muted:#becde1; --accent:#93e1ce; --gold:#f9cd83; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(74rem 39rem at 24% -23rem,#314d67,var(--bg)); color:var(--ink); font:1rem/1.6 system-ui,sans-serif; }
+  main { max-width:82rem; margin:auto; padding:clamp(1rem,4vw,3.35rem); }
+  a { color:var(--accent); text-underline-offset:.2em; }
+  header { margin-bottom:1.35rem; }
+  h1, h2, h3 { margin:0; line-height:1.17; letter-spacing:-.03em; }
+  h1 { margin:.55rem 0; font-size:clamp(2.35rem,6vw,4.4rem); }
+  h2 { font-size:clamp(1.4rem,3vw,1.85rem); }
+  h3 { font-size:1.1rem; }
+  p { margin:.4rem 0 0; }
+  header p, .note { color:var(--muted); }
+  .links, .buttons, .legend { display:flex; gap:.45rem 1rem; flex-wrap:wrap; align-items:center; }
+  .links { margin-top:.7rem; }
+  .card { padding:clamp(.85rem,2vw,1.3rem); background:var(--panel); border:1px solid var(--line); border-radius:.85rem; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; justify-content:space-between; margin-bottom:1rem; }
+  button, select {
+    color:var(--ink); background:#21354b; border:1px solid #52708a; border-radius:.5rem;
+    padding:.43rem .72rem; min-height:2.55rem; font:inherit; font-size:.91rem; cursor:pointer;
+  }
+  button[aria-pressed="true"] { background:var(--accent); color:#102a25; border-color:var(--accent); font-weight:650; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  .timebar { width:100%; display:flex; align-items:center; gap:.65rem; flex-wrap:wrap; }
+  #time { flex:1 1 8rem; min-width:7rem; accent-color:var(--accent); }
+  output { font-variant-numeric:tabular-nums; min-width:10rem; text-align:right; font-size:.91rem; }
+  [hidden] { display:none !important; }
+  .workspace { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); align-items:start; gap:1rem; }
+  #scene { width:100%; height:clamp(19rem,46vw,33rem); display:block; border-radius:.55rem; background:#0b1421; touch-action:none; cursor:grab; }
+  #scene:active { cursor:grabbing; }
+  .legend { margin-top:.6rem; font-size:.89rem; color:var(--muted); }
+  .legend i { display:inline-block; width:.62rem; height:.62rem; border-radius:50%; margin-right:.35rem; }
+  .inspection { display:flex; justify-content:space-between; align-items:center; gap:.5rem; flex-wrap:wrap; margin-bottom:.65rem; }
+  .inspection select { max-width:100%; }
+  .trail { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; color:var(--muted); font-size:.89rem; }
+  .trail button { min-height:1.95rem; padding:.16rem .45rem; }
+  #inspect-detail { padding:.6rem 0 .25rem; }
+  .note { font-size:.93rem; }
+  .aside { display:grid; gap:1rem; }
+  .readouts { display:grid; grid-template-columns:1fr 1fr; gap:.65rem 1rem; margin:1rem 0 0; }
+  dt { font-size:.89rem; color:var(--muted); }
+  dd { margin:.12rem 0 0; font-weight:650; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+  .probe-table { width:100%; border-collapse:collapse; margin-top:.55rem; }
+  .probe-table th, .probe-table td { text-align:left; padding:.51rem 0; border-bottom:1px solid var(--line); }
+  .probe-table th { font-size:.91rem; color:var(--muted); font-weight:550; }
+  .probe-table td { text-align:right; font-weight:650; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .findings { margin:1rem 0; }
+  .findings-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:.7rem; }
+  .findings-grid p, details p { color:var(--muted); font-size:.94rem; }
+  details { margin:1rem 0; }
+  details p { max-width:82ch; margin-top:.65rem; }
+  summary { cursor:pointer; font-weight:700; }
+  footer { display:flex; flex-wrap:wrap; gap:.25rem 1rem; font-size:.91rem; }
+  @media (max-width:53rem) { .workspace { grid-template-columns:1fr; } .aside { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:40rem) { .aside,.findings-grid { grid-template-columns:1fr; } }
+</style>
+<script src="lattice-data.js" defer></script>
+<script src="inspection-data.js" defer></script>
+<script src="inspection.js" defer></script>
+<script src="viewer.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="../outside-field.html">Back to the clock-rate map</a>
+    <h1>Interplanetary lattice in 3D</h1>
+    <p>Twelve ring assemblies in a gravity-only orbit, alongside the held 3D lattice and its release test.</p>
+    <div class="links">
+      <a href="interplanetary-lattice.blend" download>Download the Blender release model</a>
+      <a href="calculate.py" download>View calculation source</a>
+    </div>
+  </header>
+
+  <section class="card toolbar" aria-label="Lattice controls">
+    <div class="buttons" role="group" aria-label="Layout">
+      <button id="mode-orbit" type="button" aria-pressed="true">Natural orbit</button>
+      <button id="mode-held" type="button" aria-pressed="false">Held stasis</button>
+      <button id="mode-released" type="button" aria-pressed="false">Release from rest</button>
+    </div>
+    <div class="buttons">
+      <select id="orbit-frame" aria-label="Orbital reference frame">
+        <option value="rotating">Co-rotating view</option>
+        <option value="inertial">Inertial view</option>
+      </select>
+      <select id="zoom" aria-label="View scale">
+        <option value="fixed">Fixed view scale</option>
+        <option value="follow">Follow the lattice</option>
+      </select>
+      <button id="reset-view" type="button">Reset camera</button>
+    </div>
+    <div class="timebar" id="timebar" hidden>
+      <button id="play" type="button">Play</button>
+      <input id="time" type="range" min="0" max="192" step="1" value="0" aria-label="Simulation time">
+      <output id="time-text" for="time">0.00 years</output>
+    </div>
+  </section>
+
+  <div class="workspace">
+    <section class="card" aria-label="Rotatable 3D model">
+      <div class="inspection">
+        <nav id="inspect-trail" class="trail" aria-label="Component path"></nav>
+        <select id="inspect-select" aria-label="Open a component"></select>
+      </div>
+      <canvas id="scene" tabindex="0" aria-label="Three-dimensional lattice. Click parts to open them. Drag or use arrow keys to rotate."></canvas>
+      <div id="inspect-detail" hidden><h3 id="inspect-title"></h3><p id="inspect-facts" class="note"></p></div>
+      <div id="overview-legend" class="legend">
+        <span><i style="background:#86ddca"></i>Planet-sized lattice</span>
+        <span><i style="background:#e3a76a"></i>Ring’s central mass</span>
+        <span><i style="background:#fff1b6"></i>Clock probe</span>
+      </div>
+      <p class="note" id="view-hint">Click an assembly to open it. Drag or use the arrow keys to rotate.</p>
+    </section>
+    <aside class="aside">
+      <section class="card" aria-labelledby="compactness-heading">
+        <h2 id="compactness-heading">How compact is it?</h2>
+        <dl class="readouts">
+          <div><dt>Site spacing</dt><dd id="spacing"></dd></div>
+          <div><dt>Enclosing compactness</dt><dd id="compactness"></dd></div>
+          <div><dt>Total mass’s Schwarzschild scale</dt><dd id="schwarzschild"></dd></div>
+          <div><dt>Largest individual compactness</dt><dd id="body-compactness"></dd></div>
+        </dl>
+        <p id="phase-note" class="note"></p>
+        <p id="orbit-finding" class="note" hidden></p>
+      </section>
+      <section class="card" aria-labelledby="clock-heading">
+        <h2 id="clock-heading">What the clocks read</h2>
+        <p class="note">Lag per distant hour for stationary clocks at the displayed instant.</p>
+        <table class="probe-table"><tbody>
+          <tr><th scope="row" id="center-label">Empty center</th><td id="center-lag"></td></tr>
+          <tr><th scope="row">500,000 km outward from one ring center</th><td id="near-lag"></td></tr>
+          <tr><th scope="row">Far probe at 2 AU</th><td id="far-lag"></td></tr>
+        </tbody></table>
+      </section>
+    </aside>
+  </div>
+
+  <section class="card findings" aria-labelledby="findings-title">
+    <h2 id="findings-title">What the 3D release test shows</h2>
+    <div class="findings-grid">
+      <section><h3>Center stays in the weak field</h3><p id="compactness-finding"></p></section>
+      <section><h3>Distance to mass sets the lag</h3><p id="clock-finding"></p></section>
+      <section><h3>The layout needs support</h3><p id="release-finding"></p></section>
+    </div>
+  </section>
+
+  <details class="card">
+    <summary>Model assumptions and cutoff</summary>
+    <p>Natural orbit uses the same twelve assemblies in one plane around a new central mass. Newtonian gravity sets the circular motion, and a co-rotating camera holds the sites in the same places on screen. A uniform spin cannot hold the sites of the hollow 3D lattice at different heights along the rotation axis.</p>
+    <p>The 12 ring centers occupy a cuboctahedron with 1 AU between neighboring sites. Each cluster includes the seven planet-sized bodies and the central mass from the ring test. For the release, each cluster acts as one point mass. Summing the forces at every site gives the same inward acceleration in the radial direction. With no initial velocity, the shape contracts while keeping its proportions.</p>
+    <p>The release ends when neighbor spacing reaches ten ring-envelope diameters. The calculation keeps the internal ring sizes fixed and omits tides and changes in their internal orbits. Holding the original layout means holding all twelve centers at their assigned positions.</p>
+    <p>The clock field uses all 96 masses. The enclosing compactness is 2GM/(Rc²), with R the radius of a sphere surrounding the layout. The individual-body checks use their own radii. These are weak-field diagnostics for a nonspherical arrangement. Horizon formation would require a relativistic spacetime calculation.</p>
+    <p>For the natural orbit, each assembly contributes its total mass at its center and the two clocks sample the potential outside the assemblies. The nested chamber view shows frozen reference geometry from the simulator. The outer-orbit calculation treats each assembly as one body.</p>
+  </details>
+  <footer>
+    <a href="https://www-users.cse.umn.edu/~rmoeckel/notes/CentralConfigurations.pdf#page=7">Newtonian central configurations</a>
+    <a href="https://arxiv.org/abs/astro-ph/0606510">Orbital ring stability</a>
+    <a href="https://arxiv.org/abs/2202.00043">Relativistic compactness</a>
+    <a href="https://www.roe.ac.uk/japwww/teaching/gr/GR_notes_2021.pdf#page=14">Weak-field clock rates</a>
+  </footer>
+</main>
+</body>
+</html>

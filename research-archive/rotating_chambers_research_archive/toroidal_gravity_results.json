@@ -1,0 +1,81 @@
+{
+  "radius_m": 0.2,
+  "normalized_curl": -4.000000015017572,
+  "samples": [
+    {
+      "r_over_R": 0.0001,
+      "h0y_over_epsilon": -0.00020000000075174826,
+      "ratio_to_center_approx": 1.0000000037587413,
+      "quadrature_difference": 4.9141847453265904e-15
+    },
+    {
+      "r_over_R": 0.001,
+      "h0y_over_epsilon": -0.002000000750001016,
+      "ratio_to_center_approx": 1.000000375000508,
+      "quadrature_difference": 2.683196822368834e-15
+    },
+    {
+      "r_over_R": 0.01,
+      "h0y_over_epsilon": -0.020000750046874773,
+      "ratio_to_center_approx": 1.0000375023437387,
+      "quadrature_difference": 8.354439139065354e-15
+    },
+    {
+      "r_over_R": 0.1,
+      "h0y_over_epsilon": -0.2007547219510923,
+      "ratio_to_center_approx": 1.0037736097554615,
+      "quadrature_difference": 7.94415893950444e-16
+    },
+    {
+      "r_over_R": 0.25,
+      "h0y_over_epsilon": -0.512198458002981,
+      "ratio_to_center_approx": 1.024396916005962,
+      "quadrature_difference": 1.0981417427162986e-15
+    },
+    {
+      "r_over_R": 0.5,
+      "h0y_over_epsilon": -1.1117323958533594,
+      "ratio_to_center_approx": 1.1117323958533594,
+      "quadrature_difference": 4.221757882725092e-15
+    }
+  ],
+  "energy": [
+    {
+      "energy_J": 1,
+      "angular_momentum": 6.671281903963041e-10,
+      "epsilon": 4.131358819849018e-44,
+      "central_drag_rad_per_s": 1.2385502201325206e-34,
+      "dimensionless_drag": 8.262717670719525e-44
+    },
+    {
+      "energy_J": 1000.0,
+      "angular_momentum": 6.671281903963041e-07,
+      "epsilon": 4.1313588198490176e-41,
+      "central_drag_rad_per_s": 1.2385502201325204e-31,
+      "dimensionless_drag": 8.262717670719524e-41
+    },
+    {
+      "energy_J": 1000000.0,
+      "angular_momentum": 0.0006671281903963041,
+      "epsilon": 4.131358819849018e-38,
+      "central_drag_rad_per_s": 1.2385502201325204e-28,
+      "dimensionless_drag": 8.262717670719525e-38
+    },
+    {
+      "energy_J": 1000000000.0,
+      "angular_momentum": 0.6671281903963041,
+      "epsilon": 4.1313588198490183e-35,
+      "central_drag_rad_per_s": 1.2385502201325207e-25,
+      "dimensionless_drag": 8.262717670719526e-35
+    },
+    {
+      "energy_J": 1000000000000.0,
+      "angular_momentum": 667.1281903963041,
+      "epsilon": 4.131358819849018e-32,
+      "central_drag_rad_per_s": 1.2385502201325205e-22,
+      "dimensionless_drag": 8.262717670719525e-32
+    }
+  ],
+  "order_one_compactness_energy_J": 1.2102555643382065e+43,
+  "order_one_compactness_mass_kg": 1.346590921500109e+26
+}

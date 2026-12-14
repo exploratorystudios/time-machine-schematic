@@ -1,0 +1,15 @@
+{
+ "face_freq_Hz": 3279669476.7716694,
+ "outer_freq_Hz": 50000000.00032254,
+ "room_radius_m": 5.0,
+ "waves_start_m": 7.279632092053167,
+ "outer_radius_m": 1042.5800993401936,
+ "total_mass_earths": 80225.26483511152,
+ "total_mass_suns": 0.24095831609353893,
+ "room_wall_earths": 522.4218249203211,
+ "outer_wall_earths": 9498.080529847226,
+ "wave_energy_J": 3.0145831933494865e+46,
+ "crystal_earths": 14040.952496068794,
+ "room_clock": 0.00858988597782811,
+ "max_2m_over_r": 0.73971105514301
+}

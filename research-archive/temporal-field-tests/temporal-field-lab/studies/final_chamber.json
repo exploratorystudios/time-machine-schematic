@@ -1,0 +1,21 @@
+{
+ "room_clock": 0.008593545647582112,
+ "hours_outside_per_hour": 116.36640346250572,
+ "room_radius_m": 5.0,
+ "wall_thickness_m": 138.5901595711826,
+ "waves_start_m": 143.5901595711826,
+ "outer_radius_m": 22994.537463322165,
+ "total_mass_suns": 4.81477301959127,
+ "total_mass_earths": 1603042.5796456526,
+ "room_wall_mass_earths": 1615.123385581655,
+ "wave_energy_J": 6.6657451200152314e+47,
+ "fill_time_s": 166.6436280003808,
+ "crystal_mass_earths": 359552.15107673465,
+ "max_2m_over_r": 0.7923023217354567,
+ "off_clock": 0.6256750608115124,
+ "wave_swing_at_wall": 3.1339194924212025e-05,
+ "density_at_wave_start_kg_m3": 5.747367900468941e+21,
+ "blocking_chambers": 99205.16725603607,
+ "blocking_chamber_mass_earths": 0.016280637695143686,
+ "roundness_needed": 9.082054602757948e-13
+}

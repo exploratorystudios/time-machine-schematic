@@ -1,0 +1,55 @@
+2403 candidate sets (grid 1.4 m to 40 m), budget 1000000000000 Earths; precomputing...
+lag samples: 5656 in one wedge
+precompute 89 s
+calibrated on the earlier design (123 Earths). Cross-check on one set: lag proxy/exact = 1.033, mass proxy/exact = 1.023
+start: 2004 chambers, lag per watt 5.571e-49, power 8.56e+46 W, mass 341 Earths
+trim: 1980 chambers, lag per watt 4.594e-51, power 1.04e+49 W, mass 239 Earths
+trim: 1932 chambers, lag per watt 4.659e-51, power 1.02e+49 W, mass 232 Earths
+trim: 1884 chambers, lag per watt 4.711e-51, power 1.01e+49 W, mass 227 Earths
+trim: 1860 chambers, lag per watt 4.890e-51, power 9.75e+48 W, mass 223 Earths
+trim: 1812 chambers, lag per watt 4.916e-51, power 9.70e+48 W, mass 220 Earths
+trim: 1764 chambers, lag per watt 4.922e-51, power 9.69e+48 W, mass 219 Earths
+trim: 1716 chambers, lag per watt 5.048e-51, power 9.45e+48 W, mass 218 Earths
+trim: 1668 chambers, lag per watt 5.071e-51, power 9.40e+48 W, mass 217 Earths
+trim: 1620 chambers, lag per watt 5.378e-51, power 8.87e+48 W, mass 217 Earths
+trim: 1572 chambers, lag per watt 5.547e-51, power 8.60e+48 W, mass 215 Earths
+trim: 1548 chambers, lag per watt 5.549e-51, power 8.59e+48 W, mass 215 Earths
+trim: 1500 chambers, lag per watt 5.594e-51, power 8.52e+48 W, mass 216 Earths
+trim: 1476 chambers, lag per watt 5.683e-51, power 8.39e+48 W, mass 217 Earths
+trim: 1428 chambers, lag per watt 5.698e-51, power 8.37e+48 W, mass 212 Earths
+trim: 1404 chambers, lag per watt 5.705e-51, power 8.36e+48 W, mass 213 Earths
+trim: 1380 chambers, lag per watt 5.711e-51, power 8.35e+48 W, mass 215 Earths
+trim: 1332 chambers, lag per watt 5.787e-51, power 8.24e+48 W, mass 219 Earths
+trim: 1284 chambers, lag per watt 5.827e-51, power 8.18e+48 W, mass 221 Earths
+trim: 1260 chambers, lag per watt 6.061e-51, power 7.87e+48 W, mass 244 Earths
+trim: 1212 chambers, lag per watt 6.018e-51, power 7.92e+48 W, mass 241 Earths
+trim: 1164 chambers, lag per watt 4.330e-51, power 1.10e+49 W, mass 215 Earths
+trim: 1116 chambers, lag per watt 4.358e-51, power 1.09e+49 W, mass 216 Earths
+trim: 1068 chambers, lag per watt 3.715e-51, power 1.28e+49 W, mass 202 Earths
+trim: 1020 chambers, lag per watt 3.739e-51, power 1.28e+49 W, mass 202 Earths
+trim: 972 chambers, lag per watt 3.791e-51, power 1.26e+49 W, mass 207 Earths
+trim: 924 chambers, lag per watt 3.355e-51, power 1.42e+49 W, mass 198 Earths
+trim: 900 chambers, lag per watt 3.220e-51, power 1.48e+49 W, mass 196 Earths
+trim: 852 chambers, lag per watt 3.225e-51, power 1.48e+49 W, mass 196 Earths
+trim: 804 chambers, lag per watt 3.260e-51, power 1.46e+49 W, mass 200 Earths
+trim: 780 chambers, lag per watt 1.812e-51, power 2.63e+49 W, mass 177 Earths
+trim: 756 chambers, lag per watt 1.962e-51, power 2.43e+49 W, mass 181 Earths
+trim: 708 chambers, lag per watt 1.975e-51, power 2.41e+49 W, mass 183 Earths
+trim: 660 chambers, lag per watt 1.979e-51, power 2.41e+49 W, mass 185 Earths
+trim: 612 chambers, lag per watt 1.879e-51, power 2.54e+49 W, mass 179 Earths
+trim: 588 chambers, lag per watt 1.869e-51, power 2.55e+49 W, mass 177 Earths
+trim: 540 chambers, lag per watt 1.839e-51, power 2.59e+49 W, mass 175 Earths
+trim: 492 chambers, lag per watt 1.756e-51, power 2.72e+49 W, mass 171 Earths
+trim: 444 chambers, lag per watt 1.590e-51, power 3.00e+49 W, mass 162 Earths
+trim: 396 chambers, lag per watt 8.816e-52, power 5.41e+49 W, mass 118 Earths
+trim: 372 chambers, lag per watt 8.835e-52, power 5.40e+49 W, mass 121 Earths
+trim: 324 chambers, lag per watt 8.669e-52, power 5.50e+49 W, mass 118 Earths
+trim: 276 chambers, lag per watt 6.925e-52, power 6.89e+49 W, mass 94.3 Earths
+trim: 252 chambers, lag per watt 6.343e-52, power 7.52e+49 W, mass 85.4 Earths
+trim: 228 chambers, lag per watt 3.514e-52, power 1.36e+50 W, mass 47.6 Earths
+trim: 204 chambers, lag per watt 3.757e-52, power 1.27e+50 W, mass 49.0 Earths
+trim: 192 chambers, lag per watt 1.177e-52, power 4.05e+50 W, mass 8.61 Earths
+trim: 144 chambers, lag per watt 1.181e-52, power 4.04e+50 W, mass 7.36 Earths
+trim: 96 chambers, lag per watt 1.204e-52, power 3.96e+50 W, mass 6.58 Earths
+trim: 48 chambers, lag per watt 1.204e-52, power 3.96e+50 W, mass 7.02 Earths
+done

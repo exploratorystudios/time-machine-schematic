@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Outside the orbit · clock-rate map</title>
+<style>
+  :root { color-scheme: dark; --bg:#0c1521; --panel:#142133; --line:#33475c; --ink:#eff5ff; --muted:#b7c9dc; --accent:#8ce0cc; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(68rem 38rem at 15% -24rem,#304965,var(--bg)); color:var(--ink); font:1rem/1.6 system-ui,sans-serif; }
+  main { max-width:80rem; margin:auto; padding:clamp(1rem,4vw,3.4rem); }
+  a { color:var(--accent); text-underline-offset:.2em; }
+  header { margin-bottom:1.5rem; }
+  h1, h2, h3 { margin:0; line-height:1.15; letter-spacing:-.03em; }
+  h1 { margin-top:.65rem; font-size:clamp(2.25rem,6vw,4.2rem); }
+  h2 { font-size:clamp(1.32rem,3vw,1.8rem); }
+  h3 { font-size:1.12rem; }
+  p { margin:.45rem 0 0; }
+  header p, .note { color:var(--muted); }
+  .panel { margin:1rem 0; padding:clamp(.75rem,2vw,1.2rem); background:var(--panel); border:1px solid var(--line); border-radius:.8rem; }
+  .controls, .clock-controls, .timeline, .modes { display:flex; gap:.6rem; flex-wrap:wrap; align-items:center; }
+  .controls { justify-content:space-between; }
+  label { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; color:var(--muted); font-size:.92rem; }
+  button, select { min-height:2.55rem; padding:.42rem .72rem; border:1px solid #536d86; border-radius:.45rem; background:#21344a; color:var(--ink); font:inherit; font-size:.93rem; cursor:pointer; }
+  button[aria-pressed="true"] { background:var(--accent); color:#0d2922; border-color:var(--accent); font-weight:700; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  .timeline { margin-top:.68rem; }
+  [hidden] { display:none !important; }
+  #play { min-width:5rem; }
+  input[type="range"] { min-width:7rem; flex:1 1 8rem; accent-color:var(--accent); }
+  output { min-width:7.5rem; font-variant-numeric:tabular-nums; }
+  .views { display:grid; grid-template-columns:1.1fr 1fr; gap:1rem; align-items:start; }
+  .views .panel { margin:0; min-width:0; }
+  .subtitle { min-height:1.5em; color:var(--muted); font-size:.93rem; }
+  canvas { display:block; width:100%; height:auto; margin-top:.6rem; border-radius:.5rem; background:#0b1524; }
+  #map { aspect-ratio:1/1; }
+  #profile { aspect-ratio:1.65/1; }
+  .ramp { height:.45rem; margin:.6rem 0 .2rem; border-radius:1rem; background:linear-gradient(90deg,#122138,#1a415e,#2a8390,#8bcab2,#fbd181); }
+  .ramp-labels { display:flex; justify-content:space-between; color:var(--muted); font-size:.86rem; }
+  dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; margin:1rem 0; }
+  dt { color:var(--muted); font-size:.88rem; }
+  dd { margin:.18rem 0 0; font-weight:650; font-variant-numeric:tabular-nums; }
+  .summary { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem; }
+  summary { cursor:pointer; font-weight:700; }
+  details p { max-width:80ch; margin-top:.65rem; color:var(--muted); }
+  footer { display:flex; flex-wrap:wrap; gap:.35rem 1rem; font-size:.9rem; padding-bottom:1rem; }
+  @media (max-width:49rem) { .views,.summary { grid-template-columns:1fr; } }
+</style>
+<script src="simulation-data.js" defer></script>
+<script src="outside-field.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="index.html">Back to the orbital test</a>
+    <span aria-hidden="true"> · </span><a href="interplanetary-3d/index.html">Open the 3D lattice and release test</a>
+    <h1>Clocks outside the lattice</h1>
+    <p>Hold a clock outside the formation and map how much time it loses per hour on a distant clock.</p>
+  </header>
+  <section class="panel" aria-label="Field settings">
+    <div class="controls">
+      <div class="modes" role="group" aria-label="Mass arrangement">
+        <button id="ring-mode" type="button" aria-pressed="true">One orbiting ring</button>
+        <button id="array-mode" type="button" aria-pressed="false">Interplanetary lattice</button>
+      </div>
+      <div class="clock-controls">
+        <label>Map <select id="sources"><option value="total">All masses</option><option value="lattices">Planet-sized lattices</option></select></label>
+        <label>Clock position <select id="probe"></select></label>
+      </div>
+    </div>
+    <div id="timeline" class="timeline">
+      <button id="play" type="button">Play</button>
+      <input id="time" type="range" min="0" max="18" step="0.01" value="0" aria-label="Reference orbits">
+      <output id="time-display" for="time">0.00 orbits</output>
+    </div>
+  </section>
+
+  <div class="views">
+    <section class="panel" aria-labelledby="map-heading">
+      <h2 id="map-heading">Clock-rate map</h2>
+      <p id="map-note" class="subtitle"></p>
+      <canvas id="map" role="img" aria-label="Planar map of stationary clock lag"></canvas>
+      <div class="ramp" aria-hidden="true"></div>
+      <div class="ramp-labels"><span>0 ns/h</span><span id="ramp-max"></span></div>
+    </section>
+    <section class="panel" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Rates along the probe line</h2>
+      <p class="subtitle">Lag per distant hour (ns/h), log scale. Gold includes all masses. Teal shows the planet-sized lattices’ contribution.</p>
+      <canvas id="profile" role="img" aria-label="Clock lag along the positive horizontal axis"></canvas>
+      <dl>
+        <div><dt>Lag from all masses</dt><dd id="rate-total"></dd></div>
+        <div><dt>Contribution from planet-sized lattices</dt><dd id="rate-lattices"></dd></div>
+        <div><dt id="third-label"></dt><dd id="third-value"></dd></div>
+        <div><dt>Clock position</dt><dd id="clock-distance"></dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <section class="panel summary" aria-label="Comparison results">
+    <div><h3>Outside the orbiting ring</h3><p id="ring-finding" class="note"></p></div>
+    <div><h3>At interplanetary spacing</h3><p id="array-finding" class="note"></p></div>
+  </section>
+
+  <details class="panel">
+    <summary>What the clocks and lattice represent</summary>
+    <p>The original orbital experiment timed a supported, co-rotating clock between neighbors. Here the clocks are held at fixed positions in an inertial frame. The weak-field gravitational lag is 3600 × Σ GMᵢ/(c²rᵢ) seconds per distant hour. The motion term is zero for these held clocks.</p>
+    <p>The ring view uses positions from the 30 km nudge run with idealized magnetic feedback. It samples the field beyond the body envelopes. The field follows the evolving masses while the selected clock stays on the horizontal axis.</p>
+    <p>The interplanetary layout places 12 copies of the seven-lattice ring at the sites of a cuboctahedron, the first neighbor shell of a face-centered cubic lattice. Neighboring ring centers are 1 AU apart. The geometric center is empty. Each ring has seven planet-sized lattices and its own central mass, for 84 lattices and 12 central masses in total. The image is a gravitational snapshot. A dynamical model would be needed to evaluate how the layout evolves.</p>
+    <p id="magnetic-finding"></p>
+  </details>
+  <footer>
+    <a href="https://www.roe.ac.uk/japwww/teaching/gr/GR_notes_2021.pdf#page=14">Weak-field clock rates</a>
+    <a href="https://ssd.jpl.nasa.gov/astro_par.html">Astronomical unit</a>
+    <a href="https://www.niac.usra.edu/files/studies/final_report/793Miller.pdf#page=22">Dipole force scaling</a>
+  </footer>
+</main>
+</body>
+</html>

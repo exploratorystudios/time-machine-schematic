@@ -1,0 +1,1123 @@
+{
+  "parameters": {
+    "duration_s": 2,
+    "coarse_samples": 4001,
+    "fine_samples": 8001,
+    "clock_radius_m": 0.05,
+    "mass_total_kg": 40,
+    "global_rotation": "Rx Rz (Rz applied first)"
+  },
+  "coarse": {
+    "no_global_rotation": {
+      "fx_Hz": 0,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 9.702389225115092e-24,
+          "rms_drag_rad_s": 8.25785927938981e-24,
+          "peak_h00": 2.0681951621067e-25,
+          "peak_shift": 1.2312208965533955e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238284751329046e-07,
+          "peak_accel_mass_only": 3.478603903188155e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 9.702389225115092e-24,
+          "rms_drag_rad_s": 8.25785927938981e-24,
+          "peak_h00": 2.0681951621067e-25,
+          "peak_shift": 1.2312208965533955e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238284751329046e-07,
+          "peak_accel_mass_only": 3.478603903188155e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 9.35156295642817e-24,
+          "rms_drag_rad_s": 8.140546179815051e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.3769660301702225e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 25.242846929015453,
+      "peak_translational_kinetic_J": 10710.854330136206,
+      "min_probe_surface_clearance_m": 0.025864032347100614,
+      "min_solid_pair_clearance_m": -0.005886042510479656
+    },
+    "z_only": {
+      "fx_Hz": 0,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 1.6745764641869127e-23,
+          "rms_drag_rad_s": 1.4253810633095426e-23,
+          "peak_h00": 2.0681951621067e-25,
+          "peak_shift": 1.3035539316327585e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238284751329047e-07,
+          "peak_accel_mass_only": 3.478603903188156e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 1.6745764641869127e-23,
+          "rms_drag_rad_s": 1.4253810633095426e-23,
+          "peak_h00": 2.0681951621067e-25,
+          "peak_shift": 1.3035539316327585e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238284751329047e-07,
+          "peak_accel_mass_only": 3.4786039031881567e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.57499126084193e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.57499126084193e-26,
+          "peak_drag_rad_s": 1.6224590561121597e-23,
+          "rms_drag_rad_s": 1.41235245195685e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.5420316781417537e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 48.922753502045154,
+      "peak_translational_kinetic_J": 32238.44609649471,
+      "min_probe_surface_clearance_m": 0.025864032347100614,
+      "min_solid_pair_clearance_m": -0.005886042510479653
+    },
+    "x_only": {
+      "fx_Hz": 5,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.937102758203816e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.937102758203816e-26,
+          "peak_drag_rad_s": 1.2689271087266981e-23,
+          "rms_drag_rad_s": 9.072158326676468e-24,
+          "peak_h00": 2.058103216833413e-25,
+          "peak_shift": 2.1360556670640126e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.1649215084786115e-07,
+          "peak_accel_mass_only": 3.5966539958296225e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769952090461e-17,
+          "peak_drag_rad_s": 1.2992537432324895e-23,
+          "rms_drag_rad_s": 9.095756608868878e-24,
+          "peak_h00": 2.0681951621067e-25,
+          "peak_shift": 1.9547157835322424e-33,
+          "max_clock_speed_m_s": 1.570796326794897,
+          "peak_tide_mass_only": 3.238284751329043e-07,
+          "peak_accel_mass_only": 3.4786039031881563e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841931e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841931e-26,
+          "peak_drag_rad_s": 1.2552515814985207e-23,
+          "rms_drag_rad_s": 8.931191042910069e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.481763744541857e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.97151235178284,
+      "peak_translational_kinetic_J": 19378.848478130516,
+      "min_probe_surface_clearance_m": 0.025864032347100614,
+      "min_solid_pair_clearance_m": -0.005886042510479653
+    },
+    "dual": {
+      "fx_Hz": 5,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.936669894605691e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.936669894605691e-26,
+          "peak_drag_rad_s": 1.8679898059806274e-23,
+          "rms_drag_rad_s": 1.4780907744760648e-23,
+          "peak_h00": 2.0534474991865197e-25,
+          "peak_shift": 3.0091947661560708e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.09264982430833e-07,
+          "peak_accel_mass_only": 3.6071652930988762e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769952090461e-17,
+          "peak_drag_rad_s": 1.881752749988011e-23,
+          "rms_drag_rad_s": 1.473572155829859e-23,
+          "peak_h00": 2.0681951621067004e-25,
+          "peak_shift": 1.9481149638987925e-33,
+          "max_clock_speed_m_s": 1.5707963267948972,
+          "peak_tide_mass_only": 3.238284751329044e-07,
+          "peak_accel_mass_only": 3.4786039031881542e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.834056975194726e-23,
+          "rms_drag_rad_s": 1.4577697839989273e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.750733679409943e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 52.98717506403025,
+      "peak_translational_kinetic_J": 41199.20453303811,
+      "min_probe_surface_clearance_m": 0.02586403234710062,
+      "min_solid_pair_clearance_m": -0.00588604251047966
+    },
+    "dual_counter": {
+      "fx_Hz": 5,
+      "fz_Hz": -10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.936663882992657e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.936663882992657e-26,
+          "peak_drag_rad_s": 1.1315555211055942e-23,
+          "rms_drag_rad_s": 7.286293112339187e-24,
+          "peak_h00": 2.053488354045869e-25,
+          "peak_shift": 1.9095285996871456e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.146460840374823e-07,
+          "peak_accel_mass_only": 3.59362154608634e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769952090461e-17,
+          "peak_drag_rad_s": 1.1508482097762376e-23,
+          "rms_drag_rad_s": 7.380132407614761e-24,
+          "peak_h00": 2.0681951621067004e-25,
+          "peak_shift": 1.9325735887536093e-33,
+          "max_clock_speed_m_s": 1.5707963267948972,
+          "peak_tide_mass_only": 3.238284751329043e-07,
+          "peak_accel_mass_only": 3.4786039031881542e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.57499126084193e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.57499126084193e-26,
+          "peak_drag_rad_s": 1.1066757053019e-23,
+          "rms_drag_rad_s": 7.097957782250775e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.4830641150919495e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.45250594577686,
+      "peak_translational_kinetic_J": 15005.665208425158,
+      "min_probe_surface_clearance_m": 0.025864032347100614,
+      "min_solid_pair_clearance_m": -0.0058860425104796665
+    },
+    "dual_fast": {
+      "fx_Hz": 10,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.949789726607235e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.949789726607235e-26,
+          "peak_drag_rad_s": 2.1771863046591318e-23,
+          "rms_drag_rad_s": 1.6144794877006857e-23,
+          "peak_h00": 2.068759159561989e-25,
+          "peak_shift": 3.4602978303223956e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.106708280081008e-07,
+          "peak_accel_mass_only": 3.579508290990933e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 5.4907079450495576e-17,
+          "total_leading_delay_per_s": 5.490707953996214e-17,
+          "peak_drag_rad_s": 2.191496688227276e-23,
+          "rms_drag_rad_s": 1.6095027590992317e-23,
+          "peak_h00": 2.0681951621067e-25,
+          "peak_shift": 2.6944717964766104e-33,
+          "max_clock_speed_m_s": 3.1415926535897944,
+          "peak_tide_mass_only": 3.238284751329045e-07,
+          "peak_accel_mass_only": 3.4786039031881542e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 2.107334465072913e-23,
+          "rms_drag_rad_s": 1.5862385151405816e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.498904403906549e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 59.73348207452806,
+      "peak_translational_kinetic_J": 54392.31840617678,
+      "min_probe_surface_clearance_m": 0.025864032347100607,
+      "min_solid_pair_clearance_m": -0.005886042510479653
+    }
+  },
+  "fine": {
+    "no_global_rotation": {
+      "fx_Hz": 0,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 9.702389225115092e-24,
+          "rms_drag_rad_s": 8.25785927938981e-24,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 1.2312208965533955e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238820865284285e-07,
+          "peak_accel_mass_only": 3.4787741883225346e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 9.702389225115092e-24,
+          "rms_drag_rad_s": 8.25785927938981e-24,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 1.2312208965533955e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238820865284285e-07,
+          "peak_accel_mass_only": 3.4787741883225346e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 9.35156295642817e-24,
+          "rms_drag_rad_s": 8.140546179815051e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.3769660301702225e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 25.242865869066517,
+      "peak_translational_kinetic_J": 10710.854330136206,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": -0.005947440067934184
+    },
+    "z_only": {
+      "fx_Hz": 0,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 1.6745796074508525e-23,
+          "rms_drag_rad_s": 1.425381063309543e-23,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 1.3035702170598529e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238820865284286e-07,
+          "peak_accel_mass_only": 3.4787741883225346e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.946656677977454e-26,
+          "peak_drag_rad_s": 1.6745796074508525e-23,
+          "rms_drag_rad_s": 1.425381063309543e-23,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 1.3035702170598529e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.238820865284286e-07,
+          "peak_accel_mass_only": 3.478774188322535e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.6224590561121597e-23,
+          "rms_drag_rad_s": 1.41235245195685e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.5420316781417537e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 48.92276217284603,
+      "peak_translational_kinetic_J": 32238.44609649471,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": -0.005947440067934174
+    },
+    "x_only": {
+      "fx_Hz": 5,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.937102758203816e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.937102758203816e-26,
+          "peak_drag_rad_s": 1.2689311778325388e-23,
+          "rms_drag_rad_s": 9.072158326676468e-24,
+          "peak_h00": 2.058103216833413e-25,
+          "peak_shift": 2.1360556670640126e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.1649215084786115e-07,
+          "peak_accel_mass_only": 3.596736189626357e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769952090461e-17,
+          "peak_drag_rad_s": 1.2992537432324895e-23,
+          "rms_drag_rad_s": 9.095756608868878e-24,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 1.9547157835322424e-33,
+          "max_clock_speed_m_s": 1.570796326794897,
+          "peak_tide_mass_only": 3.238820865284285e-07,
+          "peak_accel_mass_only": 3.4787741883225354e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.2552524547433292e-23,
+          "rms_drag_rad_s": 8.931191042910069e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.481763744541857e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.97151235178284,
+      "peak_translational_kinetic_J": 19378.860074775173,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": -0.005947440067934191
+    },
+    "dual": {
+      "fx_Hz": 5,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.93666989460569e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.93666989460569e-26,
+          "peak_drag_rad_s": 1.8679898059806274e-23,
+          "rms_drag_rad_s": 1.4780907744760648e-23,
+          "peak_h00": 2.053452755551068e-25,
+          "peak_shift": 3.0094217815811222e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.09264982430833e-07,
+          "peak_accel_mass_only": 3.6071652930988762e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769952090461e-17,
+          "peak_drag_rad_s": 1.881799838700064e-23,
+          "rms_drag_rad_s": 1.473572155829859e-23,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 1.9481149638987925e-33,
+          "max_clock_speed_m_s": 1.5707963267948972,
+          "peak_tide_mass_only": 3.2388208652842813e-07,
+          "peak_accel_mass_only": 3.4787741883225334e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.8340791791661777e-23,
+          "rms_drag_rad_s": 1.4577697839989273e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.750733679409943e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 52.98717506403025,
+      "peak_translational_kinetic_J": 41199.822529723235,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": -0.0059474400679341635
+    },
+    "dual_counter": {
+      "fx_Hz": 5,
+      "fz_Hz": -10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.936663882992655e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.936663882992655e-26,
+          "peak_drag_rad_s": 1.131648005060009e-23,
+          "rms_drag_rad_s": 7.286293112339186e-24,
+          "peak_h00": 2.0534884526507003e-25,
+          "peak_shift": 1.909657070739571e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.146460840374823e-07,
+          "peak_accel_mass_only": 3.59362154608634e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769952090461e-17,
+          "peak_drag_rad_s": 1.150875021477795e-23,
+          "rms_drag_rad_s": 7.380132407614761e-24,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 1.932576869782732e-33,
+          "max_clock_speed_m_s": 1.5707963267948972,
+          "peak_tide_mass_only": 3.2388208652842813e-07,
+          "peak_accel_mass_only": 3.478774188322533e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.1066757053019e-23,
+          "rms_drag_rad_s": 7.097957782250775e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.5044959444583403e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.45315325498882,
+      "peak_translational_kinetic_J": 15005.665208425158,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": -0.005947440067934177
+    },
+    "dual_fast": {
+      "fx_Hz": 10,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.949789726607232e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.949789726607232e-26,
+          "peak_drag_rad_s": 2.1771863046591318e-23,
+          "rms_drag_rad_s": 1.6144794877006857e-23,
+          "peak_h00": 2.068759159561989e-25,
+          "peak_shift": 3.4602978303223956e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.106708280081008e-07,
+          "peak_accel_mass_only": 3.5797179655078397e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.946656677977454e-26,
+          "kinematic_delay_per_s": 5.4907079450495576e-17,
+          "total_leading_delay_per_s": 5.490707953996214e-17,
+          "peak_drag_rad_s": 2.1916061040219305e-23,
+          "rms_drag_rad_s": 1.6095027590992317e-23,
+          "peak_h00": 2.0682048329375876e-25,
+          "peak_shift": 2.6944717964766104e-33,
+          "max_clock_speed_m_s": 3.1415926535897944,
+          "peak_tide_mass_only": 3.238820865284284e-07,
+          "peak_accel_mass_only": 3.478774188322537e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 2.1073546151685194e-23,
+          "rms_drag_rad_s": 1.5862385151405816e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.8808026007088183e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 59.73348207452806,
+      "peak_translational_kinetic_J": 54392.773779944524,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": -0.005947440067934181
+    }
+  },
+  "limitations": "Prescribed-source, leading weak-field test, SI units. Six symmetric spheres,\ncentral magnet, three orbiting magnets, 1 MJ ideal light ring. Global physical\nrotation Q=Rx(2*pi*fx*t) Rz(2*pi*fz*t), not a coordinate transformation.\nIncludes transport velocity and added intrinsic rigid-body spin of solid sources.\nNo supports, Earth, full EM stress-energy, retarded fields, or backreaction.\nRing contribution is leading unboosted null-energy/current approximation in\ninstantaneous orientation; boost corrections O(platform speed/c) omitted.\nClock delays are leading order in potential and v^2/c^2, not exact full metric.\n",
+  "wide_layout": {
+    "no_global_rotation": {
+      "fx_Hz": 0,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.915315645945369e-26,
+          "peak_drag_rad_s": 9.695607014182636e-24,
+          "rms_drag_rad_s": 8.23516964148456e-24,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 1.2299960684602683e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.2178034210178444e-07,
+          "peak_accel_mass_only": 3.2997620642845258e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.915315645945369e-26,
+          "peak_drag_rad_s": 9.695607014182636e-24,
+          "rms_drag_rad_s": 8.23516964148456e-24,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 1.2299960684602683e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.2178034210178444e-07,
+          "peak_accel_mass_only": 3.2997620642845258e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 9.35156295642817e-24,
+          "rms_drag_rad_s": 8.140546179815051e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.3769660301702225e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 25.242865869066517,
+      "peak_translational_kinetic_J": 10714.764172693052,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    },
+    "z_only": {
+      "fx_Hz": 0,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.915315645945369e-26,
+          "peak_drag_rad_s": 1.6715490213529537e-23,
+          "rms_drag_rad_s": 1.4219370880104644e-23,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 1.3057570088434475e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.2178034210178444e-07,
+          "peak_accel_mass_only": 3.2997620642845254e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.915315645945369e-26,
+          "peak_drag_rad_s": 1.6715490213529537e-23,
+          "rms_drag_rad_s": 1.4219370880104644e-23,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 1.3057570088434475e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.2178034210178444e-07,
+          "peak_accel_mass_only": 3.2997620642845254e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.6224590561121597e-23,
+          "rms_drag_rad_s": 1.41235245195685e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.5420316781417537e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 48.92276217284603,
+      "peak_translational_kinetic_J": 32247.636053938924,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    },
+    "x_only": {
+      "fx_Hz": 5,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.908220749889059e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.908220749889059e-26,
+          "peak_drag_rad_s": 1.2598691787268106e-23,
+          "rms_drag_rad_s": 9.050437722073366e-24,
+          "peak_h00": 2.0545806174005354e-25,
+          "peak_shift": 2.13192193827873e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.1511132338428673e-07,
+          "peak_accel_mass_only": 3.441959299351491e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769951777049e-17,
+          "peak_drag_rad_s": 1.2983404240615609e-23,
+          "rms_drag_rad_s": 9.067299437750779e-24,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 1.9233974920944824e-33,
+          "max_clock_speed_m_s": 1.570796326794897,
+          "peak_tide_mass_only": 3.217803421017841e-07,
+          "peak_accel_mass_only": 3.299762064284525e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.2552524547433292e-23,
+          "rms_drag_rad_s": 8.931191042910069e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.481763744541857e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.97151235178284,
+      "peak_translational_kinetic_J": 19385.097096682715,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": 0.014572953856003724
+    },
+    "dual": {
+      "fx_Hz": 5,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.907873034997631e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.907873034997631e-26,
+          "peak_drag_rad_s": 1.861925549699572e-23,
+          "rms_drag_rad_s": 1.474997786838329e-23,
+          "peak_h00": 2.0423839491334714e-25,
+          "peak_shift": 3.0089860294581013e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.080428289600512e-07,
+          "peak_accel_mass_only": 3.452012411883315e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769951777049e-17,
+          "peak_drag_rad_s": 1.8807010654043e-23,
+          "rms_drag_rad_s": 1.469776453741836e-23,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 1.9461464550173914e-33,
+          "max_clock_speed_m_s": 1.5707963267948972,
+          "peak_tide_mass_only": 3.217803421017841e-07,
+          "peak_accel_mass_only": 3.299762064284524e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.8340791791661777e-23,
+          "rms_drag_rad_s": 1.4577697839989273e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.750733679409943e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 52.98717506403025,
+      "peak_translational_kinetic_J": 41208.079813282435,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": 0.01457295385600371
+    },
+    "dual_counter": {
+      "fx_Hz": 5,
+      "fz_Hz": -10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.907857296126273e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.907857296126273e-26,
+          "peak_drag_rad_s": 1.1307912924927468e-23,
+          "rms_drag_rad_s": 7.258410584369976e-24,
+          "peak_h00": 2.043603133245821e-25,
+          "peak_shift": 1.9025518888007684e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.123115015062637e-07,
+          "peak_accel_mass_only": 3.4378481308412346e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 1.3726769862623894e-17,
+          "total_leading_delay_per_s": 1.3726769951777049e-17,
+          "peak_drag_rad_s": 1.150035938062808e-23,
+          "rms_drag_rad_s": 7.34426773574161e-24,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 1.9255727615021767e-33,
+          "max_clock_speed_m_s": 1.5707963267948972,
+          "peak_tide_mass_only": 3.2178034210178407e-07,
+          "peak_accel_mass_only": 3.2997620642845237e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.1066757053019e-23,
+          "rms_drag_rad_s": 7.097957782250775e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.5044959444583403e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.45315325498882,
+      "peak_translational_kinetic_J": 15012.821137438874,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    },
+    "dual_fast": {
+      "fx_Hz": 10,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.926365082976432e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.926365082976432e-26,
+          "peak_drag_rad_s": 2.1755924407308154e-23,
+          "rms_drag_rad_s": 1.6117372000588033e-23,
+          "peak_h00": 2.0651501880892847e-25,
+          "peak_shift": 3.4214508653353974e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.0961042484813407e-07,
+          "peak_accel_mass_only": 3.429066328951415e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.915315645945369e-26,
+          "kinematic_delay_per_s": 5.4907079450495576e-17,
+          "total_leading_delay_per_s": 5.4907079539648734e-17,
+          "peak_drag_rad_s": 2.1902109261880044e-23,
+          "rms_drag_rad_s": 1.6047462283377895e-23,
+          "peak_h00": 2.0647570091814898e-25,
+          "peak_shift": 2.690333429940481e-33,
+          "max_clock_speed_m_s": 3.1415926535897944,
+          "peak_tide_mass_only": 3.2178034210178433e-07,
+          "peak_accel_mass_only": 3.2997620642845237e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 2.1073546151685194e-23,
+          "rms_drag_rad_s": 1.5862385151405816e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.8808026007088183e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 59.73348207452806,
+      "peak_translational_kinetic_J": 54405.033746696405,
+      "min_probe_surface_clearance_m": 0.02585940646870788,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    }
+  },
+  "wide_diagonal_probe": {
+    "no_global_rotation": {
+      "fx_Hz": 0,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.906032859558314e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.906032859558314e-26,
+          "peak_drag_rad_s": 1.0033589222700631e-23,
+          "rms_drag_rad_s": 8.229509581122135e-24,
+          "peak_h00": 2.0544605570369904e-25,
+          "peak_shift": 1.5316259607111916e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 2.608524897249143e-07,
+          "peak_accel_mass_only": 3.3582571353982044e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.906032859558314e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.906032859558314e-26,
+          "peak_drag_rad_s": 1.0033589222700631e-23,
+          "rms_drag_rad_s": 8.229509581122135e-24,
+          "peak_h00": 2.0544605570369904e-25,
+          "peak_shift": 1.5316259607111916e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 2.608524897249143e-07,
+          "peak_accel_mass_only": 3.3582571353982044e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 9.35156295642817e-24,
+          "rms_drag_rad_s": 8.140546179815051e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.3769660301702225e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 25.242865869066517,
+      "peak_translational_kinetic_J": 10714.764172693052,
+      "min_probe_surface_clearance_m": 0.02790464450878452,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    },
+    "z_only": {
+      "fx_Hz": 0,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.912089133452463e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.912089133452463e-26,
+          "peak_drag_rad_s": 1.696406617446355e-23,
+          "rms_drag_rad_s": 1.4305545976010416e-23,
+          "peak_h00": 2.053162790377926e-25,
+          "peak_shift": 2.7912474256689735e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 2.923411386603988e-07,
+          "peak_accel_mass_only": 3.4407348047874205e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.906032859558314e-26,
+          "kinematic_delay_per_s": 3.6604719633663725e-17,
+          "total_leading_delay_per_s": 3.660471972272406e-17,
+          "peak_drag_rad_s": 1.7140461594238085e-23,
+          "rms_drag_rad_s": 1.430634520489555e-23,
+          "peak_h00": 2.05446055703699e-25,
+          "peak_shift": 2.5252105897177886e-33,
+          "max_clock_speed_m_s": 2.5650996603237295,
+          "peak_tide_mass_only": 2.6085248972491445e-07,
+          "peak_accel_mass_only": 3.3582571353982065e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.6224590561121597e-23,
+          "rms_drag_rad_s": 1.41235245195685e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.5420316781417537e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 48.92276217284603,
+      "peak_translational_kinetic_J": 32247.636053938924,
+      "min_probe_surface_clearance_m": 0.027249712139850404,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    },
+    "x_only": {
+      "fx_Hz": 5,
+      "fz_Hz": 0,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.906465572966477e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.906465572966477e-26,
+          "peak_drag_rad_s": 1.2884447826482508e-23,
+          "rms_drag_rad_s": 9.014986748747935e-24,
+          "peak_h00": 2.055392724609468e-25,
+          "peak_shift": 2.1284774819961006e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.2024555045061293e-07,
+          "peak_accel_mass_only": 3.4252227719589726e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.906032859558314e-26,
+          "kinematic_delay_per_s": 9.151179908415933e-18,
+          "total_leading_delay_per_s": 9.15117999747626e-18,
+          "peak_drag_rad_s": 1.3417306057984024e-23,
+          "rms_drag_rad_s": 9.077834629833292e-24,
+          "peak_h00": 2.0544605570369902e-25,
+          "peak_shift": 1.685886196491803e-33,
+          "max_clock_speed_m_s": 1.2825498301618647,
+          "peak_tide_mass_only": 2.608524897249144e-07,
+          "peak_accel_mass_only": 3.358257135398203e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.2552524547433292e-23,
+          "rms_drag_rad_s": 8.931191042910069e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.481763744541857e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.97151235178284,
+      "peak_translational_kinetic_J": 19385.097096682715,
+      "min_probe_surface_clearance_m": 0.026602781864765404,
+      "min_solid_pair_clearance_m": 0.014572953856003724
+    },
+    "dual": {
+      "fx_Hz": 5,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.91237286247509e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.91237286247509e-26,
+          "peak_drag_rad_s": 1.8675005990309074e-23,
+          "rms_drag_rad_s": 1.477482111751529e-23,
+          "peak_h00": 2.05223078086536e-25,
+          "peak_shift": 3.0620157238654038e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.141782041605741e-07,
+          "peak_accel_mass_only": 3.3733209804750688e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.906032859558314e-26,
+          "kinematic_delay_per_s": 4.5755899542079657e-17,
+          "total_leading_delay_per_s": 4.575589963113999e-17,
+          "peak_drag_rad_s": 1.9187126384907175e-23,
+          "rms_drag_rad_s": 1.4772958622123408e-23,
+          "peak_h00": 2.05446055703699e-25,
+          "peak_shift": 2.825028034145882e-33,
+          "max_clock_speed_m_s": 3.471999342440838,
+          "peak_tide_mass_only": 2.608524897249144e-07,
+          "peak_accel_mass_only": 3.3582571353982036e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.8340791791661777e-23,
+          "rms_drag_rad_s": 1.4577697839989273e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.750733679409943e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 52.98717506403025,
+      "peak_translational_kinetic_J": 41208.079813282435,
+      "min_probe_surface_clearance_m": 0.025865444253668317,
+      "min_solid_pair_clearance_m": 0.01457295385600371
+    },
+    "dual_counter": {
+      "fx_Hz": 5,
+      "fz_Hz": -10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.912322024784679e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.912322024784679e-26,
+          "peak_drag_rad_s": 1.1368422384257967e-23,
+          "rms_drag_rad_s": 7.237889022630637e-24,
+          "peak_h00": 2.0452528028187414e-25,
+          "peak_shift": 1.7085024963543274e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 2.934736674543801e-07,
+          "peak_accel_mass_only": 3.3779528573010695e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.906032859558314e-26,
+          "kinematic_delay_per_s": 4.5755899542079657e-17,
+          "total_leading_delay_per_s": 4.575589963113998e-17,
+          "peak_drag_rad_s": 1.1352333065710268e-23,
+          "rms_drag_rad_s": 7.236004102332596e-24,
+          "peak_h00": 2.0544605570369904e-25,
+          "peak_shift": 1.8820509129858066e-33,
+          "max_clock_speed_m_s": 3.471999342440839,
+          "peak_tide_mass_only": 2.6085248972491423e-07,
+          "peak_accel_mass_only": 3.358257135398204e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 1.1066757053019e-23,
+          "rms_drag_rad_s": 7.097957782250775e-24,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.5044959444583403e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 33.45315325498882,
+      "peak_translational_kinetic_J": 15012.821137438874,
+      "min_probe_surface_clearance_m": 0.026921872812838366,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    },
+    "dual_fast": {
+      "fx_Hz": 10,
+      "fz_Hz": 10,
+      "probes": {
+        "lab_fixed": {
+          "gravity_delay_per_s": 8.930310130833385e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.930310130833385e-26,
+          "peak_drag_rad_s": 2.221160381553157e-23,
+          "rms_drag_rad_s": 1.6135932958349663e-23,
+          "peak_h00": 2.0574036712890698e-25,
+          "peak_shift": 3.49968460645018e-33,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 3.173212365887646e-07,
+          "peak_accel_mass_only": 3.4398944324928596e-09
+        },
+        "carried": {
+          "gravity_delay_per_s": 8.906032859558314e-26,
+          "kinematic_delay_per_s": 7.320943926732745e-17,
+          "total_leading_delay_per_s": 7.320943935638778e-17,
+          "peak_drag_rad_s": 2.2168451811025368e-23,
+          "rms_drag_rad_s": 1.609227752667328e-23,
+          "peak_h00": 2.0544605570369904e-25,
+          "peak_shift": 3.3114032778887924e-33,
+          "max_clock_speed_m_s": 4.442882938158367,
+          "peak_tide_mass_only": 2.608524897249142e-07,
+          "peak_accel_mass_only": 3.358257135398206e-09
+        },
+        "center_mass_only": {
+          "gravity_delay_per_s": 8.574991260841929e-26,
+          "kinematic_delay_per_s": 0.0,
+          "total_leading_delay_per_s": 8.574991260841929e-26,
+          "peak_drag_rad_s": 2.1073546151685194e-23,
+          "rms_drag_rad_s": 1.5862385151405816e-23,
+          "peak_h00": 1.980309405098311e-25,
+          "peak_shift": 0.0,
+          "max_clock_speed_m_s": 0.0,
+          "peak_tide_mass_only": 1.8808026007088183e-22,
+          "peak_accel_mass_only": 0.0
+        }
+      },
+      "max_source_center_speed_m_s": 59.73348207452806,
+      "peak_translational_kinetic_J": 54405.033746696405,
+      "min_probe_surface_clearance_m": 0.02586087085977222,
+      "min_solid_pair_clearance_m": 0.014572953856003717
+    }
+  }
+}

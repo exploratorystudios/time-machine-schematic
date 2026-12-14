@@ -140,8 +140,18 @@ const fieldLab = (() => {
     return v => rot(rot(v,Z,z),X,x);
   }
   // Chamber placements at time t: center, local transform M and det(M).
+  // The Hyper Time Cube: twelve base chambers on the corners of an icosahedron, 7 m from the centre.
+  // The whole chambers slide ±0.25 m toward and away from the centre in step with the spheres'
+  // in-sync breath (same phase, same 0.26c peak), so the cube breathes as one Temporal Emitter.
+  const PHI = (1+Math.sqrt(5))/2, HYPER_RADIUS = 7, HYPER_STROKE = .25;
+  const icosahedron = [[0,1,PHI],[0,-1,PHI],[0,1,-PHI],[0,-1,-PHI],[1,PHI,0],[-1,PHI,0],[1,-PHI,0],[-1,-PHI,0],
+    [PHI,0,1],[-PHI,0,1],[PHI,0,-1],[-PHI,0,-1]].map(v=>scale(v,1/Math.hypot(...v)));
   function placements(config,t) {
     const level = config.level, spread = config.spread||1;
+    if (config.hyper && !config.detail) {
+      const s = research.s, radius = HYPER_RADIUS+(config.still?0:HYPER_STROKE*Math.cos(TAU*t/s));
+      return icosahedron.map((v,i)=>({c:scale(v,radius),M:diag([1,1,1]),det:1,vertex:i,time:t}));
+    }
     if (level===1 || config.detail) return [{c:[0,0,0],M:diag([1,1,1]),det:1}];
     const {A,B,L} = breathing(t), turn = config.still?(v=>v):formationTurn(t);
     const toWorld = (c,M,det) => {
@@ -160,8 +170,8 @@ const fieldLab = (() => {
     });
     return out;
   }
-  function chamberCenters(level,t=0) {
-    return placements({level},t).map(p=>p.c);
+  function chamberCenters(level,t=0,hyper=false) {
+    return placements({level,hyper},t).map(p=>p.c);
   }
 
   function ring(count,r,m,bodyRadius,primaryMass,primaryRadius,near) {
@@ -172,8 +182,9 @@ const fieldLab = (() => {
       mass:primaryMass+count*m,period:TAU/(count*omega)};
   }
 
-  function configuration(level, beta, detail=false, source='all') {
-    const key = [level,beta,detail,source,network.layout,network.mode,network.size,network.pulse].join('/');
+  function configuration(level, beta, detail=false, source='all', hyper=false) {
+    hyper = hyper && level===1 && !detail;
+    const key = [level,beta,detail,source,network.layout,network.mode,network.size,network.pulse,hyper].join('/');
     if (cache.has(key)) return cache.get(key);
     const extra = load(beta,source);
     // Planets are spherical cut-outs of the same diamond lattice of cubes:
@@ -188,16 +199,16 @@ const fieldLab = (() => {
       const scale = detail?1:research.s;
       const unitMass = detail?40.4:chamberMass;
       const lvl = detail?1:level;
-      const probe = {level:lvl,detail};
+      const probe = {level:lvl,detail,hyper};
       let extent = 0;
       for (let k=0;k<40;k++) for (const p of placements(probe,research.cycle*k/40)) extent=Math.max(extent,norm(p.c));
       extent += envelope*scale;
-      const centers = chamberCenters(lvl,0);
+      const centers = chamberCenters(lvl,0,hyper);
       config = {level:lvl,kind:'chamber',detail,scale,unitMass,centers,extent,beta,extra,period:research.cycle*scale/research.s,
         layout:network.layout,mode:network.mode,size:network.size,bond:bondLength(),cubes:lvl===3?new Set(placements(probe,0).map(p=>p.cube)).size:lvl===2?1:0,
         pattern:research.pattern,envelope:envelope*scale,
         mass:unitMass*centers.length*(1+extra),near:detail?.5:[0,2.4,8.5,24.5][level],
-        magnetic:true,magnetCenter:centers[0],magnetRadius:.01*scale};
+        magnetic:true,magnetCenter:centers[0],magnetRadius:.01*scale,hyper};
       config.near=Math.max(config.near,1.005*extent);
     } else if (level===4) {
       const rho = rho0*(1+extra);
@@ -402,6 +413,7 @@ const fieldLab = (() => {
   }
 
   function clockLabels(config,coreChoice) {
+    if (config.hyper) return 'Empty centre of the cube';
     return [null,'Central magnet surface','Empty cube center','Empty network center','Inner cavity surface',
       coreChoice==='surface'?'Lattice A surface':'Empty barycenter','Ring central-mass surface','Main central-mass surface'][config.level];
   }

@@ -1,0 +1,7 @@
+pool: 598 symmetric sets (24766 positions); start design 5094 chambers in 124 sets
+1428 lag samples, 600 far points, 2696 emitters
+flat start: lag/W 4.008e-48, power 1.190e+46 W, mass 699.6 Earths [0.4 min]
+γ=0 tuned/sculpted: ratio ×1.000, lag/W 4.008e-48, mass 699.6 Earths [0.4 min]
+resumed from gsculpt-g3-resume.json at γ=7.68e-4 (×0.855 of flat), 5496 chambers
+  gravity phases rebuilt for this mass shape (217 s)
+PROBE gamma 0.0008826622009277343 geff 0.0008826622009277344 before 0.481327506646 J 4.57910728307 P 0.000138792611694

@@ -1,0 +1,177 @@
+{
+  "model": "Hermitian three-mode rotating-frame model with first-order coupling buildup",
+  "threshold_hz": 4.58257569495584,
+  "predicted_crossing_s": 4.69570541227377,
+  "convergence_final_state_max_error": 4.777354424188487e-09,
+  "counts_equal": true,
+  "driven": {
+    "rows": [
+      {
+        "time": 0,
+        "count": 0,
+        "phase_cycles": -2.208718528794109e-18,
+        "instantaneous_beat_hz": 0.9999999999954762,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 2,
+        "count": 7,
+        "phase_cycles": 1.7464081549005985,
+        "instantaneous_beat_hz": 0.6649260978622311,
+        "dressed_beat_hz": 0.665011013221557,
+        "coupling_hz": 2.6099803364837273
+      },
+      {
+        "time": 4,
+        "count": 10,
+        "phase_cycles": 2.5607698777420067,
+        "instantaneous_beat_hz": 0.15451868055728946,
+        "dressed_beat_hz": 0.15650602253480272,
+        "coupling_hz": 4.193013431808202
+      },
+      {
+        "time": 6,
+        "count": 9,
+        "phase_cycles": 2.4452055900648677,
+        "instantaneous_beat_hz": -0.24738499890930615,
+        "dressed_beat_hz": -0.24967452485289598,
+        "coupling_hz": 5.153171539462298
+      },
+      {
+        "time": 8,
+        "count": 6,
+        "phase_cycles": 1.6481795528883887,
+        "instantaneous_beat_hz": -0.5319519993092648,
+        "dressed_beat_hz": -0.5280693607508447,
+        "coupling_hz": 5.735536869926162
+      },
+      {
+        "time": 10,
+        "count": 1,
+        "phase_cycles": 0.398673101654378,
+        "instantaneous_beat_hz": -0.7036766541100085,
+        "dressed_beat_hz": -0.7078174647991826,
+        "coupling_hz": 6.088759298006182
+      },
+      {
+        "time": 12,
+        "count": -5,
+        "phase_cycles": -1.13868069991932,
+        "instantaneous_beat_hz": -0.8162188173587303,
+        "dressed_beat_hz": -0.8206515505449747,
+        "coupling_hz": 6.30299953033485
+      },
+      {
+        "time": 14,
+        "count": -12,
+        "phase_cycles": -2.85540319455483,
+        "instantaneous_beat_hz": -0.8949191280792934,
+        "dressed_beat_hz": -0.8904479758048023,
+        "coupling_hz": 6.432942799786154
+      },
+      {
+        "time": 16,
+        "count": -19,
+        "phase_cycles": -4.682603459644153,
+        "instantaneous_beat_hz": -0.9296592030508968,
+        "dressed_beat_hz": -0.9332721469603271,
+        "coupling_hz": 6.511757376731658
+      }
+    ],
+    "max_count": 10,
+    "max_count_time": 3.6205000000000003,
+    "final_count": -19,
+    "min_detector_amplitude": 0.47923152047253764,
+    "max_aux_population": 0.04067429957115563,
+    "max_norm_error": 5.662137425588298e-15,
+    "final_beat": -0.9296592030508968,
+    "final_dressed": -0.9332721469603271,
+    "final_phase": -29.42166525698444
+  },
+  "control": {
+    "rows": [
+      {
+        "time": 0,
+        "count": 0,
+        "phase_cycles": -2.208718528794109e-18,
+        "instantaneous_beat_hz": 1.000000000000004,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 2,
+        "count": 8,
+        "phase_cycles": 1.9999999999997422,
+        "instantaneous_beat_hz": 0.9999999999977892,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 4,
+        "count": 16,
+        "phase_cycles": 3.9999999999994875,
+        "instantaneous_beat_hz": 1.0000000000006841,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 6,
+        "count": 24,
+        "phase_cycles": 5.999999999999274,
+        "instantaneous_beat_hz": 0.9999999999937361,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 8,
+        "count": 32,
+        "phase_cycles": 7.999999999998964,
+        "instantaneous_beat_hz": 1.0000000000053162,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 10,
+        "count": 40,
+        "phase_cycles": 9.99999999999871,
+        "instantaneous_beat_hz": 0.9999999999972101,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 12,
+        "count": 48,
+        "phase_cycles": 11.99999999999846,
+        "instantaneous_beat_hz": 0.9999999999983682,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 14,
+        "count": 56,
+        "phase_cycles": 13.999999999998243,
+        "instantaneous_beat_hz": 0.9999999999891042,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      },
+      {
+        "time": 16,
+        "count": 64,
+        "phase_cycles": 15.99999999999795,
+        "instantaneous_beat_hz": 1.0000000000028337,
+        "dressed_beat_hz": 1.0,
+        "coupling_hz": 0.0
+      }
+    ],
+    "max_count": 64,
+    "max_count_time": 15.9845,
+    "final_count": 64,
+    "min_detector_amplitude": 0.49999999999831457,
+    "max_aux_population": 0.0,
+    "max_norm_error": 3.3708591473669003e-12,
+    "final_beat": 1.0000000000028337,
+    "final_dressed": 1.0,
+    "final_phase": 100.5309649148605
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "model": "Ideal lossless linear receiver with coherent memory and sequential inverse coupling; no new incident pulses after turnaround. Energies in normalized units. No propagation outside the controlled ports is modeled.",
+  "coarse": {
+    "steps_per_pulse": 40,
+    "input_bits": [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "input_port_energy_at_turn": 7.800016274768305e-32,
+    "memory_energy_at_turn": 4.999999999999996,
+    "recovered_amplitudes": [
+      -0.9999999999999988,
+      0.9999999999999988,
+      0.9999999999999988,
+      -0.9999999999999988,
+      0.9999999999999988
+    ],
+    "recovered_bits": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "maximum_retracing_error": 2.7434968496261055e-15,
+    "final_memory_energy": 6.95742192409889e-32,
+    "final_field_energy": 4.999999999999988,
+    "memory_erased_output_energy": 0.0,
+    "passive_output_energy": 7.800016274768305e-32
+  },
+  "fine": {
+    "steps_per_pulse": 80,
+    "input_bits": [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "input_port_energy_at_turn": 7.020014647291475e-31,
+    "memory_energy_at_turn": 4.9999999999999725,
+    "recovered_amplitudes": [
+      -0.9999999999999944,
+      0.9999999999999944,
+      0.9999999999999944,
+      -0.9999999999999944,
+      0.9999999999999944
+    ],
+    "recovered_bits": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "maximum_retracing_error": 1.254136929998297e-14,
+    "final_memory_energy": 3.211548367576478e-30,
+    "final_field_energy": 4.999999999999945,
+    "memory_erased_output_energy": 0.0,
+    "passive_output_energy": 7.020014647291475e-31
+  }
+}

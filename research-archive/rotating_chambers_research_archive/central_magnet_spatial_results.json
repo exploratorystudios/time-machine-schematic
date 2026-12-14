@@ -1,0 +1,220 @@
+{
+  "assumptions": {
+    "lambda_m": 0.1,
+    "magnet_radius_m": 0.01,
+    "orbit_radius_m": 0.12,
+    "outer_moment_Am2": 0.5,
+    "carrier_Hz": 2997924580.0,
+    "central_coupling_Hz": 0.75,
+    "outer_coupling_Hz": 0.35,
+    "rotation_Hz": 10.0,
+    "orbit_Hz": 10.0,
+    "spin_relative_Hz": 19.0,
+    "current_modulation_Hz": 19.0,
+    "beta_amplitude": 1.2,
+    "duration_s": 1.0,
+    "mass_kg_each": 10.0,
+    "mass_mean_distance_m": 0.2,
+    "mass_amplitude_m": 0.05,
+    "gravity_frequency_Hz": 1.0
+  },
+  "overlap": {
+    "overlapping": 0.9253682405221478,
+    "perpendicular": 0.9232373936515682
+  },
+  "outer_field_scale_T": 2.893518518518519e-05,
+  "peak_tidal_difference_s-2": 9.302491022222217e-07,
+  "runs": [
+    {
+      "geometry": "overlapping",
+      "case": "absent",
+      "central_lab_rotation_Hz": null,
+      "return_fidelity": 0.9821977055246178,
+      "minimum_mirror_process_fidelity": 0.892650628432433,
+      "max_transfer": 0.039392134789012385,
+      "unitarity_error": 2.0061730055197627e-12,
+      "convergence_max_matrix_element": 8.531520174752223e-11
+    },
+    {
+      "geometry": "overlapping",
+      "case": "stationary",
+      "central_lab_rotation_Hz": 0.0,
+      "return_fidelity": 0.9817222912590181,
+      "minimum_mirror_process_fidelity": 0.860388016620487,
+      "max_transfer": 0.049895501168724314,
+      "unitarity_error": 2.0473622797200977e-12,
+      "convergence_max_matrix_element": 1.0253265135226145e-10
+    },
+    {
+      "geometry": "overlapping",
+      "case": "co-orbit",
+      "central_lab_rotation_Hz": 10.0,
+      "return_fidelity": 0.9175584915983462,
+      "minimum_mirror_process_fidelity": 2.907703632985922e-10,
+      "max_transfer": 0.5353142960230066,
+      "unitarity_error": 7.811307156657869e-12,
+      "convergence_max_matrix_element": 1.9727512532324922e-10
+    },
+    {
+      "geometry": "overlapping",
+      "case": "counter-orbit",
+      "central_lab_rotation_Hz": -10.0,
+      "return_fidelity": 0.9820728083862392,
+      "minimum_mirror_process_fidelity": 0.8810706375737823,
+      "max_transfer": 0.04427848629884523,
+      "unitarity_error": 3.346989352338097e-12,
+      "convergence_max_matrix_element": 1.2111775954550263e-10
+    },
+    {
+      "geometry": "overlapping",
+      "case": "co-spin (lab)",
+      "central_lab_rotation_Hz": 29.0,
+      "return_fidelity": 0.9818035636119974,
+      "minimum_mirror_process_fidelity": 0.8775158818795455,
+      "max_transfer": 0.04521276375199126,
+      "unitarity_error": 2.9019009418545297e-12,
+      "convergence_max_matrix_element": 2.0078004744427582e-10
+    },
+    {
+      "geometry": "overlapping",
+      "case": "counter-spin (lab)",
+      "central_lab_rotation_Hz": -29.0,
+      "return_fidelity": 0.9821652622107341,
+      "minimum_mirror_process_fidelity": 0.8884747007437772,
+      "max_transfer": 0.04099943732347884,
+      "unitarity_error": 6.587730361218293e-12,
+      "convergence_max_matrix_element": 2.9144594717980785e-10
+    },
+    {
+      "geometry": "overlapping",
+      "case": "co-spin (19 Hz lab)",
+      "central_lab_rotation_Hz": 19.0,
+      "return_fidelity": 0.9815780860345185,
+      "minimum_mirror_process_fidelity": 0.852424509584539,
+      "max_transfer": 0.05036633629102601,
+      "unitarity_error": 2.390643238996158e-12,
+      "convergence_max_matrix_element": 1.262139723532989e-10
+    },
+    {
+      "geometry": "overlapping",
+      "case": "counter-spin (19 Hz lab)",
+      "central_lab_rotation_Hz": -19.0,
+      "return_fidelity": 0.9821391183526506,
+      "minimum_mirror_process_fidelity": 0.8865179941809561,
+      "max_transfer": 0.041987036703241415,
+      "unitarity_error": 2.7860491691457703e-11,
+      "convergence_max_matrix_element": 2.3991373141934874e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "absent",
+      "central_lab_rotation_Hz": null,
+      "return_fidelity": 0.9822687925758213,
+      "minimum_mirror_process_fidelity": 0.8931232846776236,
+      "max_transfer": 0.039222121692133995,
+      "unitarity_error": 2.014388655884421e-12,
+      "convergence_max_matrix_element": 1.033599700837468e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "stationary",
+      "central_lab_rotation_Hz": 0.0,
+      "return_fidelity": 0.9817976721373719,
+      "minimum_mirror_process_fidelity": 0.8609959726101628,
+      "max_transfer": 0.04967686253830192,
+      "unitarity_error": 1.917577208134036e-12,
+      "convergence_max_matrix_element": 1.3232927302530502e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "co-orbit",
+      "central_lab_rotation_Hz": 10.0,
+      "return_fidelity": 0.9198586659102075,
+      "minimum_mirror_process_fidelity": 7.235892214506801e-08,
+      "max_transfer": 0.5332756597027412,
+      "unitarity_error": 6.3601346412057976e-12,
+      "convergence_max_matrix_element": 1.9664278683770935e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "counter-orbit",
+      "central_lab_rotation_Hz": -10.0,
+      "return_fidelity": 0.9821449925470179,
+      "minimum_mirror_process_fidelity": 0.8815923053266556,
+      "max_transfer": 0.044086596918618735,
+      "unitarity_error": 3.641087431560918e-12,
+      "convergence_max_matrix_element": 1.2427934502816766e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "co-spin (lab)",
+      "central_lab_rotation_Hz": 29.0,
+      "return_fidelity": 0.9818781196328574,
+      "minimum_mirror_process_fidelity": 0.8780535916230404,
+      "max_transfer": 0.0450154717416814,
+      "unitarity_error": 3.572364626336595e-12,
+      "convergence_max_matrix_element": 1.6487110845774078e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "counter-spin (lab)",
+      "central_lab_rotation_Hz": -29.0,
+      "return_fidelity": 0.9822366340234113,
+      "minimum_mirror_process_fidelity": 0.8889643346997651,
+      "max_transfer": 0.04082139047775674,
+      "unitarity_error": 6.489031534329128e-12,
+      "convergence_max_matrix_element": 2.9375200066747485e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "co-spin (19 Hz lab)",
+      "central_lab_rotation_Hz": 19.0,
+      "return_fidelity": 0.9816546350061005,
+      "minimum_mirror_process_fidelity": 0.85306610345416,
+      "max_transfer": 0.05014500203297413,
+      "unitarity_error": 2.1598278721081504e-12,
+      "convergence_max_matrix_element": 1.0245907436925568e-10
+    },
+    {
+      "geometry": "perpendicular",
+      "case": "counter-spin (19 Hz lab)",
+      "central_lab_rotation_Hz": -19.0,
+      "return_fidelity": 0.9822107197268695,
+      "minimum_mirror_process_fidelity": 0.8870179677185517,
+      "max_transfer": 0.041805410210736645,
+      "unitarity_error": 1.91552329553721e-11,
+      "convergence_max_matrix_element": 2.355468357448671e-10
+    }
+  ],
+  "causal_check": [
+    {
+      "geometry": "overlapping",
+      "earlier_probabilities_summed_over_late_outcomes": [
+        [
+          0.4860277064776109,
+          0.5139722935200506
+        ],
+        [
+          0.48602770647746746,
+          0.5139722935199004
+        ]
+      ],
+      "max_difference": 1.5021317523178368e-13
+    },
+    {
+      "geometry": "perpendicular",
+      "earlier_probabilities_summed_over_late_outcomes": [
+        [
+          0.48754534455920767,
+          0.5124546554378242
+        ],
+        [
+          0.48754534455928944,
+          0.5124546554379107
+        ]
+      ],
+      "max_difference": 8.64863736182997e-14
+    }
+  ],
+  "peak_half_differential_gravity_Hz": 1.9393606255728042e-17
+}

@@ -1,0 +1,17 @@
+pool: 598 symmetric sets (24766 positions); start design 5094 chambers in 124 sets
+1428 lag samples, 600 far points, 2696 emitters
+flat start: lag/W 4.008e-48, power 1.190e+46 W, mass 699.6 Earths [0.4 min]
+    add 48 at 39.4 m → ratio ×1.009
+    add 48 at 39.3 m → ratio ×1.020
+    remove 6 at 39.2 m → ratio ×1.023
+    add 48 at 37.2 m → ratio ×1.033
+    remove 48 at 39.8 m → ratio ×1.039
+γ=0 tuned/sculpted: ratio ×1.043, lag/W 4.180e-48, mass 699.4 Earths [0.7 min]
+  gravity phases rebuilt for this mass shape (268 s)
+== γ=1.00e-4: on arrival ×0.659 → retuned ×1.02 of flat; lag/W 4.088e-48, power 1.166e+46 W, 5184 chambers, mass 700.2 Earths, core U 3.64e-5 [5.4 min]
+== γ=1.50e-4: on arrival ×0.877 → retuned ×0.999 of flat; lag/W 4.004e-48, power 1.191e+46 W, 5184 chambers, mass 700.5 Earths, core U 5.46e-5 [5.6 min]
+    add 48 at 38.3 m → ratio ×0.9764
+    add 48 at 37.9 m → ratio ×1.001
+    add 48 at 38.7 m → ratio ×1.021
+    add 48 at 38.9 m → ratio ×1.024
+== γ=2.25e-4: on arrival ×0.734 → retuned ×1.02 of flat; lag/W 4.104e-48, power 1.162e+46 W, 5376 chambers, mass 700.0 Earths, core U 8.19e-5 [6.1 min]

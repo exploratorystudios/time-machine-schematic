@@ -1,0 +1,39 @@
+pool: 598 symmetric sets (24766 positions); start design 5094 chambers in 124 sets
+1428 lag samples, 600 far points, 2696 emitters
+flat tables 1 s
+flat start: lag/W 4.008e-48, power 1.190e+46 W, mass 699.6 Earths [0.4 min]
+    add 48 at 39.4 m → ratio ×1.009
+    add 48 at 39.3 m → ratio ×1.020
+    remove 6 at 39.2 m → ratio ×1.023
+    add 48 at 37.2 m → ratio ×1.033
+    remove 48 at 39.8 m → ratio ×1.039
+γ=0 pass 1: tables 1 s; in last potential ratio ×1.00 → tuned/sculpted ×1.04 of flat start; lag/W 4.180e-48, power 1.141e+46 W, 5184 chambers, mass 699.4 Earths, core U 0.00e+0 [0.7 min]
+== γ=0: lag/W 4.180e-48 (flat start 4.008e-48), power 1.141e+46 W, mass 699.4 Earths, core U 0.00e+0 [0.7 min]
+γ=0.0001 pass 1: tables 266 s; in last potential ratio ×0.659 → tuned/sculpted ×1.02 of flat start; lag/W 4.088e-48, power 1.166e+46 W, 5184 chambers, mass 700.2 Earths, core U 3.64e-5 [5.2 min]
+== γ=0.0001: lag/W 4.088e-48 (flat start 4.008e-48), power 1.166e+46 W, mass 700.2 Earths, core U 3.64e-5 [5.2 min]
+    add 48 at 38.3 m → ratio ×0.9577
+    add 48 at 37.9 m → ratio ×0.9821
+    add 48 at 38.7 m → ratio ×1.000
+    add 48 at 38.4 m → ratio ×1.007
+γ=0.0003 pass 1: tables 265 s; in last potential ratio ×0.302 → tuned/sculpted ×1.01 of flat start; lag/W 4.038e-48, power 1.181e+46 W, 5376 chambers, mass 700.0 Earths, core U 1.09e-4 [10.2 min]
+== γ=0.0003: lag/W 4.038e-48 (flat start 4.008e-48), power 1.181e+46 W, mass 700.0 Earths, core U 1.09e-4 [10.2 min]
+    remove 48 at 32.7 m → ratio ×0.5927
+    add 48 at 39.7 m → ratio ×0.6188
+    add 48 at 35.3 m → ratio ×0.6499
+    add 48 at 39.0 m → ratio ×0.6948
+    remove 48 at 38.8 m → ratio ×0.7243
+    add 24 at 33.3 m → ratio ×0.7475
+    add 48 at 37.8 m → ratio ×0.7530
+    add 48 at 38.7 m → ratio ×0.7568
+γ=0.001 pass 1: tables 266 s; in last potential ratio ×0.0344 → tuned/sculpted ×0.766 of flat start; lag/W 3.069e-48, power 1.554e+46 W, 5544 chambers, mass 699.6 Earths, core U 3.64e-4 [15.4 min]
+== γ=0.001: lag/W 3.069e-48 (flat start 4.008e-48), power 1.554e+46 W, mass 699.6 Earths, core U 3.64e-4 [15.4 min]
+    add 48 at 36.2 m → ratio ×0.1384
+    add 48 at 33.4 m → ratio ×0.1621
+    add 48 at 35.7 m → ratio ×0.1843
+    remove 48 at 38.9 m → ratio ×0.2013
+    add 48 at 39.8 m → ratio ×0.2124
+    add 48 at 34.8 m → ratio ×0.2235
+    add 48 at 39.0 m → ratio ×0.2339
+    add 48 at 38.5 m → ratio ×0.2469
+γ=0.003 pass 1: tables 264 s; in last potential ratio ×0.00318 → tuned/sculpted ×0.264 of flat start; lag/W 1.059e-48, power 4.504e+46 W, 5832 chambers, mass 717.3 Earths, core U 1.10e-3 [21.1 min]
+== γ=0.003: lag/W 1.059e-48 (flat start 4.008e-48), power 4.504e+46 W, mass 717.3 Earths, core U 1.10e-3 [21.1 min]
